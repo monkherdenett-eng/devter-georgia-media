@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T17:51:34.942Z",
+ "generated": "2026-12-04T18:01:17.211Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -2383,22 +2383,22 @@
    "bytes": 8453832
   },
   {
-   "id": "GA043",
+   "id": "GA061",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "devter",
+   "cat": "event",
    "date": "2026-12-13",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "სტრატეგია ჩეკლისტად\n\nDevter-ზე სტრატეგიას ჩეკლისტად აქცევ: პირობები, რისკი და სია ერთ სივრცეში. პლატფორმა უფასოა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Devter: стратегиа чек лист болгох",
-   "srcMtime": 1796399858579.871,
+   "caption": "ტრეიდერების შეკრება\n\nსცენა, სტუმრები და მონაწილეები ერთ დარბაზში: ცოდნა, გამოცდილება და კითხვები. ერთად ვსწავლობთ.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Трейдерүүдийн цугларалт (event)",
+   "srcMtime": 1796406981491.4182,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1038bcc60abffce33be3daef1d5367a6be14e4fb/schedule/georgia/archive/GA043.mp4",
-   "bytes": 8949030
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA061.mp4",
+   "bytes": 40177541
   },
   {
    "id": "GL-201649_02",
@@ -2611,22 +2611,22 @@
    "bytes": 7990073
   },
   {
-   "id": "GA085",
+   "id": "GA043",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast_new",
+   "cat": "devter",
    "date": "2026-12-14",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "დისციპლინა მოტივაციაზე მაღლა\n\nმოტივაცია ყოველდღე არ გვაქვს. სტოპ ლოსი და ტეიქ პროფიტი სტატისტიკად მიიღე და დისციპლინით გააგრძელე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: мотиваци биш сахилга бат",
-   "srcMtime": 1796392483225.7031,
+   "caption": "სტრატეგია ჩეკლისტად\n\nDevter-ზე სტრატეგიას ჩეკლისტად აქცევ: პირობები, რისკი და სია ერთ სივრცეში. პლატფორმა უფასოა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Devter: стратегиа чек лист болгох",
+   "srcMtime": 1796399858579.871,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA085.mp4",
-   "bytes": 11979233
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1038bcc60abffce33be3daef1d5367a6be14e4fb/schedule/georgia/archive/GA043.mp4",
+   "bytes": 8949030
   },
   {
    "id": "GL-201649_04",
@@ -2839,22 +2839,22 @@
    "bytes": 8336096
   },
   {
-   "id": "GA037",
+   "id": "GA085",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "podcast_new",
    "date": "2026-12-15",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "FOMO და გეგმის არქონა\n\nროგორ იბადება იმპულსური ვაჭრობა და რა უნდა იცოდე ტრეიდის გახსნამდე: შესვლა, სტოპ-ლოსი და მოგების დონე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: FOMO ба төлөвлөгөөгүй байдал",
-   "srcMtime": 1796388072279.286,
+   "caption": "დისციპლინა მოტივაციაზე მაღლა\n\nმოტივაცია ყოველდღე არ გვაქვს. სტოპ ლოსი და ტეიქ პროფიტი სტატისტიკად მიიღე და დისციპლინით გააგრძელე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: мотиваци биш сахилга бат",
+   "srcMtime": 1796392483225.7031,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA037.mp4",
-   "bytes": 19815090
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA085.mp4",
+   "bytes": 11979233
   },
   {
    "id": "GL-201649_06",
@@ -3067,22 +3067,22 @@
    "bytes": 7718295
   },
   {
-   "id": "GA086",
+   "id": "GA067",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast_new",
+   "cat": "event",
    "date": "2026-12-16",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "რატომ ჩანს ყველაფერი მარტივად?\n\nექსპერტისთვის მარტივი იმიტომ არის, რომ ჩვევად აქვს ქცეული. დამწყებს ორი არჩევანი აქვს: თავიდანვე სიმარტივე ან მუშაობა, სანამ მარტივი გახდება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: симпл гэдэг яагаад амархан харагддаг вэ",
-   "srcMtime": 1796392483431.5657,
+   "caption": "ტრეიდერთა დიალოგი\n\nკითხვები დარბაზიდან, მონაწილეები და სტუმრები სცენაზე. ერთად ვიზრდებით.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Трейдерүүдийн яриа тайзан дээр (event)",
+   "srcMtime": 1796406940606.5916,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA086.mp4",
-   "bytes": 9553163
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA067.mp4",
+   "bytes": 25172985
   },
   {
    "id": "GL-201649_08",
@@ -3295,22 +3295,22 @@
    "bytes": 7952762
   },
   {
-   "id": "GA047",
+   "id": "GA037",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "formula",
    "date": "2026-12-17",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "ქალიშვილს ტრეიდინგს ვასწავლი\n\nმარტივი სტრატეგია, რომელიც სწავლას ზედმეტ დატვირთვად არ აქცევს. საკმარისი ცოდნითა და დროით ნებისმიერს შეუძლია გაიგოს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: охиндоо арилжаа заах, энгийн стратеги",
-   "srcMtime": 1796392010276.0688,
+   "caption": "FOMO და გეგმის არქონა\n\nროგორ იბადება იმპულსური ვაჭრობა და რა უნდა იცოდე ტრეიდის გახსნამდე: შესვლა, სტოპ-ლოსი და მოგების დონე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: FOMO ба төлөвлөгөөгүй байдал",
+   "srcMtime": 1796388072279.286,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA047.mp4",
-   "bytes": 7715438
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA037.mp4",
+   "bytes": 19815090
   },
   {
    "id": "GL-201649_10",
@@ -3523,22 +3523,22 @@
    "bytes": 7612053
   },
   {
-   "id": "GA048",
+   "id": "GA086",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "podcast_new",
    "date": "2026-12-18",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "დრო ფარდობითია\n\nათი წლის გამოცდილება ყოველთვის ათი წლის პროგრესს არ ნიშნავს. მთავარია, როგორ და რა მიმართულებით სწავლობ.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: цаг хугацаа харьцангуй",
-   "srcMtime": 1796392010318.1638,
+   "caption": "რატომ ჩანს ყველაფერი მარტივად?\n\nექსპერტისთვის მარტივი იმიტომ არის, რომ ჩვევად აქვს ქცეული. დამწყებს ორი არჩევანი აქვს: თავიდანვე სიმარტივე ან მუშაობა, სანამ მარტივი გახდება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: симпл гэдэг яагаад амархан харагддаг вэ",
+   "srcMtime": 1796392483431.5657,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA048.mp4",
-   "bytes": 11264150
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA086.mp4",
+   "bytes": 9553163
   },
   {
    "id": "GL-201649_12",
@@ -3751,22 +3751,22 @@
    "bytes": 11805105
   },
   {
-   "id": "GA038",
+   "id": "GA047",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "podcast",
    "date": "2026-12-19",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "რევანშის ტრეიდი\n\nზარალის შემდეგ ეგო ხშირად კიდევ უფრო დიდ ზარალს ქმნის. ორი მარტივი წესი, რომელიც ამას აჩერებს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: өшөө авах арилжаа (revenge trade)",
-   "srcMtime": 1796392010234.8167,
+   "caption": "ქალიშვილს ტრეიდინგს ვასწავლი\n\nმარტივი სტრატეგია, რომელიც სწავლას ზედმეტ დატვირთვად არ აქცევს. საკმარისი ცოდნითა და დროით ნებისმიერს შეუძლია გაიგოს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: охиндоо арилжаа заах, энгийн стратеги",
+   "srcMtime": 1796392010276.0688,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA038.mp4",
-   "bytes": 13206785
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA047.mp4",
+   "bytes": 7715438
   },
   {
    "id": "GL-185942_02",
@@ -3979,22 +3979,22 @@
    "bytes": 11924958
   },
   {
-   "id": "GA076",
+   "id": "GA048",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "promo_trim",
+   "cat": "podcast",
    "date": "2026-12-20",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "AI ასისტენტი ვაჭრობის პლატფორმაზე\n\nხელოვნური ინტელექტი ვაჭრობაში დამხმარე შეიძლება იყოს, მაგრამ ყოველი გადაწყვეტილება შენგან უნდა გავიდეს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Тайваний семинар: брокерийн платформ дээрх AI туслах",
-   "srcMtime": 1796387278777.0676,
+   "caption": "დრო ფარდობითია\n\nათი წლის გამოცდილება ყოველთვის ათი წლის პროგრესს არ ნიშნავს. მთავარია, როგორ და რა მიმართულებით სწავლობ.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: цаг хугацаа харьцангуй",
+   "srcMtime": 1796392010318.1638,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA076.mp4",
-   "bytes": 22330030
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA048.mp4",
+   "bytes": 11264150
   },
   {
    "id": "GL-185942_04",
@@ -4168,22 +4168,22 @@
    "bytes": 9706652
   },
   {
-   "id": "GA079",
+   "id": "GA038",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast_new",
+   "cat": "formula",
    "date": "2026-12-21",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "როგორი ტრეიდერი ხარ?\n\nტესტი კი არა, ფულისადმი დამოკიდებულება და რეაქცია გაურკვევლობაზე გიჩვენებს, როგორი ტრეიდერი ხარ.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: чи ямар трейдер вэ, тодорхойгүй нөхцөл дэх реакц",
-   "srcMtime": 1796392482303.298,
+   "caption": "რევანშის ტრეიდი\n\nზარალის შემდეგ ეგო ხშირად კიდევ უფრო დიდ ზარალს ქმნის. ორი მარტივი წესი, რომელიც ამას აჩერებს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: өшөө авах арилжаа (revenge trade)",
+   "srcMtime": 1796392010234.8167,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA079.mp4",
-   "bytes": 10187969
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA038.mp4",
+   "bytes": 13206785
   },
   {
    "id": "GL-185942_06",
@@ -4341,22 +4341,22 @@
    "bytes": 9547768
   },
   {
-   "id": "GA049",
+   "id": "GA076",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "promo_trim",
    "date": "2026-12-22",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "სხვისი სტრატეგია და შენი ზომა\n\nსხვისი ფეხსაცმელი შენი ზომის არ არის. სტრატეგიის მთავარი არსი გაიგე და საკუთარი გახადე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: хүний стратегийг өөрийн болгох",
-   "srcMtime": 1796395610819.222,
+   "caption": "AI ასისტენტი ვაჭრობის პლატფორმაზე\n\nხელოვნური ინტელექტი ვაჭრობაში დამხმარე შეიძლება იყოს, მაგრამ ყოველი გადაწყვეტილება შენგან უნდა გავიდეს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Тайваний семинар: брокерийн платформ дээрх AI туслах",
+   "srcMtime": 1796387278777.0676,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/670162055af8dbe566bd2c3010e51167860b7190/schedule/georgia/archive/GA049.mp4",
-   "bytes": 16370851
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA076.mp4",
+   "bytes": 22330030
   },
   {
    "id": "GL-185942_08",
@@ -4514,22 +4514,22 @@
    "bytes": 9279299
   },
   {
-   "id": "GA050",
+   "id": "GA079",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "podcast_new",
    "date": "2026-12-23",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "შეცდომებიდან სწავლა\n\nვინც შეცდომებიდან არ სწავლობს, ვაჭრობის შეგრძნებაზე ხდება მიჯაჭვული. ტრეიდერმა შეცდომებით უნდა ისწავლოს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: алдаанаасаа суралцахгүй хүн мэдрэмжид донтдог",
-   "srcMtime": 1796396762729.7483,
+   "caption": "როგორი ტრეიდერი ხარ?\n\nტესტი კი არა, ფულისადმი დამოკიდებულება და რეაქცია გაურკვევლობაზე გიჩვენებს, როგორი ტრეიდერი ხარ.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: чи ямар трейдер вэ, тодорхойгүй нөхцөл дэх реакц",
+   "srcMtime": 1796392482303.298,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/670162055af8dbe566bd2c3010e51167860b7190/schedule/georgia/archive/GA050.mp4",
-   "bytes": 10639288
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0163f19d8f9ec7fcbb09db6e56bbd1a74aa21b2a/schedule/georgia/archive/GA079.mp4",
+   "bytes": 10187969
   },
   {
    "id": "GL-185942_10",
@@ -4687,22 +4687,22 @@
    "bytes": 9450206
   },
   {
-   "id": "GA040",
+   "id": "GA049",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "podcast",
    "date": "2026-12-24",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "მაღალი ლოტი და სტრესი\n\nთუ პატარა მოძრაობაზეც გული გიჩქარდება, შეიძლება ლოტი გადაგიტვირთავს. წინასწარ გათვალე, რამდენის დაკარგვა შეგიძლია.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: хэт өндөр лот + төлөвлөөгүй алдагдал = стресс",
-   "srcMtime": 1796400987839.0496,
+   "caption": "სხვისი სტრატეგია და შენი ზომა\n\nსხვისი ფეხსაცმელი შენი ზომის არ არის. სტრატეგიის მთავარი არსი გაიგე და საკუთარი გახადე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: хүний стратегийг өөрийн болгох",
+   "srcMtime": 1796395610819.222,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA040.mp4",
-   "bytes": 19852651
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/670162055af8dbe566bd2c3010e51167860b7190/schedule/georgia/archive/GA049.mp4",
+   "bytes": 16370851
   },
   {
    "id": "GL-191025_01",
@@ -4860,7 +4860,7 @@
    "bytes": 9724616
   },
   {
-   "id": "GA052",
+   "id": "GA050",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4870,12 +4870,12 @@
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "სამი რჩევა ტრეიდერს\n\nიყავი მარტივი, მიიღე, რომ საკუთარი თავის წინააღმდეგი თავად ხარ, და გახსოვდეს: საიდუმლო წმინდა გრაალი არ არსებობს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: гурван зөвлөгөө",
-   "srcMtime": 1796400132303.4763,
+   "caption": "შეცდომებიდან სწავლა\n\nვინც შეცდომებიდან არ სწავლობს, ვაჭრობის შეგრძნებაზე ხდება მიჯაჭვული. ტრეიდერმა შეცდომებით უნდა ისწავლოს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: алдаанаасаа суралцахгүй хүн мэдрэмжид донтдог",
+   "srcMtime": 1796396762729.7483,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA052.mp4",
-   "bytes": 14379315
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/670162055af8dbe566bd2c3010e51167860b7190/schedule/georgia/archive/GA050.mp4",
+   "bytes": 10639288
   },
   {
    "id": "GL-191025_03",
@@ -5056,22 +5056,22 @@
    "bytes": 11047896
   },
   {
-   "id": "GA057",
+   "id": "GA040",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "formula",
    "date": "2026-12-26",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "წიგნი და ერთი სათაური\n\nერთმა სათაურმა თავიდან არ გამიშვა: საიდუმლო არ არსებობს. საიდუმლო ფსიქოლოგია და საკუთარი თავი აღმოჩნდა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: нууц гэж байхгүй ном",
-   "srcMtime": 1796400399491.937,
+   "caption": "მაღალი ლოტი და სტრესი\n\nთუ პატარა მოძრაობაზეც გული გიჩქარდება, შეიძლება ლოტი გადაგიტვირთავს. წინასწარ გათვალე, რამდენის დაკარგვა შეგიძლია.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: хэт өндөр лот + төлөвлөөгүй алдагдал = стресс",
+   "srcMtime": 1796400987839.0496,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA057.mp4",
-   "bytes": 10114611
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA040.mp4",
+   "bytes": 19852651
   },
   {
    "id": "GL-191025_05",
@@ -5284,22 +5284,22 @@
    "bytes": 11626020
   },
   {
-   "id": "GA044",
+   "id": "GA052",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "devter",
+   "cat": "podcast",
    "date": "2026-12-27",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "როგორ გამოვთვალოთ სწორი ლოტი\n\nსწორი ლოტი სამი რიცხვიდან გამოდის: ბალანსი, რისკი და მანძილი სტოპ-ლოსამდე. მაგალითი Devter-ზე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Devter: зөв лот тооцох",
-   "srcMtime": 1796399649110.6638,
+   "caption": "სამი რჩევა ტრეიდერს\n\nიყავი მარტივი, მიიღე, რომ საკუთარი თავის წინააღმდეგი თავად ხარ, და გახსოვდეს: საიდუმლო წმინდა გრაალი არ არსებობს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: гурван зөвлөгөө",
+   "srcMtime": 1796400132303.4763,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1038bcc60abffce33be3daef1d5367a6be14e4fb/schedule/georgia/archive/GA044.mp4",
-   "bytes": 10613632
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA052.mp4",
+   "bytes": 14379315
   },
   {
    "id": "GL-191025_07",
@@ -5512,22 +5512,22 @@
    "bytes": 11686843
   },
   {
-   "id": "GA041",
+   "id": "GA057",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "podcast",
    "date": "2026-12-28",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "რამდენიმე მოგების მერე\n\nზედიზედ რამდენიმე ტეიკ-პროფიტის მერე თავდაჯერებულობა იზრდება, დისციპლინა კი იკარგება. ლოტ-მენეჯმენტი და რისკის წესები ყოველთვის უნდა დაიცვა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: дараалсан TP-ний дараах хэт итгэл",
-   "srcMtime": 1796401576299.6724,
+   "caption": "წიგნი და ერთი სათაური\n\nერთმა სათაურმა თავიდან არ გამიშვა: საიდუმლო არ არსებობს. საიდუმლო ფსიქოლოგია და საკუთარი თავი აღმოჩნდა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: нууц гэж байхгүй ном",
+   "srcMtime": 1796400399491.937,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA041.mp4",
-   "bytes": 25988916
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA057.mp4",
+   "bytes": 10114611
   },
   {
    "id": "GL-191025_09",
@@ -5740,22 +5740,22 @@
    "bytes": 11239071
   },
   {
-   "id": "GA045",
+   "id": "GA044",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast",
+   "cat": "devter",
    "date": "2026-12-29",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "საიდუმლო არ არსებობს\n\nხანდახან საიდუმლო წიგნის პირველი ნახევარია და საკუთარ თავზე მუშაობაა. ფსიქოლოგია ტრეიდერს შემდეგ დონეზე გადასვლაში ეხმარება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: нууц гэж байхгүй, сэтгэл зүй",
-   "srcMtime": 1796402520329.39,
+   "caption": "როგორ გამოვთვალოთ სწორი ლოტი\n\nსწორი ლოტი სამი რიცხვიდან გამოდის: ბალანსი, რისკი და მანძილი სტოპ-ლოსამდე. მაგალითი Devter-ზე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Devter: зөв лот тооцох",
+   "srcMtime": 1796399649110.6638,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/34ededcdfe89a1c371eab6554d1c2192c5612f36/schedule/georgia/archive/GA045.mp4",
-   "bytes": 24387690
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1038bcc60abffce33be3daef1d5367a6be14e4fb/schedule/georgia/archive/GA044.mp4",
+   "bytes": 10613632
   },
   {
    "id": "GL-191025_11",
@@ -5952,7 +5952,7 @@
    "bytes": 9181038
   },
   {
-   "id": "GA042",
+   "id": "GA041",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -5962,12 +5962,12 @@
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "სტოპ-ლოსის მოშორება\n\nსტოპ-ლოსის მოშორების სურვილი ხშირად შეცდომის შიშია. ტრეიდში შესვლის მერე სტოპი მხოლოდ მოგების მხარეს გადაიტანე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: stop loss холдуулах = буруу байхаас айх",
-   "srcMtime": 1796401965636.6125,
+   "caption": "რამდენიმე მოგების მერე\n\nზედიზედ რამდენიმე ტეიკ-პროფიტის მერე თავდაჯერებულობა იზრდება, დისციპლინა კი იკარგება. ლოტ-მენეჯმენტი და რისკის წესები ყოველთვის უნდა დაიცვა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: дараалсан TP-ний дараах хэт итгэл",
+   "srcMtime": 1796401576299.6724,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA042.mp4",
-   "bytes": 16197506
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA041.mp4",
+   "bytes": 25988916
   },
   {
    "id": "GL-191025_13",
@@ -6057,6 +6057,24 @@
    "bytes": 11156515
   },
   {
+   "id": "GA045",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "podcast",
+   "date": "2026-12-31",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "საიდუმლო არ არსებობს\n\nხანდახან საიდუმლო წიგნის პირველი ნახევარია და საკუთარ თავზე მუშაობაა. ფსიქოლოგია ტრეიდერს შემდეგ დონეზე გადასვლაში ეხმარება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: нууц гэж байхгүй, сэтгэл зүй",
+   "srcMtime": 1796402520329.39,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/34ededcdfe89a1c371eab6554d1c2192c5612f36/schedule/georgia/archive/GA045.mp4",
+   "bytes": 24387690
+  },
+  {
    "id": "GL-191025_15",
    "account": "georgia",
    "type": "reel",
@@ -6087,6 +6105,24 @@
    "video": "https://drive.usercontent.google.com/download?id=1Md-vynnYo70WIc4og-x9j5rHNkBztw69&export=download&confirm=t",
    "bytes": 44903995,
    "file": "20260506_190706_01_pending_order_stop_ba_limit_KA_v1_final.mp4"
+  },
+  {
+   "id": "GA051",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "podcast",
+   "date": "2027-01-01",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ენდე საკუთარ თავს\n\nხალხი ხშირად სტრატეგიას ენდობა და არა საკუთარ თავს. ჩიტი ტოტზე იმიტომ ზის, რომ საკუთარ ფრენას ენდობა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: стратегид биш өөртөө итгэх",
+   "srcMtime": 1796406061769.7092,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA051.mp4",
+   "bytes": 28401023
   },
   {
    "id": "GL-190706_02",
@@ -6121,6 +6157,24 @@
    "file": "20260506_190706_03_market_structure_ehelj_sur_KA_v1_final.mp4"
   },
   {
+   "id": "GA058",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "podcast",
+   "date": "2027-01-02",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "სტრატეგია შენს ზომაზე\n\nნებისმიერი მეთოდი შეიძლება მუშაობდეს, თუ ადამიანი მას საკუთარს გახდის და მთავარ ლოგიკას არ დაარღვევს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: стратегийг өөрийн болгох",
+   "srcMtime": 1796406816658.1792,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA058.mp4",
+   "bytes": 17863062
+  },
+  {
    "id": "GL-190706_04",
    "account": "georgia",
    "type": "reel",
@@ -6153,6 +6207,24 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA004.mp4",
    "bytes": 21167291
+  },
+  {
+   "id": "GA042",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "formula",
+   "date": "2027-01-03",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "სტოპ-ლოსის მოშორება\n\nსტოპ-ლოსის მოშორების სურვილი ხშირად შეცდომის შიშია. ტრეიდში შესვლის მერე სტოპი მხოლოდ მოგების მხარეს გადაიტანე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: stop loss холдуулах = буруу байхаас айх",
+   "srcMtime": 1796401965636.6125,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA042.mp4",
+   "bytes": 16197506
   },
   {
    "id": "GA005",
@@ -6657,6 +6729,42 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/34ededcdfe89a1c371eab6554d1c2192c5612f36/schedule/georgia/archive/GA035.mp4",
    "bytes": 14158243
+  },
+  {
+   "id": "GA019",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "lesson",
+   "date": "2027-01-18",
+   "time": "09:30",
+   "ig": true,
+   "fb": true,
+   "caption": "რომელ ჩარჩოზე ვდებთ სტოპ-ლოსს?\n\nშესვლას ყველაზე პატარა ჩარჩოში ვეძებთ, TP-ს კი უფრო დიდზე. ნახე მაგალითი 30 წუთისა და 1 წუთის ჩარტზე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Аль цагийн хүрээнд stop loss тавих вэ",
+   "srcMtime": 1796406812770.243,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA019.mp4",
+   "bytes": 24296103
+  },
+  {
+   "id": "GA028",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "lesson",
+   "date": "2027-01-18",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ორი ანგარიში: ძირითადი და ექსპერიმენტული\n\nერთი ანგარიში წესებისა და რისკის მენეჯმენტისთვის, მეორე ემოციების გამოსავალისთვის. აი, როგორ შეიძლება მათი გამიჯვნა.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Хоёр данс: үндсэн ба туршилтын",
+   "srcMtime": 1796407188685.538,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/feaad43983faff6db50cbaf123b7112faac24747/schedule/georgia/archive/GA028.mp4",
+   "bytes": 13801343
   }
  ]
 }
