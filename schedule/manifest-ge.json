@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T05:51:25.688Z",
+ "generated": "2026-12-04T06:30:21.510Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -522,6 +522,21 @@
    ]
   },
   {
+   "id": "SR31",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-05",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკას ჰგონია, რომ დონე გადავიდა. მამა კი ბოლო სასტვენს ელოდება.\nშენ ხშირად ჩქარობ სანთლის დახურვამდე?\nმოგვწერე პირადში.\n\n🇬🇧 Nika thinks the level has broken. Dad waits for the final whistle. Do you often rush before the candle closes? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "candle_close",
+   "topic_mn": "მამა და შვილი · სანთლის დახურვა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/4671a747492fc4163ce5d09b6357cae0de465fb7/schedule/stories/reels/SR31.mp4",
+   "bytes": 10134485
+  },
+  {
    "id": "O5",
    "account": "tools",
    "type": "carousel",
@@ -832,6 +847,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T7/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T7/08.jpg"
    ]
+  },
+  {
+   "id": "SR32",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-07",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლუკას სტოპი პარასკევს იდგა, ორშაბათს ბაზარი კი სხვა ფასზე გაიხსნა.\nშენ რას აკეთებ შაბათ-კვირას ღია ვაჭრობასთან?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Luka's stop sat there on Friday, but on Monday the market opened at another price. What do you do with open trades over the weekend? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ბებო",
+   "feature": "replay",
+   "topic_mn": "ბებო და ლუკა · ფასის ნახტომი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/4671a747492fc4163ce5d09b6357cae0de465fb7/schedule/stories/reels/SR32.mp4",
+   "bytes": 11312455
   },
   {
    "id": "O6",
