@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T10:38:18.408Z",
+ "generated": "2026-12-04T11:03:13.059Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -1091,6 +1091,21 @@
    ]
   },
   {
+   "id": "SR36",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-08",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკა სამჯერ ზედიზედ წააგო და ფიქრობს, რომ ახლა აუცილებლად მოიგებს. მამა ნარდის კამათელს იხსენებს.\nშენ როდის გიფიქრია: „ახლა ჩემი რიგია“?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nika lost three times in a row and is sure he will win now. Dad recalls the backgammon dice. When did you think \"it's my turn now\"? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "stats",
+   "topic_mn": "მამა და ნიკა · წაგების რიგი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR36.mp4",
+   "bytes": 11677144
+  },
+  {
    "id": "O8",
    "account": "tools",
    "type": "carousel",
@@ -1303,6 +1318,21 @@
    ]
   },
   {
+   "id": "SR35",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-09",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დათო გუშინდელ გრაფიკს უყურებს და ამბობს: „ხომ ვიცოდი“. ნინო ჩანაწერს ეკითხება.\nშენ რას წერ ვაჭრობამდე?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Dato looks at yesterday's chart and says \"I knew it\". Nino asks about his notes. What do you write before a trade? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "replay",
+   "topic_mn": "ნინო და დათო · უკანა ხედვა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR35.mp4",
+   "bytes": 11028078
+  },
+  {
    "id": "O9",
    "account": "tools",
    "type": "carousel",
@@ -1512,6 +1542,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T10/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T10/08.jpg"
    ]
+  },
+  {
+   "id": "SR37",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-10",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლუკას წესი ბოლო კვირას ყოველდღე მუშაობს. დედა კოსტუმს ახსენებს, რომელიც ერთზეა მორგებული.\nშენი წესი რამდენ სხვადასხვა დღეზე გამოგიცდია?\nმოგვწერე პირადში.\n\n🇬🇧 Luka's rule worked every day last week. Mom mentions a suit tailored to one person. On how many different days has your rule been tested? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "replay",
+   "topic_mn": "დედა და ლუკა · წესის გადამოწმება",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR37.mp4",
+   "bytes": 11879536
   },
   {
    "id": "O12",
@@ -1726,6 +1771,21 @@
    ]
   },
   {
+   "id": "SR38",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-11",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფასმა ახალი მაღალი დადო, RSI-მ კი არა. დათო მორბენალს იხსენებს.\nშენ გრაფიკის გარდა მის ძალასაც უყურებ?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Price made a new high, RSI did not. Dato thinks of a runner. Besides the chart, do you watch its strength? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "rsi",
+   "topic_mn": "დათო და ნიკა · RSI",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR38.mp4",
+   "bytes": 10528700
+  },
+  {
    "id": "O11",
    "account": "tools",
    "type": "carousel",
@@ -1936,6 +1996,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T12/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T12/08.jpg"
    ]
+  },
+  {
+   "id": "SR39",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-12",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნინო თითქმის ბრტყელ სანთელს ხედავს. ლუკა ფრეს ახსენებს მატჩში.\nშენ რას აკეთებ, როცა გრაფიკი პასუხს არ გაძლევს?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nino sees an almost flat candle. Luka thinks of a draw in a match. What do you do when the chart gives no answer? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "draw",
+   "topic_mn": "ლუკა და ნინო · გაორებული სანთელი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR39.mp4",
+   "bytes": 10207148
   },
   {
    "id": "O10",
@@ -2150,6 +2225,21 @@
    ]
   },
   {
+   "id": "SR40",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-13",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ბებოს ხაჭაპურის ფასი ახსოვს, ნიკას კი ინფლაციის ცნობა. ორივე ერთსა და იმავეს ამბობს.\nშენ ხაჭაპურის რა ფასი გახსოვს?\nმოგვწერე პირადში.\n\n🇬🇧 Grandma remembers the price of khachapuri, Nika the inflation report. They say the same thing. What price of khachapuri do you remember? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ბებო",
+   "feature": "calendar",
+   "topic_mn": "ბებო და ნიკა · ინფლაცია",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR40.mp4",
+   "bytes": 11418852
+  },
+  {
    "id": "O13",
    "account": "tools",
    "type": "carousel",
@@ -2304,6 +2394,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/08.jpg"
    ]
+  },
+  {
+   "id": "SR41",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-14",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნინო მამას უხსნის, როგორ უკავშირდება ცენტრალური ბანკის პროცენტი იპოთეკას და ვალუტას.\nშენთვის სესხის პროცენტი ბაზარზეც ჩანს?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Nino explains to Dad how the central bank rate connects to the mortgage and the currency. Do you see the loan rate on the market too? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "news",
+   "topic_mn": "მამა და ნინო · საპროცენტო განაკვეთი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR41.mp4",
+   "bytes": 10384497
   },
   {
    "id": "O14",
@@ -2633,6 +2738,21 @@
    ]
   },
   {
+   "id": "SR42",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ცნობა პროგნოზივით გამოვიდა და ფასი არ დაიძრა. დათო თავის ქორწილის თარიღს იხსენებს.\nშენ რას ელი, როცა ყველამ ყველაფერი იცის?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 The report came out as forecast and the price did not move. Dato thinks of his wedding date. What do you do when everybody already knows? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "news",
+   "topic_mn": "დათო და ნიკა · ფასში შესული ცნობა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR42.mp4",
+   "bytes": 11160678
+  },
+  {
    "id": "O16",
    "account": "tools",
    "type": "carousel",
@@ -2787,6 +2907,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T17/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T17/08.jpg"
    ]
+  },
+  {
+   "id": "SR43",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ოქრო გაიზარდა, ვერცხლი კი თითქმის არა. ნინო ორ ძმას ახსენებს, რომლებიც ერთად მიდიან.\nშენ რამდენად ხშირად ამოწმებ, რა უკავშირდება შენს ბაზარს?\nმოგვწერე პირადში.\n\n🇬🇧 Gold rose, silver barely. Nino mentions two brothers who walk together. How often do you check what is linked to your market? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "correlation",
+   "topic_mn": "ლუკა და ნინო · კორელაცია",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR43.mp4",
+   "bytes": 10385161
   },
   {
    "id": "O21",
@@ -2945,6 +3080,21 @@
    ]
   },
   {
+   "id": "SR44",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-18",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკა კიდევ ყიდულობს, რომ საშუალო ფასი დაიწიოს. დედა ლპობად პომიდორს ახსენებს.\nშენ რატომ დაამატე ცუდ ვაჭრობას?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Nika buys again to lower his average price. Mom mentions a rotten tomato. Why did you add to a losing trade? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "calculator",
+   "topic_mn": "დედა და ნიკა · საშუალო შესვლა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR44.mp4",
+   "bytes": 9736143
+  },
+  {
    "id": "O22",
    "account": "tools",
    "type": "carousel",
@@ -3099,6 +3249,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T19/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T19/08.jpg"
    ]
+  },
+  {
+   "id": "SR45",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-19",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლუკა ამჩნევს, რომ ფასი მრგვალ რიცხვზე ჩერდება. მამა მაღაზიის ფასებს ახსენებს.\nშენ რომელ მრგვალ რიცხვს უყურებ?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Luka notices price stopping at a round number. Dad mentions shop prices. Which round number do you watch? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "levels",
+   "topic_mn": "მამა და ლუკა · მრგვალი რიცხვები",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR45.mp4",
+   "bytes": 10766307
   },
   {
    "id": "O23",
@@ -3257,6 +3422,21 @@
    ]
   },
   {
+   "id": "SR48",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-20",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ახალი წლის წინ ბაზარზე ცოტა ხალხია და გრაფიკი ხტუნავს. დედა ცარიელ ბაზარს ახსენებს.\nშენ დღესასწაულის კვირას ვაჭრობ?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Before New Year the market is thin and the chart jumps. Mom mentions an empty market. Do you trade during holiday week? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "replay",
+   "topic_mn": "დედა და ნიკა · დღესასწაულის ბაზარი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR48.mp4",
+   "bytes": 10512850
+  },
+  {
    "id": "O26",
    "account": "tools",
    "type": "carousel",
@@ -3411,6 +3591,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T21/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T21/08.jpg"
    ]
+  },
+  {
+   "id": "SR50",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-21",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დათომ ვაჭრობა გამოტოვა, რადგან ფასს ორი პუნქტით არ შეეხო.\nშენ რამდენჯერ გამოტოვე კარგი ვაჭრობა იდეალური ფასის გამო?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Dato skipped a trade because price missed his level by two points. How many good trades did you skip for an ideal price? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "drawing",
+   "topic_mn": "დათო და ნიკა · იდეალური შესვლა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR50.mp4",
+   "bytes": 10307387
   },
   {
    "id": "O25",
@@ -3569,6 +3764,21 @@
    ]
   },
   {
+   "id": "SR51",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ოქრო ძალიან დაეცა და ნიკას ჰგონია, რომ ახლა იაფია. მამა ჩამოვარდნილ დანას ახსენებს.\nშენ ხელს უშვერ ჩამოვარდნილ დანას?\nმოგვწერე პირადში.\n\n🇬🇧 Gold fell hard and Nika thinks it is cheap now. Dad mentions a falling knife. Do you reach for a falling knife? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "levels",
+   "topic_mn": "მამა და ნიკა · ჩამოვარდნილი დანა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR51.mp4",
+   "bytes": 10542988
+  },
+  {
    "id": "O24",
    "account": "tools",
    "type": "carousel",
@@ -3725,6 +3935,21 @@
    ]
   },
   {
+   "id": "SR52",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-23",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლუკა ხუთ ტალღას ითვლის, დათო კი ოთხს. ორივეს თავისი დათვლა აქვს.\nშენ შენს დათვლას წინასწარ წერ?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Luka counts five waves, Dato four. Each has his own count. Do you write your count down in advance? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "drawing",
+   "topic_mn": "ლუკა და დათო · ტალღების დათვლა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR52.mp4",
+   "bytes": 10680631
+  },
+  {
    "id": "O27",
    "account": "tools",
    "type": "carousel",
@@ -3849,6 +4074,21 @@
    ]
   },
   {
+   "id": "SR53",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-24",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნინო დიდ სანთელს ხედავს, რომელიც წინას მთლიანად ფარავს. ლუკა ახალ თოვლს ახსენებს.\nშენ რას აკეთებ, როცა ერთი სანთელი ყველაფერს გიცვლის?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nino sees a big candle covering the previous one. Luka mentions fresh snow. What do you do when one candle changes everything? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ნინო",
+   "feature": "replay",
+   "topic_mn": "ნინო და ლუკა · გადამფარავი სანთელი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR53.mp4",
+   "bytes": 10391943
+  },
+  {
    "id": "O28",
    "account": "tools",
    "type": "carousel",
@@ -3955,6 +4195,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T25/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T25/08.jpg"
    ]
+  },
+  {
+   "id": "SR46",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-25",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლუკამ ხუთი სტრატეგია სცადა და ვერცერთი ვერ გაიგო. ბებო ხინკლის სახლს ახსენებს.\nშენ რომელ ერთ კერძს აკეთებ ყველაზე კარგად?\nმოგვწერე პირადში.\n\n🇬🇧 Luka tried five strategies and understood none. Grandma mentions a khinkali house. Which one dish do you cook best? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ბებო",
+   "feature": "journal",
+   "topic_mn": "ბებო და ლუკა · ერთი სეტაპი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR46.mp4",
+   "bytes": 10288961
   },
   {
    "id": "O29",
@@ -4065,6 +4320,21 @@
    ]
   },
   {
+   "id": "SR47",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-26",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკა მიზნამდე მისვლამდე გამოვიდა. ნინო გეგმას და ფაქტს ადარებს.\nშენ რამდენჯერ გამოხვედი ადრე?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nika left before reaching the target. Nino compares the plan with the fact. How many times did you exit early? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ნინო",
+   "feature": "stats",
+   "topic_mn": "ნინო და ნიკა · გეგმიური და რეალური R",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR47.mp4",
+   "bytes": 11226525
+  },
+  {
    "id": "O30",
    "account": "tools",
    "type": "carousel",
@@ -4171,6 +4441,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T28/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T28/08.jpg"
    ]
+  },
+  {
+   "id": "SR54",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-27",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ოქრო დღეს უკვე ბევრი წავიდა. დედა ტაქსის მრიცხველს ახსენებს.\nშენ იცი, რამდენს გადის შენი ბაზარი ჩვეულებრივ დღეში?\nმოგვწერე პირადში.\n\n🇬🇧 Gold has already moved a lot today. Mom mentions a taxi meter. Do you know how far your market usually goes in a day? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "levels",
+   "topic_mn": "დედა და ლუკა · დღის დიაპაზონი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR54.mp4",
+   "bytes": 10493874
   },
   {
    "id": "O19",
@@ -4281,6 +4566,21 @@
    ]
   },
   {
+   "id": "SR49",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-28",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკას წაგების მერე „ცუდად“ იყო. ნინო ამბობს: ქარსაც და ნისლსაც სახელი აქვს.\nშენ ბოლოს რა დაარქვი შენს გრძნობას?\nმოგვწერე პირადში.\n\n🇬🇧 After a loss Nika felt \"bad\". Nino says wind and fog have names. What did you last name your feeling? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ნინო",
+   "feature": "journal",
+   "topic_mn": "ნინო და ნიკა · გრძნობის სახელი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR49.mp4",
+   "bytes": 11228901
+  },
+  {
    "id": "O18",
    "account": "tools",
    "type": "carousel",
@@ -4389,6 +4689,21 @@
    ]
   },
   {
+   "id": "SR55",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-29",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნინომ ახალი წლის მიზნად თანხა დაისახა. მამა გვთავაზობს მიზანს, რომელიც შენზეა.\nშენ რომელ მიზანს აკონტროლებ სრულად?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Nino set a money goal for the new year. Dad suggests a goal that is up to her. Which goal do you fully control? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "score",
+   "topic_mn": "მამა და ნინო · პროცესის მიზანი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR55.mp4",
+   "bytes": 10424606
+  },
+  {
    "id": "O17",
    "account": "tools",
    "type": "carousel",
@@ -4495,6 +4810,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T30/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T30/08.jpg"
    ]
+  },
+  {
+   "id": "SR56",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დედა ნიკას ეკითხება, როგორ მიდის საქმე. ნიკა რიცხვების გარეშე აჩვენებს პროცესს.\nშენ ვის აჩვენებ შენს პროცესს?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Mom asks Nika how it is going. He shows the process without numbers. Who do you show your process to? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "share",
+   "topic_mn": "დედა და ნიკა · გაზიარებული ანგარიში",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR56.mp4",
+   "bytes": 10763579
   },
   {
    "id": "O20",
