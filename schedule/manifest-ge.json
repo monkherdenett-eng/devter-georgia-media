@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:21:43.146Z",
+ "generated": "2026-12-04T18:29:39.738Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -5133,6 +5133,22 @@
    ]
   },
   {
+   "id": "ST39",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-26",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რა არის მხარდაჭერა და წინააღმდეგობა? 🧱\nდონეები, სადაც ფასი ადრე შემობრუნდა, რატომ არის ზონა უკეთესი ვიდრე ხაზი და რა უნდა გახსოვდეს.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 What are support and resistance? 🧱\nLevels where price turned before, why a zone beats a line and what to remember.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Дэмжлэг ба эсэргүүцэл",
+   "srcMtime": 1796408720873.9841,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/853dd8c22872a24a23c789ce9481c0a588d3748b/schedule/start/reels/ST39.mp4",
+   "bytes": 12251003
+  },
+  {
    "id": "S26",
    "account": "stories",
    "type": "carousel",
@@ -5234,6 +5250,22 @@
    "topic_mn": "Бороотой долоо хоног",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/reels/SR26.mp4",
    "bytes": 11047896
+  },
+  {
+   "id": "ST40",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-26",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "როგორ ამოვიცნოთ ტრენდი? ↗️\nზრდა, კლება და გვერდითი მოძრაობა: მაქსიმუმებისა და მინიმუმების შედარება.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 How do you recognise a trend? ↗️\nUp, down and sideways: comparing highs and lows.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Тренд: өсөлт, уналт, хажуу",
+   "srcMtime": 1796408879054.6401,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/853dd8c22872a24a23c789ce9481c0a588d3748b/schedule/start/reels/ST40.mp4",
+   "bytes": 12128270
   },
   {
    "id": "GA049",
