@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T12:50:00.990Z",
+ "generated": "2026-12-04T13:07:01.092Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -724,22 +724,22 @@
    ]
   },
   {
-   "id": "GA081",
+   "id": "GA039",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast_new",
+   "cat": "formula",
    "date": "2026-12-06",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "დაანგრიე ძველი აზროვნება\n\nახლის ჩანერგვა ცარიელ ფურცელზე წერაზე რთულია, თუ ძველ აზროვნებას არ წაშლი. ზოგს ეს არ სურს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: хуучин сэтгэлгээгээ нураа",
-   "srcMtime": 1796386451503.7646,
+   "caption": "ახალი სტრატეგია ყოველ კვირას?\n\nორ-სამი სტოპ-ლოსი სტატისტიკა არ არის. რეალური შედეგის სანახავად ტესტში მინიმუმ ოცდაათი ტრეიდია საჭირო.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: байнга стратеги солих + эргэлзээ",
+   "srcMtime": 1796386420760.5913,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA081.mp4",
-   "bytes": 8951279
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA039.mp4",
+   "bytes": 26330620
   },
   {
    "id": "ta6",
@@ -913,7 +913,7 @@
    ]
   },
   {
-   "id": "GA082",
+   "id": "GA081",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -923,12 +923,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "55%-იანი win rate და RR\n\nტრეიდების ნაწილში ზარალი ტრეიდინგის ნორმალური ნაწილია. win rate და risk reward ერთად განსაზღვრავს შედეგს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: win rate ба RR",
-   "srcMtime": 1796387091148.4673,
+   "caption": "დაანგრიე ძველი აზროვნება\n\nახლის ჩანერგვა ცარიელ ფურცელზე წერაზე რთულია, თუ ძველ აზროვნებას არ წაშლი. ზოგს ეს არ სურს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: хуучин сэтгэлгээгээ нураа",
+   "srcMtime": 1796386451503.7646,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA082.mp4",
-   "bytes": 7956842
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA081.mp4",
+   "bytes": 8951279
   },
   {
    "id": "STC01",
@@ -1142,22 +1142,22 @@
    ]
   },
   {
-   "id": "GA039",
+   "id": "GA076",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "promo_trim",
    "date": "2026-12-08",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "ახალი სტრატეგია ყოველ კვირას?\n\nორ-სამი სტოპ-ლოსი სტატისტიკა არ არის. რეალური შედეგის სანახავად ტესტში მინიმუმ ოცდაათი ტრეიდია საჭირო.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: байнга стратеги солих + эргэлзээ",
-   "srcMtime": 1796386420760.5913,
+   "caption": "AI ასისტენტი ვაჭრობის პლატფორმაზე\n\nხელოვნური ინტელექტი ვაჭრობაში დამხმარე შეიძლება იყოს, მაგრამ ყოველი გადაწყვეტილება შენგან უნდა გავიდეს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Тайваний семинар: брокерийн платформ дээрх AI туслах",
+   "srcMtime": 1796387278777.0676,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA039.mp4",
-   "bytes": 26330620
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA076.mp4",
+   "bytes": 22330030
   },
   {
    "id": "STC02",
@@ -1258,22 +1258,20 @@
    "file": "20260408_185434_05_5min_sell_yagaad_stop_bolov_KA_v2_final.mp4"
   },
   {
-   "id": "GA076",
+   "id": "GL-185434_06",
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "feed": false,
-   "cat": "promo_trim",
    "date": "2026-12-09",
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "AI ასისტენტი ვაჭრობის პლატფორმაზე\n\nხელოვნური ინტელექტი ვაჭრობაში დამხმარე შეიძლება იყოს, მაგრამ ყოველი გადაწყვეტილება შენგან უნდა გავიდეს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Тайваний семинар: брокерийн платформ дээрх AI туслах",
-   "srcMtime": 1796387278777.0676,
-   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA076.mp4",
-   "bytes": 22330030
+   "caption": "წესი №1: შესვლამდე ბევრ timeframe-ზე ანალიზი\n\nმხოლოდ ერთ ჩარტს უყურებ? შესვლამდე ყოველთვის რამდენიმე timeframe-ზე გააკეთე ანალიზი. დიდ timeframe-ს, მაგალითად ოთხსაათიანს, კვირაში ერთხელ აანალიზებ და მთავარ მიმართულებას ჩაინიშნავ. მერე უბრალოდ შეხედავ, შეიცვალა თუ არა, და პატარა timeframe-ზე ჩადიხარ. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რამდენ timeframe-ს უყურებ შესვლამდე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Дүрэм №1: орохоосоо өмнө олон timeframe дээр анализ",
+   "video": "https://drive.usercontent.google.com/download?id=1IrXQayKQR8nDluTate0b4EATTYf4mJ0n&export=download&confirm=t",
+   "bytes": 48307145,
+   "file": "20260408_185434_06_durem1_oroxoos_omno_olon_tsag_KA_v2_final.mp4"
   },
   {
    "id": "T9",
@@ -1373,20 +1371,22 @@
    ]
   },
   {
-   "id": "GL-185434_06",
+   "id": "GA066",
    "account": "georgia",
    "type": "reel",
    "extra": true,
+   "feed": false,
+   "cat": "event",
    "date": "2026-12-09",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "წესი №1: შესვლამდე ბევრ timeframe-ზე ანალიზი\n\nმხოლოდ ერთ ჩარტს უყურებ? შესვლამდე ყოველთვის რამდენიმე timeframe-ზე გააკეთე ანალიზი. დიდ timeframe-ს, მაგალითად ოთხსაათიანს, კვირაში ერთხელ აანალიზებ და მთავარ მიმართულებას ჩაინიშნავ. მერე უბრალოდ შეხედავ, შეიცვალა თუ არა, და პატარა timeframe-ზე ჩადიხარ. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რამდენ timeframe-ს უყურებ შესვლამდე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Дүрэм №1: орохоосоо өмнө олон timeframe дээр анализ",
-   "video": "https://drive.usercontent.google.com/download?id=1IrXQayKQR8nDluTate0b4EATTYf4mJ0n&export=download&confirm=t",
-   "bytes": 48307145,
-   "file": "20260408_185434_06_durem1_oroxoos_omno_olon_tsag_KA_v2_final.mp4"
+   "caption": "2026 წლის ბოლო ტრენინგი\n\nწარმატებით დასრულდა ტრენინგი: ცოდნა, პრაქტიკა და მონაწილეების ჯგუფი.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "2026 оны сүүлийн сургалт амжилттай дууслаа",
+   "srcMtime": 1796387278736.958,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA066.mp4",
+   "bytes": 14637819
   },
   {
    "id": "STC03",
@@ -1470,30 +1470,12 @@
    "bytes": 8003584
   },
   {
-   "id": "GA083",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "feed": false,
-   "cat": "podcast_new",
-   "date": "2026-12-09",
-   "time": "21:30",
-   "ig": true,
-   "fb": true,
-   "caption": "დემოს გარეშე რეალურ ფულზე?\n\nრა მოხდება, თუ ლოტის შესახებ არაფერი იცი და პირდაპირ რეალური ფულით შეხვალ ბაზარზე?\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: демогүй шууд жинхэнэ мөнгөөр эхлэх уу",
-   "srcMtime": 1796387341436.7734,
-   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA083.mp4",
-   "bytes": 9784838
-  },
-  {
    "id": "GL-185434_07",
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2026-12-10",
-   "time": "09:30",
+   "date": "2026-12-09",
+   "time": "21:30",
    "ig": true,
    "fb": true,
    "caption": "წესი №2: დიდიდან პატარისკენ (Where's Waldo)\n\nპატარა ჩარტით იწყებ? დიდი timeframe market-ის მთავარ მიმართულებას გაჩვენებს, პატარაზე კი უბრალოდ მას მიყვები. როგორც «Where's Waldo»-ში: ჯერ მთელ სურათს უყურებ, ნაწილებად ყოფ და მერე ნაწილ-ნაწილ ეძებ. ასე ყველაზე სწრაფია. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
@@ -1502,6 +1484,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1nxMQGFw13dOcn3yquIXPLb1oWkJ1Pdbk&export=download&confirm=t",
    "bytes": 57122174,
    "file": "20260408_185434_07_durem2_tomoos_jijig_ruu_KA_v5_final.mp4"
+  },
+  {
+   "id": "GL-185434_08",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-10",
+   "time": "09:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ყველა timeframe-ს თავისი მიზანი აქვს\n\nყველა timeframe-ზე trend-ს ეძებ? თუ ოთხსაათიანზე trend-ს, support-ს და resistance-ს უყურებდი, ერთსაათიანზე და ხუთწუთიანზე ისევ trend-ს ნუ ეძებ - ქაოსი გამოვა. ყველა timeframe-ს თავისი მიზანი აქვს: 4H - trend, 1H - შესვლის ზონა, 5M და 1M - ზუსტი entry. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რომელ timeframe-ზე რას უყურებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Timeframe бүр өөрийн зорилготой",
+   "video": "https://drive.usercontent.google.com/download?id=1PbzTgysw9f5ZXFjB5GTiZdKMHpHS1YTX&export=download&confirm=t",
+   "bytes": 42212080,
+   "file": "20260408_185434_08_tsag_bur_oor_zorilgotoi_KA_v2_final.mp4"
   },
   {
    "id": "T10",
@@ -1601,22 +1599,22 @@
    ]
   },
   {
-   "id": "GA066",
+   "id": "GA082",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "event",
+   "cat": "podcast_new",
    "date": "2026-12-10",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "2026 წლის ბოლო ტრენინგი\n\nწარმატებით დასრულდა ტრენინგი: ცოდნა, პრაქტიკა და მონაწილეების ჯგუფი.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "2026 оны сүүлийн сургалт амжилттай дууслаа",
-   "srcMtime": 1796387278736.958,
+   "caption": "55%-იანი win rate და RR\n\nტრეიდების ნაწილში ზარალი ტრეიდინგის ნორმალური ნაწილია. win rate და risk reward ერთად განსაზღვრავს შედეგს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: win rate ба RR",
+   "srcMtime": 1796387091148.4673,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA066.mp4",
-   "bytes": 14637819
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/41cd9ade93ea949a0c3b8a3c452ed2dfa1aa4373/schedule/georgia/archive/GA082.mp4",
+   "bytes": 7956842
   },
   {
    "id": "STC04",
@@ -1701,28 +1699,12 @@
    "bytes": 8497830
   },
   {
-   "id": "GL-185434_08",
+   "id": "GL-185434_09",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "date": "2026-12-10",
    "time": "21:30",
-   "ig": true,
-   "fb": true,
-   "caption": "ყველა timeframe-ს თავისი მიზანი აქვს\n\nყველა timeframe-ზე trend-ს ეძებ? თუ ოთხსაათიანზე trend-ს, support-ს და resistance-ს უყურებდი, ერთსაათიანზე და ხუთწუთიანზე ისევ trend-ს ნუ ეძებ - ქაოსი გამოვა. ყველა timeframe-ს თავისი მიზანი აქვს: 4H - trend, 1H - შესვლის ზონა, 5M და 1M - ზუსტი entry. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რომელ timeframe-ზე რას უყურებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Timeframe бүр өөрийн зорилготой",
-   "video": "https://drive.usercontent.google.com/download?id=1PbzTgysw9f5ZXFjB5GTiZdKMHpHS1YTX&export=download&confirm=t",
-   "bytes": 42212080,
-   "file": "20260408_185434_08_tsag_bur_oor_zorilgotoi_KA_v2_final.mp4"
-  },
-  {
-   "id": "GL-185434_09",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "date": "2026-12-11",
-   "time": "09:30",
    "ig": true,
    "fb": true,
    "caption": "ჩემი გზა: 4H → 30M → 5M → 1M\n\nპირდაპირ 1M-ზე ეძებ entry-ს? მე ასე ვაკეთებ: 4H-ზე მთავარ მოძრაობას და შემობრუნების წერტილებს ვხედავ, 30M-ზე - საით მიდის trend, 5M-ზე - დღის მიმართულებას (buy side თუ sell side), და ბოლოს 1M-ზე 5M-ის მოძრაობას მივყვები და entry-ს ვპოულობ. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
@@ -1731,6 +1713,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1e_8HIYC2fNRvrD_iPE4--Cxlb7N3_s4h&export=download&confirm=t",
    "bytes": 61033238,
    "file": "20260408_185434_09_minii_arga_4h_30m_5m_1m_KA_v5_final.mp4"
+  },
+  {
+   "id": "GL-185434_10",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-11",
+   "time": "09:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ავტობუსს ნუ დასდევ: მოიცადე\n\nავტობუსს დასდევ? ტრეიდინგშიც ასეა: ყველა ნიშანი რომ ემთხვევა, მაინც ეგრევე ნუ ყიდულობ, ცოტა მოიცადე. გამორჩენილი შანსი არაფერია, შემდეგი მოვა. stop loss-ით დაკარგული ფულის აღდგენას კი დრო და ენერგია სჭირდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "ვაჭრობაში მოთმინება გიჭირს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Автобусны араас битгий гүй: хүлээ",
+   "video": "https://drive.usercontent.google.com/download?id=1QtIW_n54pnPtd180nTb_UcYfMxTuqyqs&export=download&confirm=t",
+   "bytes": 77786495,
+   "file": "20260408_185434_10_avtobusnii_araas_bitgii_gui_KA_v4_final.mp4"
   },
   {
    "id": "T11",
@@ -1830,7 +1828,7 @@
    ]
   },
   {
-   "id": "GA084",
+   "id": "GA083",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -1840,12 +1838,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "ელიოტის ტალღები რთულია\n\nბევრი წესი, ერთმანეთში გადაჯაჭვული პატერნები და ტალღების განსხვავებული დათვლა: რატომ არ არის ეს მეთოდი მარტივი.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: Эллиот вэйвийн хүндрэл",
-   "srcMtime": 1796387527299.143,
+   "caption": "დემოს გარეშე რეალურ ფულზე?\n\nრა მოხდება, თუ ლოტის შესახებ არაფერი იცი და პირდაპირ რეალური ფულით შეხვალ ბაზარზე?\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: демогүй шууд жинхэнэ мөнгөөр эхлэх уу",
+   "srcMtime": 1796387341436.7734,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA084.mp4",
-   "bytes": 10355744
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA083.mp4",
+   "bytes": 9784838
   },
   {
    "id": "STC05",
@@ -1930,28 +1928,12 @@
    "bytes": 7669167
   },
   {
-   "id": "GL-185434_10",
+   "id": "GL-185434_11",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "date": "2026-12-11",
    "time": "21:30",
-   "ig": true,
-   "fb": true,
-   "caption": "ავტობუსს ნუ დასდევ: მოიცადე\n\nავტობუსს დასდევ? ტრეიდინგშიც ასეა: ყველა ნიშანი რომ ემთხვევა, მაინც ეგრევე ნუ ყიდულობ, ცოტა მოიცადე. გამორჩენილი შანსი არაფერია, შემდეგი მოვა. stop loss-ით დაკარგული ფულის აღდგენას კი დრო და ენერგია სჭირდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "ვაჭრობაში მოთმინება გიჭირს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Автобусны араас битгий гүй: хүлээ",
-   "video": "https://drive.usercontent.google.com/download?id=1QtIW_n54pnPtd180nTb_UcYfMxTuqyqs&export=download&confirm=t",
-   "bytes": 77786495,
-   "file": "20260408_185434_10_avtobusnii_araas_bitgii_gui_KA_v4_final.mp4"
-  },
-  {
-   "id": "GL-185434_11",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "date": "2026-12-12",
-   "time": "09:30",
    "ig": true,
    "fb": true,
    "caption": "1% რისკით 10% მოგება\n\n1% რისკით 10% მოგება შეიძლება? stop loss პატარა ჩარტზე, 5-წუთიანზე დავდე, ამიტომ მოკლეა. TP კი 4-საათიან ჩარტზე, trend channel-ის ქვედა ხაზზე დავუმიზნე. ასე მოგება რისკზე ათჯერ მეტი გამოვიდა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
@@ -1960,6 +1942,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1kkhfweNjtuAnC6vLHr1XHCpUQAKJTS99&export=download&confirm=t",
    "bytes": 46875132,
    "file": "20260408_185434_11_1_huv_ersdel_10_huv_ashig_KA_v2_final.mp4"
+  },
+  {
+   "id": "GL-185434_12",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-12",
+   "time": "09:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ჩარტი მარტივად დატოვე\n\nჩარტი არეული გაქვს? სხვის ჩარტს რომ უყურებ, ყველაფერი გასაგებია, მაგრამ საკუთარზე იჭედები. დატოვე მხოლოდ მთავარი ხაზები და ყველა candle-ში აზრს ნუ ეძებ. ვაჭრობა მარტივი და გასაგები უნდა იყოს. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენი ჩარტი რამდენად მარტივია? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Чартаа энгийн байлга",
+   "video": "https://drive.usercontent.google.com/download?id=1QOf311F_FJSvokc9j3fGD80uuuG6mGAQ&export=download&confirm=t",
+   "bytes": 52780252,
+   "file": "20260408_185434_12_chartaa_simple_bolgo_KA_v2_final.mp4"
   },
   {
    "id": "T12",
@@ -2059,22 +2057,22 @@
    ]
   },
   {
-   "id": "GA085",
+   "id": "GA036",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "podcast_new",
+   "cat": "formula",
    "date": "2026-12-12",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "დისციპლინა მოტივაციაზე მაღლა\n\nმოტივაცია ყოველდღე არ გვაქვს. სტოპ ლოსი და ტეიქ პროფიტი სტატისტიკად მიიღე და დისციპლინით გააგრძელე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: мотиваци биш сахилга бат",
-   "srcMtime": 1796387728398.714,
+   "caption": "რა ტიპის ტრეიდერი იქნები?\n\nსტრატეგია კი არა, ჩვევები განსაზღვრავს, როგორი ტრეიდერი იქნები. იწყება ფსიქოლოგიის სერია ტრეიდერებისთვის.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: стратеги биш зуршил шийддэг",
+   "srcMtime": 1796387278672.4236,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA085.mp4",
-   "bytes": 11979233
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA036.mp4",
+   "bytes": 11574395
   },
   {
    "id": "STC06",
@@ -2159,7 +2157,7 @@
    "bytes": 7962944
   },
   {
-   "id": "GL-185434_12",
+   "id": "GL-185434_13",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2167,30 +2165,28 @@
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "ჩარტი მარტივად დატოვე\n\nჩარტი არეული გაქვს? სხვის ჩარტს რომ უყურებ, ყველაფერი გასაგებია, მაგრამ საკუთარზე იჭედები. დატოვე მხოლოდ მთავარი ხაზები და ყველა candle-ში აზრს ნუ ეძებ. ვაჭრობა მარტივი და გასაგები უნდა იყოს. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენი ჩარტი რამდენად მარტივია? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Чартаа энгийн байлга",
-   "video": "https://drive.usercontent.google.com/download?id=1QOf311F_FJSvokc9j3fGD80uuuG6mGAQ&export=download&confirm=t",
-   "bytes": 52780252,
-   "file": "20260408_185434_12_chartaa_simple_bolgo_KA_v2_final.mp4"
+   "caption": "Trend channel: 3 წერტილი და 50% ხაზი\n\nchannel-ის 50%-ს უყურებ? trend channel დადასტურებულია, როცა მინიმუმ 3 წერტილი უერთდება. ფასი რომ შემობრუნდება და ზევით წავა, პირველი, რასაც ვუყურებ, შუა ხაზია, ანუ 50%. იქ თუ მივიდა, ზემოთ აღარ ვყიდულობ. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "trend channel-ს როგორ ხაზავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Trend channel: 3 цэг ба 50% шугам",
+   "video": "https://drive.usercontent.google.com/download?id=1bhWawgA20bmn5nsnDgFxkriYyVPEprTp&export=download&confirm=t",
+   "bytes": 66973256,
+   "file": "20260408_185434_13_trend_channel_3_tseg_50_huv_KA_v2_final.mp4"
   },
   {
-   "id": "GA086",
+   "id": "GL-185434_14",
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "feed": false,
-   "cat": "podcast_new",
    "date": "2026-12-13",
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "რატომ ჩანს ყველაფერი მარტივად?\n\nექსპერტისთვის მარტივი იმიტომ არის, რომ ჩვევად აქვს ქცეული. დამწყებს ორი არჩევანი აქვს: თავიდანვე სიმარტივე ან მუშაობა, სანამ მარტივი გახდება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Подкаст: симпл гэдэг яагаад амархан харагддаг вэ",
-   "srcMtime": 1796388288312.7517,
-   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA086.mp4",
-   "bytes": 9553163
+   "caption": "ნებისმიერ სტრატეგიაში - ბევრი timeframe\n\nრომელ სტრატეგიას იყენებ? Elliott wave, Dow theory თუ SMC - ყველა ერთსა და იმავეს გეუბნება: ერთ timeframe-ს ნუ უყურებ. ჯერ დიდ სურათს ხედავ, მერე პატარა timeframe-ზე შედიხარ. ყველა = ბევრი ჩარტი. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "რამდენ timeframe-ს უყურებ შესვლამდე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Ямар ч стратегид олон цагийн хүрээ",
+   "video": "https://drive.usercontent.google.com/download?id=10dbpLaoWFX_COsd30-hxAaY8_uJJFu2L&export=download&confirm=t",
+   "bytes": 85979043,
+   "file": "20260408_185434_14_bukh_strategi_olon_tsag_KA_v2_final.mp4"
   },
   {
    "id": "T13",
@@ -2274,20 +2270,22 @@
    ]
   },
   {
-   "id": "GL-185434_13",
+   "id": "GA084",
    "account": "georgia",
    "type": "reel",
    "extra": true,
+   "feed": false,
+   "cat": "podcast_new",
    "date": "2026-12-13",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Trend channel: 3 წერტილი და 50% ხაზი\n\nchannel-ის 50%-ს უყურებ? trend channel დადასტურებულია, როცა მინიმუმ 3 წერტილი უერთდება. ფასი რომ შემობრუნდება და ზევით წავა, პირველი, რასაც ვუყურებ, შუა ხაზია, ანუ 50%. იქ თუ მივიდა, ზემოთ აღარ ვყიდულობ. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "trend channel-ს როგორ ხაზავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Trend channel: 3 цэг ба 50% шугам",
-   "video": "https://drive.usercontent.google.com/download?id=1bhWawgA20bmn5nsnDgFxkriYyVPEprTp&export=download&confirm=t",
-   "bytes": 66973256,
-   "file": "20260408_185434_13_trend_channel_3_tseg_50_huv_KA_v2_final.mp4"
+   "caption": "ელიოტის ტალღები რთულია\n\nბევრი წესი, ერთმანეთში გადაჯაჭვული პატერნები და ტალღების განსხვავებული დათვლა: რატომ არ არის ეს მეთოდი მარტივი.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: Эллиот вэйвийн хүндрэл",
+   "srcMtime": 1796387527299.143,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA084.mp4",
+   "bytes": 10355744
   },
   {
    "id": "TA13",
@@ -2332,25 +2330,23 @@
    "bytes": 9791354
   },
   {
-   "id": "GA036",
+   "id": "GL-201649_01",
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "feed": false,
-   "cat": "formula",
    "date": "2026-12-13",
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "რა ტიპის ტრეიდერი იქნები?\n\nსტრატეგია კი არა, ჩვევები განსაზღვრავს, როგორი ტრეიდერი იქნები. იწყება ფსიქოლოგიის სერია ტრეიდერებისთვის.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: стратеги биш зуршил шийддэг",
-   "srcMtime": 1796387278672.4236,
-   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA036.mp4",
-   "bytes": 11574395
+   "caption": "სად არის ყველაზე მეტი ფული? AMD მარტივად\n\nსად დგას ყველაზე მეტი ფული ბაზარზე?\nფასი ჯერ range-ში აქეთ-იქით დადის (accumulation), მერე უცებ ერთ მხარეს გაიწევს და stop loss-ებს აგროვებს (manipulation). ამის შემდეგ იწყება ნამდვილი მოძრაობა (distribution).\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "AMD-ს ჩარტზე უკვე ამჩნევ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Хамгийн их мөнгө хаана байдаг вэ? AMD энгийнээр",
+   "video": "https://drive.usercontent.google.com/download?id=1AFm7TG8bL5S-gkaqqb2MKmp84Nnnwf93&export=download&confirm=t",
+   "bytes": 79877458,
+   "file": "20260408_201649_01_amd_accumulation_manipulation_distribution_KA_v4_final.mp4"
   },
   {
-   "id": "GL-185434_14",
+   "id": "GL-201649_02",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2358,12 +2354,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ნებისმიერ სტრატეგიაში - ბევრი timeframe\n\nრომელ სტრატეგიას იყენებ? Elliott wave, Dow theory თუ SMC - ყველა ერთსა და იმავეს გეუბნება: ერთ timeframe-ს ნუ უყურებ. ჯერ დიდ სურათს ხედავ, მერე პატარა timeframe-ზე შედიხარ. ყველა = ბევრი ჩარტი. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "რამდენ timeframe-ს უყურებ შესვლამდე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Ямар ч стратегид олон цагийн хүрээ",
-   "video": "https://drive.usercontent.google.com/download?id=10dbpLaoWFX_COsd30-hxAaY8_uJJFu2L&export=download&confirm=t",
-   "bytes": 85979043,
-   "file": "20260408_185434_14_bukh_strategi_olon_tsag_KA_v2_final.mp4"
+   "caption": "AMD session-ების მიხედვით: აზია, ლონდონი, ნიუ-იორკი\n\nday trade-ს აკეთებ? ნახე, როგორ ნაწილდება AMD დღის განმავლობაში.\nაზიის საათებში ფასი ერთ ზოლში დგას, ლონდონში შუადღემდე უცებ ერთ მხარეს გაიწევს, მერე ისვენებს და ნამდვილი მოძრაობა ნიუ-იორკამდე გრძელდება. ასე ხშირად ხდება, მაგრამ არა ყოველთვის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "რომელ session-ზე ვაჭრობ ყველაზე ხშირად? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Session бүрийн AMD: Ази, Лондон, Нью-Йорк",
+   "video": "https://drive.usercontent.google.com/download?id=11onF4RifFr0SvE0vFXpt2KEHapzz7ynw&export=download&confirm=t",
+   "bytes": 42355492,
+   "file": "20260408_201649_02_session_asia_london_newyork_KA_v4_final.mp4"
   },
   {
    "id": "T14",
@@ -2447,22 +2443,22 @@
    ]
   },
   {
-   "id": "GA037",
+   "id": "GA085",
    "account": "georgia",
    "type": "reel",
    "extra": true,
    "feed": false,
-   "cat": "formula",
+   "cat": "podcast_new",
    "date": "2026-12-14",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "FOMO და გეგმის არქონა\n\nროგორ იბადება იმპულსური ვაჭრობა და რა უნდა იცოდე ტრეიდის გახსნამდე: შესვლა, სტოპ-ლოსი და მოგების დონე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Арилжаачны томьёо: FOMO ба төлөвлөгөөгүй байдал",
-   "srcMtime": 1796388072279.286,
+   "caption": "დისციპლინა მოტივაციაზე მაღლა\n\nმოტივაცია ყოველდღე არ გვაქვს. სტოპ ლოსი და ტეიქ პროფიტი სტატისტიკად მიიღე და დისციპლინით გააგრძელე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: мотиваци биш сахилга бат",
+   "srcMtime": 1796387728398.714,
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA037.mp4",
-   "bytes": 19815090
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA085.mp4",
+   "bytes": 11979233
   },
   {
    "id": "TA14",
@@ -2507,7 +2503,7 @@
    "bytes": 9593753
   },
   {
-   "id": "GL-201649_01",
+   "id": "GL-201649_03",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2515,15 +2511,15 @@
    "time": "21:30",
    "ig": true,
    "fb": true,
-   "caption": "სად არის ყველაზე მეტი ფული? AMD მარტივად\n\nსად დგას ყველაზე მეტი ფული ბაზარზე?\nფასი ჯერ range-ში აქეთ-იქით დადის (accumulation), მერე უცებ ერთ მხარეს გაიწევს და stop loss-ებს აგროვებს (manipulation). ამის შემდეგ იწყება ნამდვილი მოძრაობა (distribution).\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "AMD-ს ჩარტზე უკვე ამჩნევ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Хамгийн их мөнгө хаана байдаг вэ? AMD энгийнээр",
-   "video": "https://drive.usercontent.google.com/download?id=1AFm7TG8bL5S-gkaqqb2MKmp84Nnnwf93&export=download&confirm=t",
-   "bytes": 79877458,
-   "file": "20260408_201649_01_amd_accumulation_manipulation_distribution_KA_v4_final.mp4"
+   "caption": "რატომ სუსტდება პოპულარული სტრატეგია?\n\nრატომ წყვეტს მუშაობას სტრატეგია, რომელზეც ყველა ლაპარაკობს?\nICT და SMC თავიდან ძალიან კარგად მუშაობდა, win rate მაღალი იყო. როცა ბევრმა დაიწყო მათი გამოყენება, შედეგი დაეცა. ამიტომ ერთ მოდურ სტრატეგიას ნუ მიეჯაჭვები.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რომელ სტრატეგიას იყენებ ახლა? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Алдартай стратеги яагаад сулардаг вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=1ibr9wXt6Rx63RC7QBYL-YQACFdqRIJFq&export=download&confirm=t",
+   "bytes": 66488141,
+   "file": "20260408_201649_03_strategi_aldartai_bolohoor_winrate_buurdag_KA_v4_final.mp4"
   },
   {
-   "id": "GL-201649_02",
+   "id": "GL-201649_04",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2531,12 +2527,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "AMD session-ების მიხედვით: აზია, ლონდონი, ნიუ-იორკი\n\nday trade-ს აკეთებ? ნახე, როგორ ნაწილდება AMD დღის განმავლობაში.\nაზიის საათებში ფასი ერთ ზოლში დგას, ლონდონში შუადღემდე უცებ ერთ მხარეს გაიწევს, მერე ისვენებს და ნამდვილი მოძრაობა ნიუ-იორკამდე გრძელდება. ასე ხშირად ხდება, მაგრამ არა ყოველთვის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "რომელ session-ზე ვაჭრობ ყველაზე ხშირად? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Session бүрийн AMD: Ази, Лондон, Нью-Йорк",
-   "video": "https://drive.usercontent.google.com/download?id=11onF4RifFr0SvE0vFXpt2KEHapzz7ynw&export=download&confirm=t",
-   "bytes": 42355492,
-   "file": "20260408_201649_02_session_asia_london_newyork_KA_v4_final.mp4"
+   "caption": "Head and shoulders: რას აკეთებს neckline?\n\nეს ნამდვილად head and shoulders-ია თუ არა?\nმხარი, თავი, მეორე მხარი - და მათ ქვეშ neckline, ანუ კისრის ხაზი. როცა ფასი მას გაარღვევს და უკან დაბრუნდება, დადასტურებას იღებ. ეს ფიგურა ხშირად ფასის მიმართულებას აბრუნებს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "ჩარტზე head and shoulders უკვე გინახავს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Head and shoulders: neckline юу хийдэг вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=1fSibEQwd5vg5NWwablOXQXmstnXVMbdi&export=download&confirm=t",
+   "bytes": 49793219,
+   "file": "20260408_201649_04_head_and_shoulders_neckline_KA_v3_final.mp4"
   },
   {
    "id": "T15",
@@ -2620,20 +2616,22 @@
    ]
   },
   {
-   "id": "GL-201649_03",
+   "id": "GA037",
    "account": "georgia",
    "type": "reel",
    "extra": true,
+   "feed": false,
+   "cat": "formula",
    "date": "2026-12-15",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "რატომ სუსტდება პოპულარული სტრატეგია?\n\nრატომ წყვეტს მუშაობას სტრატეგია, რომელზეც ყველა ლაპარაკობს?\nICT და SMC თავიდან ძალიან კარგად მუშაობდა, win rate მაღალი იყო. როცა ბევრმა დაიწყო მათი გამოყენება, შედეგი დაეცა. ამიტომ ერთ მოდურ სტრატეგიას ნუ მიეჯაჭვები.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რომელ სტრატეგიას იყენებ ახლა? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Алдартай стратеги яагаад сулардаг вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=1ibr9wXt6Rx63RC7QBYL-YQACFdqRIJFq&export=download&confirm=t",
-   "bytes": 66488141,
-   "file": "20260408_201649_03_strategi_aldartai_bolohoor_winrate_buurdag_KA_v4_final.mp4"
+   "caption": "FOMO და გეგმის არქონა\n\nროგორ იბადება იმპულსური ვაჭრობა და რა უნდა იცოდე ტრეიდის გახსნამდე: შესვლა, სტოპ-ლოსი და მოგების დონე.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Арилжаачны томьёо: FOMO ба төлөвлөгөөгүй байдал",
+   "srcMtime": 1796388072279.286,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA037.mp4",
+   "bytes": 19815090
   },
   {
    "id": "TA15",
@@ -2678,7 +2676,23 @@
    "bytes": 10403061
   },
   {
-   "id": "GL-201649_04",
+   "id": "GL-201649_05",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-15",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "Double top და double bottom 100%-ით მუშაობს?\n\ndouble top ყოველთვის მუშაობს?\ndouble top ორმაგი მწვერვალია, double bottom ორმაგი ძირი - ორივე შეიძლება ფასის შემობრუნებას ნიშნავდეს. მაგრამ ასი პროცენტით არა. როცა ფიგურა support-ზე ან resistance-ზე ჩნდება, შანსი უფრო მაღალია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ double top-ს ან double bottom-ს რამე დადასტურებით ამოწმებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Double top, double bottom 100% ажилладаг уу?",
+   "video": "https://drive.usercontent.google.com/download?id=1PXDf5e1GayP8kZAKMs5oHRZq6Z_q4JKR&export=download&confirm=t",
+   "bytes": 54492283,
+   "file": "20260408_201649_05_double_top_bottom_batalgaa_KA_v3_final.mp4"
+  },
+  {
+   "id": "GL-201649_06",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2686,12 +2700,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Head and shoulders: რას აკეთებს neckline?\n\nეს ნამდვილად head and shoulders-ია თუ არა?\nმხარი, თავი, მეორე მხარი - და მათ ქვეშ neckline, ანუ კისრის ხაზი. როცა ფასი მას გაარღვევს და უკან დაბრუნდება, დადასტურებას იღებ. ეს ფიგურა ხშირად ფასის მიმართულებას აბრუნებს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "ჩარტზე head and shoulders უკვე გინახავს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Head and shoulders: neckline юу хийдэг вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=1fSibEQwd5vg5NWwablOXQXmstnXVMbdi&export=download&confirm=t",
-   "bytes": 49793219,
-   "file": "20260408_201649_04_head_and_shoulders_neckline_KA_v3_final.mp4"
+   "caption": "Triangle თუ დიდი timeframe - ვინ იგებს?\n\nGoogle ამბობს, triangle ქვევით გაარღვევს - მაგრამ რატომ წავიდა ზევით?\nპატარა timeframe-ზე ფიგურა ერთ რამეს გეუბნება, დიდზე კი ძალა შეიძლება სხვა მხარესაა. როცა დიდ timeframe-ს მიჰყვები, ნაკლებად შეცდები.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ ვაჭრობამდე რამდენ timeframe-ს უყურებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Triangle уу, том timeframe уу - аль нь ялдаг вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=1xLjF1gJ1Sy0dsml8O6mG6jXoyVg7oNGb&export=download&confirm=t",
+   "bytes": 60457594,
+   "file": "20260408_201649_06_triangle_tom_tsag_trendee_dagadag_KA_v2_final.mp4"
   },
   {
    "id": "T16",
@@ -2775,20 +2789,22 @@
    ]
   },
   {
-   "id": "GL-201649_05",
+   "id": "GA086",
    "account": "georgia",
    "type": "reel",
    "extra": true,
+   "feed": false,
+   "cat": "podcast_new",
    "date": "2026-12-16",
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Double top და double bottom 100%-ით მუშაობს?\n\ndouble top ყოველთვის მუშაობს?\ndouble top ორმაგი მწვერვალია, double bottom ორმაგი ძირი - ორივე შეიძლება ფასის შემობრუნებას ნიშნავდეს. მაგრამ ასი პროცენტით არა. როცა ფიგურა support-ზე ან resistance-ზე ჩნდება, შანსი უფრო მაღალია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ double top-ს ან double bottom-ს რამე დადასტურებით ამოწმებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Double top, double bottom 100% ажилладаг уу?",
-   "video": "https://drive.usercontent.google.com/download?id=1PXDf5e1GayP8kZAKMs5oHRZq6Z_q4JKR&export=download&confirm=t",
-   "bytes": 54492283,
-   "file": "20260408_201649_05_double_top_bottom_batalgaa_KA_v3_final.mp4"
+   "caption": "რატომ ჩანს ყველაფერი მარტივად?\n\nექსპერტისთვის მარტივი იმიტომ არის, რომ ჩვევად აქვს ქცეული. დამწყებს ორი არჩევანი აქვს: თავიდანვე სიმარტივე ან მუშაობა, სანამ მარტივი გახდება.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Подкаст: симпл гэдэг яагаад амархан харагддаг вэ",
+   "srcMtime": 1796388288312.7517,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA086.mp4",
+   "bytes": 9553163
   },
   {
    "id": "TA16",
@@ -2833,7 +2849,23 @@
    "bytes": 11508315
   },
   {
-   "id": "GL-201649_06",
+   "id": "GL-201649_07",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "Flag pattern: როგორ აგრძელებს ფასი trend-ს\n\nრას აკეთებს flag pattern?\nფასი ცოტა უკან იხევს, ისვენებს და ისევ იმავე მიმართულებით მიდის. ეს manipulation არ არის - უბრალოდ ჯერ საკმარისი მყიდველი არ არის. სამი წერტილით ხაზს ავლებ, მეოთხე კი დადასტურებაა.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "ჩარტზე flag pattern-ს ადვილად ამჩნევ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Flag pattern: ханш trend-ээ яаж үргэлжлүүлдэг вэ",
+   "video": "https://drive.usercontent.google.com/download?id=1NI4qirGBuhQZx9kiaqAdemtJkchgfy_P&export=download&confirm=t",
+   "bytes": 44930069,
+   "file": "20260408_201649_07_flag_pattern_continuation_KA_v2_final.mp4"
+  },
+  {
+   "id": "GL-201649_08",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2841,12 +2873,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Triangle თუ დიდი timeframe - ვინ იგებს?\n\nGoogle ამბობს, triangle ქვევით გაარღვევს - მაგრამ რატომ წავიდა ზევით?\nპატარა timeframe-ზე ფიგურა ერთ რამეს გეუბნება, დიდზე კი ძალა შეიძლება სხვა მხარესაა. როცა დიდ timeframe-ს მიჰყვები, ნაკლებად შეცდები.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ ვაჭრობამდე რამდენ timeframe-ს უყურებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Triangle уу, том timeframe уу - аль нь ялдаг вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=1xLjF1gJ1Sy0dsml8O6mG6jXoyVg7oNGb&export=download&confirm=t",
-   "bytes": 60457594,
-   "file": "20260408_201649_06_triangle_tom_tsag_trendee_dagadag_KA_v2_final.mp4"
+   "caption": "ნამდვილი breakout თუ fake out? 3 ნიშანი\n\nროგორ გაარჩიო ნამდვილი breakout ცრუსგან?\nfake out-ისას ფასი დონეს გაარღვევს და უკან ბრუნდება. ნამდვილ breakout-ს სამი ნიშანი აქვს: Fibonacci-ს 1-ის დონეს გადის, თანაბრად იზრდება და წინა მწვერვალს გადალახავს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "fake out-ზე ოდესმე დაგიკარგავს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Жинхэнэ breakout уу, fake out уу? 3 шинж",
+   "video": "https://drive.usercontent.google.com/download?id=1Ujnq92oPip5wBna36LqKG7IDnNc7n7hC&export=download&confirm=t",
+   "bytes": 49674098,
+   "file": "20260408_201649_08_breakout_jinhene_esehiig_tanih_KA_v2_final.mp4"
   },
   {
    "id": "T17",
@@ -2930,7 +2962,7 @@
    ]
   },
   {
-   "id": "GL-201649_07",
+   "id": "GL-201649_09",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2938,12 +2970,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Flag pattern: როგორ აგრძელებს ფასი trend-ს\n\nრას აკეთებს flag pattern?\nფასი ცოტა უკან იხევს, ისვენებს და ისევ იმავე მიმართულებით მიდის. ეს manipulation არ არის - უბრალოდ ჯერ საკმარისი მყიდველი არ არის. სამი წერტილით ხაზს ავლებ, მეოთხე კი დადასტურებაა.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "ჩარტზე flag pattern-ს ადვილად ამჩნევ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Flag pattern: ханш trend-ээ яаж үргэлжлүүлдэг вэ",
-   "video": "https://drive.usercontent.google.com/download?id=1NI4qirGBuhQZx9kiaqAdemtJkchgfy_P&export=download&confirm=t",
-   "bytes": 44930069,
-   "file": "20260408_201649_07_flag_pattern_continuation_KA_v2_final.mp4"
+   "caption": "სად ჯობია გარიგების გახსნა: breakout თუ retest?\n\nbreakout-ზე პირდაპირ ხსნი?\nგარღვევა შეიძლება fake out აღმოჩნდეს. ამიტომ retest-ს ელოდებით - ფასი გარღვეულ დონეს უკან ამოწმებს. თუ retest თანაბარია და მეტ დროს იღებს, breakout უფრო სანდოა.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "retest-ს ელოდები თუ პირდაპირ ხსნი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Хаана нээх нь дээр: breakout уу, retest уу?",
+   "video": "https://drive.usercontent.google.com/download?id=1Wsg2t8_WxVwBoqNCPYf015OwYOdJ_7_v&export=download&confirm=t",
+   "bytes": 67237301,
+   "file": "20260408_201649_09_retest_deer_or_KA_v3_final.mp4"
   },
   {
    "id": "TA17",
@@ -2988,7 +3020,7 @@
    "bytes": 9309364
   },
   {
-   "id": "GL-201649_08",
+   "id": "GL-201649_10",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -2996,12 +3028,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ნამდვილი breakout თუ fake out? 3 ნიშანი\n\nროგორ გაარჩიო ნამდვილი breakout ცრუსგან?\nfake out-ისას ფასი დონეს გაარღვევს და უკან ბრუნდება. ნამდვილ breakout-ს სამი ნიშანი აქვს: Fibonacci-ს 1-ის დონეს გადის, თანაბრად იზრდება და წინა მწვერვალს გადალახავს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "fake out-ზე ოდესმე დაგიკარგავს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Жинхэнэ breakout уу, fake out уу? 3 шинж",
-   "video": "https://drive.usercontent.google.com/download?id=1Ujnq92oPip5wBna36LqKG7IDnNc7n7hC&export=download&confirm=t",
-   "bytes": 49674098,
-   "file": "20260408_201649_08_breakout_jinhene_esehiig_tanih_KA_v2_final.mp4"
+   "caption": "Fake out დიდ timeframe-ზე უბრალოდ wick-ია\n\nრა არის fake out დიდ timeframe-ზე?\nპატარა timeframe-ზე ფასი თითქოს გაარღვია, დიდზე კი ეს მხოლოდ candle-ის კუდია, wick. თუ ასეთი candle support-თან ან resistance-თან ჩნდება, ფასი ხშირად საპირისპიროდ მიდის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "fake out-ს დიდ timeframe-ზე ამოწმებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Fake out том timeframe дээр зүгээр л wick",
+   "video": "https://drive.usercontent.google.com/download?id=1EhRBkPZrr1Xx__qPGLF4U33B_l_AYY4w&export=download&confirm=t",
+   "bytes": 42553583,
+   "file": "20260408_201649_10_fake_out_tom_tsag_deer_suul_KA_v5_final.mp4"
   },
   {
    "id": "T18",
@@ -3085,7 +3117,7 @@
    ]
   },
   {
-   "id": "GL-201649_09",
+   "id": "GL-201649_11",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3093,12 +3125,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "სად ჯობია გარიგების გახსნა: breakout თუ retest?\n\nbreakout-ზე პირდაპირ ხსნი?\nგარღვევა შეიძლება fake out აღმოჩნდეს. ამიტომ retest-ს ელოდებით - ფასი გარღვეულ დონეს უკან ამოწმებს. თუ retest თანაბარია და მეტ დროს იღებს, breakout უფრო სანდოა.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "retest-ს ელოდები თუ პირდაპირ ხსნი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Хаана нээх нь дээр: breakout уу, retest уу?",
-   "video": "https://drive.usercontent.google.com/download?id=1Wsg2t8_WxVwBoqNCPYf015OwYOdJ_7_v&export=download&confirm=t",
-   "bytes": 67237301,
-   "file": "20260408_201649_09_retest_deer_or_KA_v3_final.mp4"
+   "caption": "ძლიერი candle, პატარა volume - რას ნიშნავს?\n\nძლიერი მწვანე candle, volume კი პატარა?\nvolume აჩვენებს, რამდენი ყიდვა-გაყიდვა მოხდა candle-ის დროს. თუ ფასი წინააღმდეგობის გარეშე ავიდა, გამყიდველები ჯერ არ შემოსულან - და შეიძლება მალე pullback მოხდეს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "volume-ის ინდიკატორს უყურებ ვაჭრობისას? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Хүчтэй candle, бага volume - юу гэсэн үг вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=16mkNFs3jzAMsLyDZA0mX0nd38zSm6CcW&export=download&confirm=t",
+   "bytes": 69533573,
+   "file": "20260408_201649_11_volume_candle_hucheer_KA_v5_final.mp4"
   },
   {
    "id": "TA18",
@@ -3143,7 +3175,7 @@
    "bytes": 10463914
   },
   {
-   "id": "GL-201649_10",
+   "id": "GL-201649_12",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3151,12 +3183,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Fake out დიდ timeframe-ზე უბრალოდ wick-ია\n\nრა არის fake out დიდ timeframe-ზე?\nპატარა timeframe-ზე ფასი თითქოს გაარღვია, დიდზე კი ეს მხოლოდ candle-ის კუდია, wick. თუ ასეთი candle support-თან ან resistance-თან ჩნდება, ფასი ხშირად საპირისპიროდ მიდის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "fake out-ს დიდ timeframe-ზე ამოწმებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Fake out том timeframe дээр зүгээр л wick",
-   "video": "https://drive.usercontent.google.com/download?id=1EhRBkPZrr1Xx__qPGLF4U33B_l_AYY4w&export=download&confirm=t",
-   "bytes": 42553583,
-   "file": "20260408_201649_10_fake_out_tom_tsag_deer_suul_KA_v5_final.mp4"
+   "caption": "რატომ გახსენი ეს გარიგება? მიზეზი სჭირდება\n\nშეგიძლია ახსნა, რატომ გახსენი ეს გარიგება?\nშეიძლება მე sell-ში ვიყო, შენ კი buy-ით TP-ს მიაღწიო - ეს ნორმალურია. მთავარია, ყოველ გარიგებას, stop loss-ს და TP-ს ჰქონდეს პასუხი კითხვაზე «რატომ?».\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ ყოველ გარიგებას მიზეზით ხსნი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Яагаад энэ арилжааг нээсэн бэ? Шалтгаан хэрэгтэй",
+   "video": "https://drive.usercontent.google.com/download?id=1r13hEW72WxIkqBszfeCIsVqRkiQnXvap&export=download&confirm=t",
+   "bytes": 71235442,
+   "file": "20260408_201649_12_arilljaa_bur_shaltgaantai_KA_v3_final.mp4"
   },
   {
    "id": "T19",
@@ -3240,7 +3272,7 @@
    ]
   },
   {
-   "id": "GL-201649_11",
+   "id": "GL-185942_01",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3248,12 +3280,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "ძლიერი candle, პატარა volume - რას ნიშნავს?\n\nძლიერი მწვანე candle, volume კი პატარა?\nvolume აჩვენებს, რამდენი ყიდვა-გაყიდვა მოხდა candle-ის დროს. თუ ფასი წინააღმდეგობის გარეშე ავიდა, გამყიდველები ჯერ არ შემოსულან - და შეიძლება მალე pullback მოხდეს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "volume-ის ინდიკატორს უყურებ ვაჭრობისას? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Хүчтэй candle, бага volume - юу гэсэн үг вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=16mkNFs3jzAMsLyDZA0mX0nd38zSm6CcW&export=download&confirm=t",
-   "bytes": 69533573,
-   "file": "20260408_201649_11_volume_candle_hucheer_KA_v5_final.mp4"
+   "caption": "რა არის ფორექსი? - როგორც ვალუტის გაცვლა\n\nრა არის ფორექსი სინამდვილეში? წარმოიდგინე ვალუტის გადამცვლელი, ოღონდ ციფრული და მსოფლიო მასშტაბით. ფორექსზე მოგება შეიძლება ფასის ზრდითაც და ვარდნითაც - მთავარია, მიმართულება სწორად გამოიცნო. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "ფასის ვარდნაზეც თუ იცოდი, რომ შეიძლება მოიგო? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Форекс гэж юу вэ? - Валют солихтой ижил",
+   "video": "https://drive.usercontent.google.com/download?id=1W2v2kcZ2FODikGZeovH4MOMfPsoR5ehL&export=download&confirm=t",
+   "bytes": 67560443,
+   "file": "20260504_185942_01_forex_gej_yu_dollar_solih_KA_v2_final.mp4"
   },
   {
    "id": "TA19",
@@ -3298,7 +3330,7 @@
    "bytes": 10004450
   },
   {
-   "id": "GL-201649_12",
+   "id": "GL-185942_02",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3306,12 +3338,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "რატომ გახსენი ეს გარიგება? მიზეზი სჭირდება\n\nშეგიძლია ახსნა, რატომ გახსენი ეს გარიგება?\nშეიძლება მე sell-ში ვიყო, შენ კი buy-ით TP-ს მიაღწიო - ეს ნორმალურია. მთავარია, ყოველ გარიგებას, stop loss-ს და TP-ს ჰქონდეს პასუხი კითხვაზე «რატომ?».\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ ყოველ გარიგებას მიზეზით ხსნი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Яагаад энэ арилжааг нээсэн бэ? Шалтгаан хэрэгтэй",
-   "video": "https://drive.usercontent.google.com/download?id=1r13hEW72WxIkqBszfeCIsVqRkiQnXvap&export=download&confirm=t",
-   "bytes": 71235442,
-   "file": "20260408_201649_12_arilljaa_bur_shaltgaantai_KA_v3_final.mp4"
+   "caption": "შენი ფული უბრალოდ ქაღალდია?\n\nიცი, რატომ არის შენი ფული უბრალოდ ქაღალდი? ადრე ვალუტა ოქროთი იყო გამყარებული, ოქროს კი ხელახლა ვერ შექმნი. მერე სახელმწიფოებმა ოქროს გარეშე დაბეჭდეს ბევრი ფული - ახლა ვალუტა ნდობაზე დგას, ფასები კი იზრდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "რას ფიქრობ, რატომ ძვირდება ოქრო? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Таны мөнгө зүгээр цаас уу?",
+   "video": "https://drive.usercontent.google.com/download?id=1yX21Tc62aUsuclb17pEEYRfeYuUr1W89&export=download&confirm=t",
+   "bytes": 60843996,
+   "file": "20260504_185942_02_alt_yagaad_unetei_tsaas_mongo_KA_v3_final.mp4"
   },
   {
    "id": "T20",
@@ -3395,7 +3427,7 @@
    ]
   },
   {
-   "id": "GL-185942_01",
+   "id": "GL-185942_03",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3403,12 +3435,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "რა არის ფორექსი? - როგორც ვალუტის გაცვლა\n\nრა არის ფორექსი სინამდვილეში? წარმოიდგინე ვალუტის გადამცვლელი, ოღონდ ციფრული და მსოფლიო მასშტაბით. ფორექსზე მოგება შეიძლება ფასის ზრდითაც და ვარდნითაც - მთავარია, მიმართულება სწორად გამოიცნო. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "ფასის ვარდნაზეც თუ იცოდი, რომ შეიძლება მოიგო? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Форекс гэж юу вэ? - Валют солихтой ижил",
-   "video": "https://drive.usercontent.google.com/download?id=1W2v2kcZ2FODikGZeovH4MOMfPsoR5ehL&export=download&confirm=t",
-   "bytes": 67560443,
-   "file": "20260504_185942_01_forex_gej_yu_dollar_solih_KA_v2_final.mp4"
+   "caption": "ცუნამის მერე იენი დაეცა? - ყველამ არასწორად გამოიცნო\n\nიცი, რა დაემართა იენს იაპონიის დიდი ცუნამის მერე, 2011-ში? ტრეიდერებს ეგონათ, რომ იენი დაეცემოდა, მაგრამ პირიქით, გამყარდა. იაპონური კომპანიები საზღვარგარეთ იყვნენ დაზღვეული და ქვეყანაში უზარმაზარი ფული შემოვიდა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რას იფიქრებდი ასეთი ამბის დროს - იენი დაეცემა თუ აიწევს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Цунамигийн дараа иен унав уу? - Хүн бүр буруу таасан",
+   "video": "https://drive.usercontent.google.com/download?id=1zFAvRmX1ChG6LPPp_5QokkXxeP3pYxGU&export=download&confirm=t",
+   "bytes": 53458025,
+   "file": "20260504_185942_03_yapon_tsunami_hun_bur_buruu_KA_v3_final.mp4"
   },
   {
    "id": "TA20",
@@ -3453,7 +3485,7 @@
    "bytes": 9298141
   },
   {
-   "id": "GL-185942_02",
+   "id": "GL-185942_04",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3461,12 +3493,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "შენი ფული უბრალოდ ქაღალდია?\n\nიცი, რატომ არის შენი ფული უბრალოდ ქაღალდი? ადრე ვალუტა ოქროთი იყო გამყარებული, ოქროს კი ხელახლა ვერ შექმნი. მერე სახელმწიფოებმა ოქროს გარეშე დაბეჭდეს ბევრი ფული - ახლა ვალუტა ნდობაზე დგას, ფასები კი იზრდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "რას ფიქრობ, რატომ ძვირდება ოქრო? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Таны мөнгө зүгээр цаас уу?",
-   "video": "https://drive.usercontent.google.com/download?id=1yX21Tc62aUsuclb17pEEYRfeYuUr1W89&export=download&confirm=t",
-   "bytes": 60843996,
-   "file": "20260504_185942_02_alt_yagaad_unetei_tsaas_mongo_KA_v3_final.mp4"
+   "caption": "ანალიზის 3 გზა +1 სახუმარო\n\nანალიზის რომელი გზები იცი? technical analysis მხოლოდ ფასის მოძრაობას უყურებს, fundamental analysis - სიახლეებს, sentiment - ბაზრის განწყობას. ზოგი კი მთვარის ფაზებით და ჰოროსკოპით ვაჭრობს - ეს უკვე ხუმრობაა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რომელ ანალიზს იყენებ - technical, fundamental თუ sentiment? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Анализын 3 арга +1 хошин арга",
+   "video": "https://drive.usercontent.google.com/download?id=1p9RtEOW6FuoXV5T-tLaICbMzSYMYSR3Y&export=download&confirm=t",
+   "bytes": 66516792,
+   "file": "20260504_185942_04_shinjilgeenii_3_arga_ba_muhar_suseg_KA_v2_final.mp4"
   },
   {
    "id": "T21",
@@ -3550,7 +3582,7 @@
    ]
   },
   {
-   "id": "GL-185942_03",
+   "id": "GL-185942_05",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3558,12 +3590,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "ცუნამის მერე იენი დაეცა? - ყველამ არასწორად გამოიცნო\n\nიცი, რა დაემართა იენს იაპონიის დიდი ცუნამის მერე, 2011-ში? ტრეიდერებს ეგონათ, რომ იენი დაეცემოდა, მაგრამ პირიქით, გამყარდა. იაპონური კომპანიები საზღვარგარეთ იყვნენ დაზღვეული და ქვეყანაში უზარმაზარი ფული შემოვიდა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რას იფიქრებდი ასეთი ამბის დროს - იენი დაეცემა თუ აიწევს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Цунамигийн дараа иен унав уу? - Хүн бүр буруу таасан",
-   "video": "https://drive.usercontent.google.com/download?id=1zFAvRmX1ChG6LPPp_5QokkXxeP3pYxGU&export=download&confirm=t",
-   "bytes": 53458025,
-   "file": "20260504_185942_03_yapon_tsunami_hun_bur_buruu_KA_v3_final.mp4"
+   "caption": "Good afternoon - და ფასი უკვე ქანაობს\n\nიცი, რომ ფასი ერთ მისალმებაზეც კი ქანაობს? როცა Fed-ის თავმჯდომარე ჯერომ პაუელი ლაპარაკს იწყებს, ფასი ზევით-ქვევით დახტის და ბევრი ტრეიდერი ფულს კარგავს. ციფრიც კი არ უთქვამს - მხოლოდ good afternoon. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "Fed-ის შეხვედრის დროს ვაჭრობ თუ გვერდზე დგები? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Good afternoon гэхэд л ханш савална",
+   "video": "https://drive.usercontent.google.com/download?id=1DS3o07hgmqJv1QrFDmDdl5sG5K78eSGd&export=download&confirm=t",
+   "bytes": 36887410,
+   "file": "20260504_185942_05_powell_good_afternoon_KA_v2_final.mp4"
   },
   {
    "id": "TA21",
@@ -3608,7 +3640,7 @@
    "bytes": 9706652
   },
   {
-   "id": "GL-185942_04",
+   "id": "GL-185942_06",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3616,12 +3648,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ანალიზის 3 გზა +1 სახუმარო\n\nანალიზის რომელი გზები იცი? technical analysis მხოლოდ ფასის მოძრაობას უყურებს, fundamental analysis - სიახლეებს, sentiment - ბაზრის განწყობას. ზოგი კი მთვარის ფაზებით და ჰოროსკოპით ვაჭრობს - ეს უკვე ხუმრობაა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რომელ ანალიზს იყენებ - technical, fundamental თუ sentiment? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Анализын 3 арга +1 хошин арга",
-   "video": "https://drive.usercontent.google.com/download?id=1p9RtEOW6FuoXV5T-tLaICbMzSYMYSR3Y&export=download&confirm=t",
-   "bytes": 66516792,
-   "file": "20260504_185942_04_shinjilgeenii_3_arga_ba_muhar_suseg_KA_v2_final.mp4"
+   "caption": "ფასს შენ დაძრავ? - მიჰყევი დინებას\n\nფიქრობ, რომ ფასს შენ დაძრავ? ბაზარზე ყველაზე პატარა მონაწილე ჩვენ ვართ - ყველაფერი რომ გავყიდოთ და ჩავდოთ, ფასი მაინც არ შეირხევა. ფასს BlackRock-ისა და Vanguard-ის მსგავსი გიგანტები ამოძრავებენ, ამიტომ ნუ ებრძვი ბაზარს - მიჰყევი დინებას. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "trend-ს მიჰყვები თუ ხშირად მის წინააღმდეგ ვაჭრობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Ханшийг чи хөдөлгөж чадах уу? - Урсгалыг дага",
+   "video": "https://drive.usercontent.google.com/download?id=1OgH6B-l2o_cM9Vyj_YGLJLOsmmeMCYJJ&export=download&confirm=t",
+   "bytes": 59868404,
+   "file": "20260504_185942_06_bid_nar_bol_dusal_urgsgaliig_daga_KA_v3_final.mp4"
   },
   {
    "id": "T22",
@@ -3705,7 +3737,7 @@
    ]
   },
   {
-   "id": "GL-185942_05",
+   "id": "GL-185942_07",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3713,12 +3745,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Good afternoon - და ფასი უკვე ქანაობს\n\nიცი, რომ ფასი ერთ მისალმებაზეც კი ქანაობს? როცა Fed-ის თავმჯდომარე ჯერომ პაუელი ლაპარაკს იწყებს, ფასი ზევით-ქვევით დახტის და ბევრი ტრეიდერი ფულს კარგავს. ციფრიც კი არ უთქვამს - მხოლოდ good afternoon. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "Fed-ის შეხვედრის დროს ვაჭრობ თუ გვერდზე დგები? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Good afternoon гэхэд л ханш савална",
-   "video": "https://drive.usercontent.google.com/download?id=1DS3o07hgmqJv1QrFDmDdl5sG5K78eSGd&export=download&confirm=t",
-   "bytes": 36887410,
-   "file": "20260504_185942_05_powell_good_afternoon_KA_v2_final.mp4"
+   "caption": "ოქრო 4554 - რას ნიშნავს? Base და secondary ვალუტა\n\nიცი, რას ნიშნავს ოქროს ფასი 4554? ერთი უნცია ოქრო 4554 დოლარი ღირს. წყვილში პირველი ვალუტა base-ია, მეორე კი - secondary, ანუ რითაც ვზომავთ. EURUSD 1.1690 კი ნიშნავს, რომ ერთი ევრო თითქმის 1 დოლარი და 17 ცენტია. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "EURUSD-ში რომელია base ვალუტა? დაწერე კომენტარში ან მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Алт 4554 гэдэг юу гэсэн үг? Base ба secondary валют",
+   "video": "https://drive.usercontent.google.com/download?id=1P4CRYP7mXndE3tJ_Y9flxtNwagWr6aWz&export=download&confirm=t",
+   "bytes": 51494640,
+   "file": "20260504_185942_07_base_quote_valyut_KA_v3_final.mp4"
   },
   {
    "id": "TA22",
@@ -3763,7 +3795,7 @@
    "bytes": 9547768
   },
   {
-   "id": "GL-185942_06",
+   "id": "GL-185942_08",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3771,12 +3803,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ფასს შენ დაძრავ? - მიჰყევი დინებას\n\nფიქრობ, რომ ფასს შენ დაძრავ? ბაზარზე ყველაზე პატარა მონაწილე ჩვენ ვართ - ყველაფერი რომ გავყიდოთ და ჩავდოთ, ფასი მაინც არ შეირხევა. ფასს BlackRock-ისა და Vanguard-ის მსგავსი გიგანტები ამოძრავებენ, ამიტომ ნუ ებრძვი ბაზარს - მიჰყევი დინებას. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "trend-ს მიჰყვები თუ ხშირად მის წინააღმდეგ ვაჭრობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Ханшийг чи хөдөлгөж чадах уу? - Урсгалыг дага",
-   "video": "https://drive.usercontent.google.com/download?id=1OgH6B-l2o_cM9Vyj_YGLJLOsmmeMCYJJ&export=download&confirm=t",
-   "bytes": 59868404,
-   "file": "20260504_185942_06_bid_nar_bol_dusal_urgsgaliig_daga_KA_v3_final.mp4"
+   "caption": "Swing trade: 2 კვირა 8 ლარისთვის?\n\nმზად ხარ ერთ გარიგებას 2 კვირა უყურო? swing trading-ში დღეში 30 წუთი ანალიზიც გყოფნის, მაგრამ ერთი გარიგება 10-14 დღე გრძელდება. 100 დოლარის ანგარიშზე 3%-იანი მოგება დაახლოებით 8 ლარია - ამიტომ დიდი ბალანსი და მოთმინება გჭირდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ swing trading-ს ირჩევ თუ სწრაფ ვაჭრობას? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Swing trade: 2 долоо хоног барьж 10 мянга уу?",
+   "video": "https://drive.usercontent.google.com/download?id=1R9z_jTDqmD3ySoZLFqeP2BA7laVm0yas&export=download&confirm=t",
+   "bytes": 53728695,
+   "file": "20260504_185942_08_swing_trade_odort_30_minut_KA_v2_final.mp4"
   },
   {
    "id": "T23",
@@ -3860,7 +3892,7 @@
    ]
   },
   {
-   "id": "GL-185942_07",
+   "id": "GL-185942_09",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3868,12 +3900,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "ოქრო 4554 - რას ნიშნავს? Base და secondary ვალუტა\n\nიცი, რას ნიშნავს ოქროს ფასი 4554? ერთი უნცია ოქრო 4554 დოლარი ღირს. წყვილში პირველი ვალუტა base-ია, მეორე კი - secondary, ანუ რითაც ვზომავთ. EURUSD 1.1690 კი ნიშნავს, რომ ერთი ევრო თითქმის 1 დოლარი და 17 ცენტია. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "EURUSD-ში რომელია base ვალუტა? დაწერე კომენტარში ან მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Алт 4554 гэдэг юу гэсэн үг? Base ба secondary валют",
-   "video": "https://drive.usercontent.google.com/download?id=1P4CRYP7mXndE3tJ_Y9flxtNwagWr6aWz&export=download&confirm=t",
-   "bytes": 51494640,
-   "file": "20260504_185942_07_base_quote_valyut_KA_v3_final.mp4"
+   "caption": "რატომ უყვართ scalp ასე?\n\nscalp ნიშნავს, რომ ფასის პატარა მოძრაობაზე ხსნი და მალევე ხურავ გარიგებას. პლიუსი: ანგარიში სწრაფად იზრდება. მინუსი: ფულსაც ისევე სწრაფად კარგავ. ცოდნისა და ინფორმაციის გარეშე ვაჭრობასა და აზარტულ თამაშს შორის ზღვარი ძალიან თხელია. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "scalp-ს აკეთებ თუ უფრო ნელ ვაჭრობას ამჯობინებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Scalp яагаад ийм таалагддаг вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=1JjEqQPQVBtDIokKHCUTgl1a01NAOSvL7&export=download&confirm=t",
+   "bytes": 53714456,
+   "file": "20260504_185942_09_scalp_mongolchuud_yaruu_KA_v3_final.mp4"
   },
   {
    "id": "TA23",
@@ -3918,7 +3950,7 @@
    "bytes": 9279299
   },
   {
-   "id": "GL-185942_08",
+   "id": "GL-185942_10",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -3926,12 +3958,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Swing trade: 2 კვირა 8 ლარისთვის?\n\nმზად ხარ ერთ გარიგებას 2 კვირა უყურო? swing trading-ში დღეში 30 წუთი ანალიზიც გყოფნის, მაგრამ ერთი გარიგება 10-14 დღე გრძელდება. 100 დოლარის ანგარიშზე 3%-იანი მოგება დაახლოებით 8 ლარია - ამიტომ დიდი ბალანსი და მოთმინება გჭირდება. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ swing trading-ს ირჩევ თუ სწრაფ ვაჭრობას? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Swing trade: 2 долоо хоног барьж 10 мянга уу?",
-   "video": "https://drive.usercontent.google.com/download?id=1R9z_jTDqmD3ySoZLFqeP2BA7laVm0yas&export=download&confirm=t",
-   "bytes": 53728695,
-   "file": "20260504_185942_08_swing_trade_odort_30_minut_KA_v2_final.mp4"
+   "caption": "ტრეიდინგის 60% ფსიქოლოგიაა?\n\nჩემი აზრით, გახდები თუ არა მოგებიანი ტრეიდერი, ამის 50-60%-ს ფსიქოლოგია წყვეტს. ტექნიკური ანალიზი, ლოტის გამოთვლა და risk management თანდათან ისწავლება. მაგრამ თუ თავს ვერ მართავ, რეალურ ვაჭრობაზე პანიკა, შიში და ღელვა მოგერევა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "რეალურ ვაჭრობაზე რომელი გრძნობა გიშლის ყველაზე მეტად ხელს - შიში თუ სიხარბე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Арилжааны 60% нь сэтгэл зүй?",
+   "video": "https://drive.usercontent.google.com/download?id=114nvMY0noSO8aYE_sAClICEfsfibjuNs&export=download&confirm=t",
+   "bytes": 43942392,
+   "file": "20260504_185942_10_setgel_zui_50_60_huv_KA_v3_final.mp4"
   },
   {
    "id": "T24",
@@ -4015,7 +4047,7 @@
    ]
   },
   {
-   "id": "GL-185942_09",
+   "id": "GL-185942_11",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4023,12 +4055,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "რატომ უყვართ scalp ასე?\n\nscalp ნიშნავს, რომ ფასის პატარა მოძრაობაზე ხსნი და მალევე ხურავ გარიგებას. პლიუსი: ანგარიში სწრაფად იზრდება. მინუსი: ფულსაც ისევე სწრაფად კარგავ. ცოდნისა და ინფორმაციის გარეშე ვაჭრობასა და აზარტულ თამაშს შორის ზღვარი ძალიან თხელია. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "scalp-ს აკეთებ თუ უფრო ნელ ვაჭრობას ამჯობინებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Scalp яагаад ийм таалагддаг вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=1JjEqQPQVBtDIokKHCUTgl1a01NAOSvL7&export=download&confirm=t",
-   "bytes": 53714456,
-   "file": "20260504_185942_09_scalp_mongolchuud_yaruu_KA_v3_final.mp4"
+   "caption": "Copy trade: 10% თუ 30%?\n\ncopy trade ნიშნავს, რომ შენი ანგარიში სხვა ტრეიდერის ანგარიშს ებმება და მისი გარიგებები შენთანაც იხსნება - მისი ზარალი და მოგება შენიცაა. თვეში 30% მაცდურად ჟღერს, მაგრამ დიდი მოგება დიდი რისკიცაა. კოპირებამდე ნახე მისი ისტორია და რისკი, მინიმუმ ერთი წლის მანძილზე. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ რომელ ტრეიდერს აირჩევდი - 10%-იანს თუ 30%-იანს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Copy trade: 10% уу, 30% уу?",
+   "video": "https://drive.usercontent.google.com/download?id=1-dIYrJkL68XMzxmPEVFxLDWcnrKcnZI5&export=download&confirm=t",
+   "bytes": 44358518,
+   "file": "20260504_185942_11_copy_trade_tuuhiig_shalga_KA_v2_final.mp4"
   },
   {
    "id": "TA24",
@@ -4073,7 +4105,7 @@
    "bytes": 9450206
   },
   {
-   "id": "GL-185942_10",
+   "id": "GL-191025_01",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4081,12 +4113,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ტრეიდინგის 60% ფსიქოლოგიაა?\n\nჩემი აზრით, გახდები თუ არა მოგებიანი ტრეიდერი, ამის 50-60%-ს ფსიქოლოგია წყვეტს. ტექნიკური ანალიზი, ლოტის გამოთვლა და risk management თანდათან ისწავლება. მაგრამ თუ თავს ვერ მართავ, რეალურ ვაჭრობაზე პანიკა, შიში და ღელვა მოგერევა. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "რეალურ ვაჭრობაზე რომელი გრძნობა გიშლის ყველაზე მეტად ხელს - შიში თუ სიხარბე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Арилжааны 60% нь сэтгэл зүй?",
-   "video": "https://drive.usercontent.google.com/download?id=114nvMY0noSO8aYE_sAClICEfsfibjuNs&export=download&confirm=t",
-   "bytes": 43942392,
-   "file": "20260504_185942_10_setgel_zui_50_60_huv_KA_v3_final.mp4"
+   "caption": "Break even: stop loss ყიდვის ფასზე\n\nფასი ავიდა - stop loss-ს რა უყო?\nთუ ფასი შენი სასარგებლოდ წავიდა, stop loss, ანუ ზარალის ზღვარი, იმ ფასამდე აწიე, რაზეც იყიდე. ასე ფასი უკან რომც დაბრუნდეს, ზარალის გარეშე გამოხვალ. ამას break even ჰქვია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "break even-ს იყენებ თუ stop loss-ს ადგილზე ტოვებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Break even: stop loss-оо entry рүү",
+   "video": "https://drive.usercontent.google.com/download?id=10loxv6_Ty9wAO4q1DN-tma9Zr3IpzWn_&export=download&confirm=t",
+   "bytes": 39138676,
+   "file": "20260505_191025_01_break_even_KA_v2_final.mp4"
   },
   {
    "id": "T25",
@@ -4170,7 +4202,7 @@
    ]
   },
   {
-   "id": "GL-185942_11",
+   "id": "GL-191025_02",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4178,12 +4210,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Copy trade: 10% თუ 30%?\n\ncopy trade ნიშნავს, რომ შენი ანგარიში სხვა ტრეიდერის ანგარიშს ებმება და მისი გარიგებები შენთანაც იხსნება - მისი ზარალი და მოგება შენიცაა. თვეში 30% მაცდურად ჟღერს, მაგრამ დიდი მოგება დიდი რისკიცაა. კოპირებამდე ნახე მისი ისტორია და რისკი, მინიმუმ ერთი წლის მანძილზე. გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ რომელ ტრეიდერს აირჩევდი - 10%-იანს თუ 30%-იანს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Copy trade: 10% уу, 30% уу?",
-   "video": "https://drive.usercontent.google.com/download?id=1-dIYrJkL68XMzxmPEVFxLDWcnrKcnZI5&export=download&confirm=t",
-   "bytes": 44358518,
-   "file": "20260504_185942_11_copy_trade_tuuhiig_shalga_KA_v2_final.mp4"
+   "caption": "რა არის RR?\n\nრა არის RR?\nRR არის risk reward ratio, ანუ რამდენს რისკავ და რამდენს იგებ. თუ stop loss-მდე 20 pip-ია, TP-მდე კი 40, ეს 2R-იანი გარიგებაა: TP-ზე +2R-ს იღებ, stop loss-ზე -1R-ს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენი გარიგებები რამდენ R-იანია? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "RR гэж юу вэ?",
+   "video": "https://drive.usercontent.google.com/download?id=1A-542_IXamSQVBPg-wYKKu7vZr5fHsNq&export=download&confirm=t",
+   "bytes": 35677023,
+   "file": "20260505_191025_02_rr_gedeg_yu_KA_v1_final.mp4"
   },
   {
    "id": "TA25",
@@ -4228,7 +4260,7 @@
    "bytes": 9724616
   },
   {
-   "id": "GL-191025_01",
+   "id": "GL-191025_03",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4236,12 +4268,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Break even: stop loss ყიდვის ფასზე\n\nფასი ავიდა - stop loss-ს რა უყო?\nთუ ფასი შენი სასარგებლოდ წავიდა, stop loss, ანუ ზარალის ზღვარი, იმ ფასამდე აწიე, რაზეც იყიდე. ასე ფასი უკან რომც დაბრუნდეს, ზარალის გარეშე გამოხვალ. ამას break even ჰქვია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "break even-ს იყენებ თუ stop loss-ს ადგილზე ტოვებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Break even: stop loss-оо entry рүү",
-   "video": "https://drive.usercontent.google.com/download?id=10loxv6_Ty9wAO4q1DN-tma9Zr3IpzWn_&export=download&confirm=t",
-   "bytes": 39138676,
-   "file": "20260505_191025_01_break_even_KA_v2_final.mp4"
+   "caption": "ჩაწერე R-ით და არა პროცენტით\n\nრატომ უნდა ჩაწეროს ტრეიდერმა შედეგი R-ით და არა პროცენტით?\nორ ადამიანს ერთი და იგივე გარიგება აქვს, მაგრამ ბალანსი და რისკის პროცენტი სხვადასხვაა. თუ ორივეს stop loss-ზე დაეხურა, ორივეს -1R აქვს. R-ით ჩაწერილ შედეგს, მაგალითად +24R-ს, ყველა ერთნაირად გაიგებს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენ შედეგებს პროცენტით წერ თუ R-ით? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Арилжаагаа хувиар биш R-ээр тэмдэглэ",
+   "video": "https://drive.usercontent.google.com/download?id=19KXjvihpGQc5VAK2-9BaUW2KOSid8tDw&export=download&confirm=t",
+   "bytes": 39000310,
+   "file": "20260505_191025_03_arilzhaagaa_R_eer_temdegle_KA_v1_final.mp4"
   },
   {
    "id": "T27",
@@ -4325,7 +4357,7 @@
    ]
   },
   {
-   "id": "GL-191025_02",
+   "id": "GL-191025_04",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4333,12 +4365,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "რა არის RR?\n\nრა არის RR?\nRR არის risk reward ratio, ანუ რამდენს რისკავ და რამდენს იგებ. თუ stop loss-მდე 20 pip-ია, TP-მდე კი 40, ეს 2R-იანი გარიგებაა: TP-ზე +2R-ს იღებ, stop loss-ზე -1R-ს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენი გარიგებები რამდენ R-იანია? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "RR гэж юу вэ?",
-   "video": "https://drive.usercontent.google.com/download?id=1A-542_IXamSQVBPg-wYKKu7vZr5fHsNq&export=download&confirm=t",
-   "bytes": 35677023,
-   "file": "20260505_191025_02_rr_gedeg_yu_KA_v1_final.mp4"
+   "caption": "90% win rate - მართალია?\n\n90% win rate - მართალია?\nმაღალი win rate ხშირად ძალიან პატარა RR-ით მიიღწევა: TP ახლოსაა, stop loss კი შორს. პატარა მოგებებს ისევ და ისევ იღებ, მაგრამ ერთი stop loss ერთი-ორი თვის მოგებას შლის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენთვის რა უფრო მნიშვნელოვანია - win rate თუ RR? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "90% win rate гэдэг үнэн үү?",
+   "video": "https://drive.usercontent.google.com/download?id=1BSOEjQ1AXYh5RfBDHK8AqQDK2IBvBAIW&export=download&confirm=t",
+   "bytes": 44563157,
+   "file": "20260505_191025_04_90_huviin_win_rate_hudal_KA_v2_final.mp4"
   },
   {
    "id": "TA26",
@@ -4383,7 +4415,7 @@
    "bytes": 11047896
   },
   {
-   "id": "GL-191025_03",
+   "id": "GL-191025_05",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4391,12 +4423,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "ჩაწერე R-ით და არა პროცენტით\n\nრატომ უნდა ჩაწეროს ტრეიდერმა შედეგი R-ით და არა პროცენტით?\nორ ადამიანს ერთი და იგივე გარიგება აქვს, მაგრამ ბალანსი და რისკის პროცენტი სხვადასხვაა. თუ ორივეს stop loss-ზე დაეხურა, ორივეს -1R აქვს. R-ით ჩაწერილ შედეგს, მაგალითად +24R-ს, ყველა ერთნაირად გაიგებს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენ შედეგებს პროცენტით წერ თუ R-ით? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Арилжаагаа хувиар биш R-ээр тэмдэглэ",
-   "video": "https://drive.usercontent.google.com/download?id=19KXjvihpGQc5VAK2-9BaUW2KOSid8tDw&export=download&confirm=t",
-   "bytes": 39000310,
-   "file": "20260505_191025_03_arilzhaagaa_R_eer_temdegle_KA_v1_final.mp4"
+   "caption": "Win rate × RR: 50% = 0\n\n1:1 გარიგება და 20% win rate - რა ხდება?\n10 კანფეტიდან 8-ს კარგავ - წაგებაში ხარ. 1:1-ზე 50% win rate მხოლოდ break even-ია, ანუ ნული. მოგება 50%-ზე მეტით იწყება, ხოლო მაღალი RR-ით ერთი TP რამდენიმე stop loss-ის შემდეგაც მოგებაში გაგიყვანს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "შენი win rate და RR იცი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Win rate × RR: 50% = 0",
+   "video": "https://drive.usercontent.google.com/download?id=1aLYcDg0HmUy3aLl4iHNnDZlI3IJqdV-z&export=download&confirm=t",
+   "bytes": 28975676,
+   "file": "20260505_191025_05_win_rate_ba_rr_KA_v1_final.mp4"
   },
   {
    "id": "T28",
@@ -4480,7 +4512,7 @@
    ]
   },
   {
-   "id": "GL-191025_04",
+   "id": "GL-191025_06",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4488,12 +4520,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "90% win rate - მართალია?\n\n90% win rate - მართალია?\nმაღალი win rate ხშირად ძალიან პატარა RR-ით მიიღწევა: TP ახლოსაა, stop loss კი შორს. პატარა მოგებებს ისევ და ისევ იღებ, მაგრამ ერთი stop loss ერთი-ორი თვის მოგებას შლის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენთვის რა უფრო მნიშვნელოვანია - win rate თუ RR? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "90% win rate гэдэг үнэн үү?",
-   "video": "https://drive.usercontent.google.com/download?id=1BSOEjQ1AXYh5RfBDHK8AqQDK2IBvBAIW&export=download&confirm=t",
-   "bytes": 44563157,
-   "file": "20260505_191025_04_90_huviin_win_rate_hudal_KA_v2_final.mp4"
+   "caption": "Risk management და money management\n\nრა არის risk management?\nრისკის მართვა ნიშნავს, რომ რისკს წინასწარ ითვლი და გეგმით მოქმედებ: სად დებ stop loss-ს, რამდენ RR-იან გარიგებას აკეთებ და ერთ გარიგებაზე რა პროცენტს რისკავ. მის შიგნითაა money management - ხელფასის რა ნაწილს დებ ანგარიშზე და მოგების რა ნაწილს გამოიტან.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "ერთ გარიგებაზე რა პროცენტს რისკავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Risk management ба money management",
+   "video": "https://drive.usercontent.google.com/download?id=1B2N9PXT6b8gbEh9JUdgVt6Ba-LIc0qjh&export=download&confirm=t",
+   "bytes": 53850132,
+   "file": "20260505_191025_06_risk_money_management_KA_v1_final.mp4"
   },
   {
    "id": "ta3",
@@ -4538,7 +4570,7 @@
    "bytes": 10110832
   },
   {
-   "id": "GL-191025_05",
+   "id": "GL-191025_07",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4546,12 +4578,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Win rate × RR: 50% = 0\n\n1:1 გარიგება და 20% win rate - რა ხდება?\n10 კანფეტიდან 8-ს კარგავ - წაგებაში ხარ. 1:1-ზე 50% win rate მხოლოდ break even-ია, ანუ ნული. მოგება 50%-ზე მეტით იწყება, ხოლო მაღალი RR-ით ერთი TP რამდენიმე stop loss-ის შემდეგაც მოგებაში გაგიყვანს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "შენი win rate და RR იცი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Win rate × RR: 50% = 0",
-   "video": "https://drive.usercontent.google.com/download?id=1aLYcDg0HmUy3aLl4iHNnDZlI3IJqdV-z&export=download&confirm=t",
-   "bytes": 28975676,
-   "file": "20260505_191025_05_win_rate_ba_rr_KA_v1_final.mp4"
+   "caption": "Trend is your friend\n\nგაგიგია ფრაზა: trend is your friend?\ntrend ფასის ზოგადი მიმართულებაა. ის მკაცრი, მაგრამ პატიოსანი მეგობარია: თუ მის წინააღმდეგ წახვალ, ანგარიშს დაგიწვავს, თუ დააკვირდები და გაჰყვები, ხშირად ანგარიშს გაგიზრდის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "trend-ს მიჰყვები თუ წინააღმდეგ ვაჭრობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Trend is your friend",
+   "video": "https://drive.usercontent.google.com/download?id=1hHRMi4rXvW_Ly6TYqHgJDeXwScxsySyG&export=download&confirm=t",
+   "bytes": 36346805,
+   "file": "20260505_191025_07_trend_is_your_friend_KA_v1_final.mp4"
   },
   {
    "id": "T4",
@@ -4635,7 +4667,7 @@
    ]
   },
   {
-   "id": "GL-191025_06",
+   "id": "GL-191025_08",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4643,12 +4675,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "Risk management და money management\n\nრა არის risk management?\nრისკის მართვა ნიშნავს, რომ რისკს წინასწარ ითვლი და გეგმით მოქმედებ: სად დებ stop loss-ს, რამდენ RR-იან გარიგებას აკეთებ და ერთ გარიგებაზე რა პროცენტს რისკავ. მის შიგნითაა money management - ხელფასის რა ნაწილს დებ ანგარიშზე და მოგების რა ნაწილს გამოიტან.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "ერთ გარიგებაზე რა პროცენტს რისკავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Risk management ба money management",
-   "video": "https://drive.usercontent.google.com/download?id=1B2N9PXT6b8gbEh9JUdgVt6Ba-LIc0qjh&export=download&confirm=t",
-   "bytes": 53850132,
-   "file": "20260505_191025_06_risk_money_management_KA_v1_final.mp4"
+   "caption": "საიდან მოვიდა candlestick?\n\nიცი, საიდან მოვიდა candlestick?\nსანთლების გრაფიკი იაპონელებმა გამოიყენეს ჯერ კიდევ მაშინ, სანამ Forex გაჩნდებოდა - ბრინჯის ფასის ჩასაწერად. თვის დასაწყისში ბრინჯი 100 იენი ღირდა, ბოლოს 120 - და ეს ერთი სანთლით ჩანს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "candlestick-ის წაკითხვა უკვე იცი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Candlestick хаанаас гарсан бэ?",
+   "video": "https://drive.usercontent.google.com/download?id=123Iqi2xR7w-CytK5qfbi6We1WFRIA3CC&export=download&confirm=t",
+   "bytes": 40314009,
+   "file": "20260505_191025_08_candlestick_yaponoos_KA_v3_final.mp4"
   },
   {
    "id": "TA28",
@@ -4693,7 +4725,7 @@
    "bytes": 9775313
   },
   {
-   "id": "GL-191025_07",
+   "id": "GL-191025_09",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4701,12 +4733,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "Trend is your friend\n\nგაგიგია ფრაზა: trend is your friend?\ntrend ფასის ზოგადი მიმართულებაა. ის მკაცრი, მაგრამ პატიოსანი მეგობარია: თუ მის წინააღმდეგ წახვალ, ანგარიშს დაგიწვავს, თუ დააკვირდები და გაჰყვები, ხშირად ანგარიშს გაგიზრდის.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "trend-ს მიჰყვები თუ წინააღმდეგ ვაჭრობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Trend is your friend",
-   "video": "https://drive.usercontent.google.com/download?id=1hHRMi4rXvW_Ly6TYqHgJDeXwScxsySyG&export=download&confirm=t",
-   "bytes": 36346805,
-   "file": "20260505_191025_07_trend_is_your_friend_KA_v1_final.mp4"
+   "caption": "სანთლის 4 ნაწილი\n\nიცი, რისგან შედგება ერთი სანთელი?\nყოველ candle-ს ოთხი ნაწილი აქვს: open, close, high და low. open-სა და close-ს შორის სივრცე სანთლის ტანია, high და low კი პერიოდის ყველაზე მაღალი და დაბალი ფასია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "სანთლის ოთხივე ნაწილს უკვე ცნობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Лааны 4 элемент",
+   "video": "https://drive.usercontent.google.com/download?id=1YtAR3dzYs7vzdCQIvZlSjd3G5JHUjrgz&export=download&confirm=t",
+   "bytes": 51071435,
+   "file": "20260505_191025_09_candle_4_element_KA_v2_final.mp4"
   },
   {
    "id": "T29",
@@ -4790,7 +4822,7 @@
    ]
   },
   {
-   "id": "GL-191025_08",
+   "id": "GL-191025_10",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4798,12 +4830,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "საიდან მოვიდა candlestick?\n\nიცი, საიდან მოვიდა candlestick?\nსანთლების გრაფიკი იაპონელებმა გამოიყენეს ჯერ კიდევ მაშინ, სანამ Forex გაჩნდებოდა - ბრინჯის ფასის ჩასაწერად. თვის დასაწყისში ბრინჯი 100 იენი ღირდა, ბოლოს 120 - და ეს ერთი სანთლით ჩანს.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "candlestick-ის წაკითხვა უკვე იცი? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Candlestick хаанаас гарсан бэ?",
-   "video": "https://drive.usercontent.google.com/download?id=123Iqi2xR7w-CytK5qfbi6We1WFRIA3CC&export=download&confirm=t",
-   "bytes": 40314009,
-   "file": "20260505_191025_08_candlestick_yaponoos_KA_v3_final.mp4"
+   "caption": "გრძელი კუდი\n\nრას გეუბნება candle-ის გრძელი კუდი?\nწვრილ ხაზს, რომელიც candle-ს ზევით ან ქვევით აქვს, wick ჰქვია. ქვევით გრძელი wick ნიშნავს, რომ ფასის ჩამოგდება ვერ მოხერხდა და ზევით წასვლის შანსი ცოტათი იზრდება. მაგრამ ერთი candle სიგნალი არ არის - დადასტურება გჭირდება.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "wick-ს შენს ანალიზში იყენებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Урт сүүдэр",
+   "video": "https://drive.usercontent.google.com/download?id=1j1nSmT15D4l6Yq2YvDU4kdC5rBccK4OA&export=download&confirm=t",
+   "bytes": 31927345,
+   "file": "20260505_191025_10_wick_gej_yu_KA_v1_final.mp4"
   },
   {
    "id": "TA29",
@@ -4848,7 +4880,7 @@
    "bytes": 9652146
   },
   {
-   "id": "GL-191025_09",
+   "id": "GL-191025_11",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4856,12 +4888,12 @@
    "time": "09:30",
    "ig": true,
    "fb": true,
-   "caption": "სანთლის 4 ნაწილი\n\nიცი, რისგან შედგება ერთი სანთელი?\nყოველ candle-ს ოთხი ნაწილი აქვს: open, close, high და low. open-სა და close-ს შორის სივრცე სანთლის ტანია, high და low კი პერიოდის ყველაზე მაღალი და დაბალი ფასია.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "სანთლის ოთხივე ნაწილს უკვე ცნობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Лааны 4 элемент",
-   "video": "https://drive.usercontent.google.com/download?id=1YtAR3dzYs7vzdCQIvZlSjd3G5JHUjrgz&export=download&confirm=t",
-   "bytes": 51071435,
-   "file": "20260505_191025_09_candle_4_element_KA_v2_final.mp4"
+   "caption": "იატაკი და ჭერი\n\nფასი ხტუნავ ბურთს ჰგავს - იცი, რატომ?\nsupport იატაკია, რომელიც ფასს ქვემოდან აჩერებს, resistance კი ჭერი. მაგრამ ეს დონეები ადრე თუ გვიან ტყდება: გარღვეული resistance ხშირად support ხდება.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "support-ს და resistance-ს გრაფიკზე უკვე ხედავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Шал ба тааз",
+   "video": "https://drive.usercontent.google.com/download?id=1L5eolUsloRfQEsG4pxgAEmhkcb5WRJJM&export=download&confirm=t",
+   "bytes": 42463525,
+   "file": "20260505_191025_11_support_resistance_bombog_KA_v1_final.mp4"
   },
   {
    "id": "T30",
@@ -4945,7 +4977,7 @@
    ]
   },
   {
-   "id": "GL-191025_10",
+   "id": "GL-191025_12",
    "account": "georgia",
    "type": "reel",
    "extra": true,
@@ -4953,12 +4985,12 @@
    "time": "15:30",
    "ig": true,
    "fb": true,
-   "caption": "გრძელი კუდი\n\nრას გეუბნება candle-ის გრძელი კუდი?\nწვრილ ხაზს, რომელიც candle-ს ზევით ან ქვევით აქვს, wick ჰქვია. ქვევით გრძელი wick ნიშნავს, რომ ფასის ჩამოგდება ვერ მოხერხდა და ზევით წასვლის შანსი ცოტათი იზრდება. მაგრამ ერთი candle სიგნალი არ არის - დადასტურება გჭირდება.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "wick-ს შენს ანალიზში იყენებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Урт сүүдэр",
-   "video": "https://drive.usercontent.google.com/download?id=1j1nSmT15D4l6Yq2YvDU4kdC5rBccK4OA&export=download&confirm=t",
-   "bytes": 31927345,
-   "file": "20260505_191025_10_wick_gej_yu_KA_v1_final.mp4"
+   "caption": "ხაზი კი არა, ზონა\n\nsupport და resistance ერთი ხაზი გგონია?\nეს ზონაა, რადგან მას ერთი ფასი კი არა, ბევრი ორდერი ქმნის - ზოგი აქედან ყიდის, ზოგი ცოტა ზემოდან. ზონას ვაჭრობის ყველაზე დაბალი და მაღალი წერტილით ხაზავ.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "firstComment": "support-ს და resistance-ს ხაზით ხაზავ თუ ზონით? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "topic_mn": "Шугам биш, бүс",
+   "video": "https://drive.usercontent.google.com/download?id=1sia428mqSp7QMXto2SAd5tK1Fmn56zXK&export=download&confirm=t",
+   "bytes": 44924579,
+   "file": "20260505_191025_12_sr_bol_shugam_bish_bus_KA_v3_final.mp4"
   },
   {
    "id": "TA30",
@@ -5003,43 +5035,11 @@
    "bytes": 9181038
   },
   {
-   "id": "GL-191025_11",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "date": "2026-12-31",
-   "time": "09:30",
-   "ig": true,
-   "fb": true,
-   "caption": "იატაკი და ჭერი\n\nფასი ხტუნავ ბურთს ჰგავს - იცი, რატომ?\nsupport იატაკია, რომელიც ფასს ქვემოდან აჩერებს, resistance კი ჭერი. მაგრამ ეს დონეები ადრე თუ გვიან ტყდება: გარღვეული resistance ხშირად support ხდება.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "support-ს და resistance-ს გრაფიკზე უკვე ხედავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Шал ба тааз",
-   "video": "https://drive.usercontent.google.com/download?id=1L5eolUsloRfQEsG4pxgAEmhkcb5WRJJM&export=download&confirm=t",
-   "bytes": 42463525,
-   "file": "20260505_191025_11_support_resistance_bombog_KA_v1_final.mp4"
-  },
-  {
-   "id": "GL-191025_12",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "date": "2026-12-31",
-   "time": "15:30",
-   "ig": true,
-   "fb": true,
-   "caption": "ხაზი კი არა, ზონა\n\nsupport და resistance ერთი ხაზი გგონია?\nეს ზონაა, რადგან მას ერთი ფასი კი არა, ბევრი ორდერი ქმნის - ზოგი აქედან ყიდის, ზოგი ცოტა ზემოდან. ზონას ვაჭრობის ყველაზე დაბალი და მაღალი წერტილით ხაზავ.\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "firstComment": "support-ს და resistance-ს ხაზით ხაზავ თუ ზონით? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "topic_mn": "Шугам биш, бүс",
-   "video": "https://drive.usercontent.google.com/download?id=1sia428mqSp7QMXto2SAd5tK1Fmn56zXK&export=download&confirm=t",
-   "bytes": 44924579,
-   "file": "20260505_191025_12_sr_bol_shugam_bish_bus_KA_v3_final.mp4"
-  },
-  {
    "id": "GL-191025_13",
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5055,7 +5055,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-01",
+   "date": "2026-12-31",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5071,7 +5071,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-02",
+   "date": "2027-01-01",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5087,7 +5087,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-02",
+   "date": "2027-01-01",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5103,7 +5103,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-03",
+   "date": "2027-01-02",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5119,7 +5119,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-03",
+   "date": "2027-01-02",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5135,7 +5135,7 @@
    "account": "georgia",
    "type": "reel",
    "extra": true,
-   "date": "2027-01-04",
+   "date": "2027-01-03",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5153,7 +5153,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-04",
+   "date": "2027-01-03",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5171,7 +5171,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-05",
+   "date": "2027-01-04",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5189,7 +5189,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-05",
+   "date": "2027-01-04",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5207,7 +5207,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-06",
+   "date": "2027-01-05",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5225,7 +5225,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-06",
+   "date": "2027-01-05",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5243,7 +5243,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-07",
+   "date": "2027-01-06",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5261,7 +5261,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-07",
+   "date": "2027-01-06",
    "time": "15:30",
    "ig": true,
    "fb": true,
@@ -5279,7 +5279,7 @@
    "extra": true,
    "feed": false,
    "cat": "lesson",
-   "date": "2027-01-08",
+   "date": "2027-01-07",
    "time": "09:30",
    "ig": true,
    "fb": true,
@@ -5289,6 +5289,24 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a67aeea49bfc70ec65493f6a150289aec366f3c6/schedule/georgia/archive/GA007.mp4",
    "bytes": 18323080
+  },
+  {
+   "id": "GA008",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "lesson",
+   "date": "2027-01-07",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ლოტის გამოთვლის ფორმულა\n\nბალანსი, რისკის პროცენტი, სტოპ-ლოსის დაშორება და პიპის ღირებულება: ოთხი რიცხვი ერთ ფორმულაში.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "Лот тооцох томьёо",
+   "srcMtime": 1796389195313.833,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/0d6bfc079bf367e6ae782e5a5e51e914f42746be/schedule/georgia/archive/GA008.mp4",
+   "bytes": 18644195
   }
  ]
 }
