@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:06:02.170Z",
+ "generated": "2026-12-04T18:06:34.653Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7027,6 +7027,24 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/fb2b404b8c592823c7b2815ecc57f32941655041/schedule/georgia/archive/GA010.mp4",
    "bytes": 7793592
+  },
+  {
+   "id": "GA011",
+   "account": "georgia",
+   "type": "reel",
+   "extra": true,
+   "feed": false,
+   "cat": "lesson",
+   "date": "2027-01-20",
+   "time": "09:30",
+   "ig": true,
+   "fb": true,
+   "caption": "რა არის BOS?\n\nBreak of Structure ადასტურებს, რომ ტრენდი ნამდვილად შეიცვალა. გაიგე, რატომ ვიცდით მას.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს.\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
+   "topic_mn": "BOS (Break of Structure) гэж юу вэ",
+   "srcMtime": 1796407331315.4785,
+   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/8eef0f1ed316b5da1bdaefdd8fa4259d4c2994fa/schedule/georgia/archive/GA011.mp4",
+   "bytes": 12383654
   }
  ]
 }
