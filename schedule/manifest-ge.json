@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T06:30:21.510Z",
+ "generated": "2026-12-04T06:54:31.588Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -691,6 +691,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T6/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T6/08.jpg"
    ]
+  },
+  {
+   "id": "SR33",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-06",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დათოს სტოპი დაიხურა, თუმცა გრაფიკმა მას არ შეხო. ნინო გადამცვლელს იხსენებს.\nშენ იცი, რა ღირს ერთი შესვლა?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Dato's stop closed the trade although the chart never touched it. Nino remembers the currency exchange booth. Do you know what one entry really costs? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მეგობრები",
+   "feature": "spread",
+   "topic_mn": "ნინო და დათო · სპრედი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/fcc322b6024eb664c75115e22a3bc9a734468ca0/schedule/stories/reels/SR33.mp4",
+   "bytes": 9750243
   },
   {
    "id": "O7",
@@ -2110,6 +2125,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T15/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T15/08.jpg"
    ]
+  },
+  {
+   "id": "SR34",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-15",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკა ელოდება, სანამ ფასი მისი შესვლის ადგილს დაუბრუნდება. დედამ ბინის მაგალითი მოიტანა.\nშენ რატომ დაგრჩა ვაჭრობა ღია?\nმოგვწერე პირადში.\n\n🇬🇧 Nika waits for the price to return to his entry. Mom brings up an apartment example. Why is your trade still open? Message us privately.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #დედა",
+   "feature": "journal",
+   "topic_mn": "დედა და ნიკა · შესვლის ფასი",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/fcc322b6024eb664c75115e22a3bc9a734468ca0/schedule/stories/reels/SR34.mp4",
+   "bytes": 11061363
   },
   {
    "id": "O15",
