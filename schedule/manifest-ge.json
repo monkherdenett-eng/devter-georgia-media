@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:02:25.400Z",
+ "generated": "2026-12-04T18:06:02.170Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -4168,6 +4168,22 @@
    "bytes": 9706652
   },
   {
+   "id": "ST30",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-21",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ვინ ამოძრავებს ვალუტებს? 🏛️\nFed, ECB, ინგლისის ბანკი, იაპონიის ბანკი და საქართველოს ეროვნული ბანკი: რა გადაწყვეტილებებს იღებენ.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Who moves currencies? 🏛️\nThe Fed, ECB, Bank of England, Bank of Japan and the National Bank of Georgia: what decisions they make.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "news",
+   "topic_mn": "Fed, ECB, Гүржийн Үндэсний банк",
+   "srcMtime": 1796406844128.728,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST30.mp4",
+   "bytes": 11612030
+  },
+  {
    "id": "GA048",
    "account": "georgia",
    "type": "reel",
@@ -4261,6 +4277,22 @@
    ]
   },
   {
+   "id": "ST31",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რა არის დოლარის ინდექსი (DXY)? 💵\nექვსი ვალუტის კალათა, ევროს წილი და რას ნიშნავს ინდექსის ზრდა EUR/USD-ისთვის.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 What is the dollar index (DXY)? 💵\nThe six-currency basket, the euro's weight and what a rising index means for EUR/USD.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "news",
+   "topic_mn": "Доллар индекс (DXY)",
+   "srcMtime": 1796407020164.81,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST31.mp4",
+   "bytes": 11461320
+  },
+  {
    "id": "S24",
    "account": "stories",
    "type": "carousel",
@@ -4297,6 +4329,29 @@
    "video": "https://drive.usercontent.google.com/download?id=1P4CRYP7mXndE3tJ_Y9flxtNwagWr6aWz&export=download&confirm=t",
    "bytes": 51494640,
    "file": "20260504_185942_07_base_quote_valyut_KA_v3_final.mp4"
+  },
+  {
+   "id": "STC16",
+   "account": "start",
+   "type": "carousel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "17:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დოლარის ინდექსი DXY 👉\nკალათა, ევროს წილი და კავშირი EUR/USD-თან.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 The dollar index DXY 👉\nThe basket, the euro's weight and the link to EUR/USD.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "news",
+   "topic_mn": "DXY (carousel, ST31-тэй ижил)",
+   "srcMtime": 1796407056764.5671,
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/01.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/02.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/03.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/04.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/05.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/06.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC16/07.jpg"
+   ]
   },
   {
    "id": "TA22",
@@ -4339,6 +4394,22 @@
    "topic_mn": "Өчигдөр: крипто руу бүх хуримтлал",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/reels/SR24.mp4",
    "bytes": 9547768
+  },
+  {
+   "id": "ST32",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რატომ მოძრაობს ოქრო? 🥇\nშიში, საპროცენტო განაკვეთები და დოლარი: სამი ზოგადი კავშირი და რატომ არ არის ეს წესი.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Why does gold move? 🥇\nFear, interest rates and the dollar: three general links and why they are not a rule.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Алт яагаад хөдөлдөг вэ",
+   "srcMtime": 1796407212527.9475,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST32.mp4",
+   "bytes": 11091499
   },
   {
    "id": "GA038",
@@ -4432,6 +4503,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O27/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O27/08.jpg"
    ]
+  },
+  {
+   "id": "ST33",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-23",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რა არის კორელაცია? 🔗\nრატომ მოძრაობს ზოგი წყვილი ერთად და როგორ შეიძლება ორი პოზიცია ფარულ ორმაგ რისკად იქცეს.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 What is correlation? 🔗\nWhy some pairs move together and how two positions can become a hidden double risk.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Корреляци",
+   "srcMtime": 1796407362325.2708,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST33.mp4",
+   "bytes": 11248597
   },
   {
    "id": "S14",
@@ -6091,6 +6178,22 @@
    "file": "20260505_191025_15_buh_baavgai_KA_v1_final.mp4"
   },
   {
+   "id": "ST51",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-01",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რატომ არ არის სწრაფი გამდიდრება? 🧮\nკომპაუნდინგი და მისი მახე: +50% და −50% ჯამში −25% იძლევა.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Why is there no quick path to riches? 🧮\nCompounding and its trap: +50% and −50% add up to −25%.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Яагаад хурдан баяжихгүй вэ: compounding",
+   "srcMtime": 1796406667076.4424,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST51.mp4",
+   "bytes": 11832041
+  },
+  {
    "id": "GL-190706_01",
    "account": "georgia",
    "type": "reel",
@@ -6105,6 +6208,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1Md-vynnYo70WIc4og-x9j5rHNkBztw69&export=download&confirm=t",
    "bytes": 44903995,
    "file": "20260506_190706_01_pending_order_stop_ba_limit_KA_v1_final.mp4"
+  },
+  {
+   "id": "ST52",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-01",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ცრუ დაპირებები: როგორ ამოვიცნოთ? 🚩\nექვსი წითელი დროშა, რა უნდა გააკეთო და როგორ იქცევა Devter.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 False promises: how to spot them 🚩\nSix red flags, what to do and how Devter behaves.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Хуурамч амлалт: сигнал, 100% хожил",
+   "srcMtime": 1796406831032.538,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST52.mp4",
+   "bytes": 10695132
   },
   {
    "id": "GA041",
@@ -6141,6 +6260,22 @@
    "file": "20260506_190706_02_4_turliin_pending_order_KA_v1_final.mp4"
   },
   {
+   "id": "ST53",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-02",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "როგორ ავირჩიოთ ბროკერი? 🔎\nექვსი კრიტერიუმი: რეგულატორი, კლიენტის ფული, ხარჯები, გამოტანა, პლატფორმა და მხარდაჭერა.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 How do you choose a broker? 🔎\nSix criteria: regulator, client money, costs, withdrawals, platform and support.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Брокер сонгох 6 шалгуур",
+   "srcMtime": 1796406988113.3162,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST53.mp4",
+   "bytes": 11510127
+  },
+  {
    "id": "GL-190706_03",
    "account": "georgia",
    "type": "reel",
@@ -6155,6 +6290,45 @@
    "video": "https://drive.usercontent.google.com/download?id=1vcTRwCXWmO9kC4jsXN6L6u38rSOljbHc&export=download&confirm=t",
    "bytes": 41500114,
    "file": "20260506_190706_03_market_structure_ehelj_sur_KA_v1_final.mp4"
+  },
+  {
+   "id": "STC27",
+   "account": "start",
+   "type": "carousel",
+   "extra": true,
+   "date": "2027-01-02",
+   "time": "17:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ბროკერის არჩევა 👉\nექვსი კრიტერიუმი და როგორ შევამოწმოთ რეგულატორთან.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Choosing a broker 👉\nSix criteria and how to verify with the regulator.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Брокер сонгох (carousel, ST53-тай ижил)",
+   "srcMtime": 1796407031878.9897,
+   "slides": [
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/01.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/02.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/03.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/04.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/05.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/06.jpg",
+    "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/07.jpg"
+   ]
+  },
+  {
+   "id": "ST54",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-02",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ანგარიშის გახსნა: რა არის KYC? 🪪\nოთხი ნაბიჯი და უსაფრთხოების წესები.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Opening an account: what is KYC? 🪪\nFour steps and the safety rules.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Брокерийн данс нээх: KYC",
+   "srcMtime": 1796407172057.0288,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST54.mp4",
+   "bytes": 9796501
   },
   {
    "id": "GA045",
@@ -6189,6 +6363,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1jBlbJ-kTuLbVi9x7-OZriRZ6q6QgX2Zm&export=download&confirm=t",
    "bytes": 47189591,
    "file": "20260506_190706_04_fractal_zalhuu_arga_KA_v1_final.mp4"
+  },
+  {
+   "id": "ST55",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-03",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "პირველი 30 დღის გეგმა 🗓️\nოთხი კვირა დამწყებისთვის და გადაწყვეტილება ბოლოს.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 Your first 30 days 🗓️\nFour weeks for a beginner and the decision at the end.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "practice",
+   "topic_mn": "Эхний 30 хоногийн төлөвлөгөө",
+   "srcMtime": 1796407317184.1487,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/reels/ST55.mp4",
+   "bytes": 10604140
   },
   {
    "id": "GA004",
