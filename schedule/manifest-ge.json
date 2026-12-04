@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T18:46:43.452Z",
+ "generated": "2026-12-04T18:50:42.286Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -4983,6 +4983,22 @@
    ]
   },
   {
+   "id": "ST37",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-25",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რა არის შაბათ-კვირის გეპი? 📉\nრატომ იწყება ორშაბათს ფასი სხვა დონიდან და რას აკეთებს ეს სტოპთან: 45 პიპიანი მაგალითი.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 What is a weekend gap? 📉\nWhy Monday can open at another level and what that does to a stop: a 45-pip example.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "pipcalc",
+   "topic_mn": "Амралтын өдрийн цоорхой (gap)",
+   "srcMtime": 1796410046957.1206,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/44b14d9f1969a087cd33eee83d6a06651895cab2/schedule/start/reels/ST37.mp4",
+   "bytes": 12012301
+  },
+  {
    "id": "S25",
    "account": "stories",
    "type": "carousel",
@@ -5086,6 +5102,22 @@
    "topic_mn": "Арван арилжаа",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/reels/SR25.mp4",
    "bytes": 9724616
+  },
+  {
+   "id": "ST38",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-25",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "როდის არის ბაზარი ყველაზე აქტიური? ⏱️\nლონდონისა და ნიუ-იორკის გადაფარვა თბილისის დროით და რა უნდა გაითვალისწინო.\nDevter სრულიად უფასოა. დარეგისტრირდი და სამუდამოდ გამოიყენე.\nXM broker-ზე ახლად დარეგისტრირებულებს $600-მდე ბონუსი ელით (4 იანვრამდე): პირველ შევსებაზე 100% ($500-მდე), მომდევნოზე 100% ($100-მდე), შევსების გარეშე $30. ბონუსს ვერ გაიტან, მხოლოდ მოგებას. დარეგისტრირდი, აიღე ბონუსი: მოგვწერე ჩატში.\nDevter არის XM broker-ის დამოუკიდებელი პარტნიორი და იღებს საკომისიოს. CFD მაღალი რისკის შემცველია: საცალო ანგარიშების უმრავლესობა კარგავს ფულს. ეს ფინანსური რჩევა არ არის.\nXM Global Limited, FSC Belize, 8557558.\n\n🇬🇧 When is the market busiest? ⏱️\nThe London and New York overlap in Tbilisi time and what to keep in mind.\nDevter is completely free. Sign up and use it for life.\nNew XM broker accounts can get a bonus of up to $600 (until 4 January): 100% on the first deposit (up to $500), 100% on the next (up to $100), plus $30 without a deposit. The bonus itself cannot be withdrawn, only the profits. Register and claim it: message us in chat.\nDevter is an independent partner of XM broker and earns a commission. CFDs are high risk: most retail accounts lose money. This is not financial advice.\nXM Global Limited, FSC Belize, 8557558.\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#DevterStart #ფორექსი #ტრეიდინგი",
+   "feature": "news",
+   "topic_mn": "Лондон-Нью-Йоркийн давхцал",
+   "srcMtime": 1796410189368.767,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/44b14d9f1969a087cd33eee83d6a06651895cab2/schedule/start/reels/ST38.mp4",
+   "bytes": 11123424
   },
   {
    "id": "GL-191025_02",
