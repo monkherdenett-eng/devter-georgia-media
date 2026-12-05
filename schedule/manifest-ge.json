@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-05T09:35:56.252Z",
+ "generated": "2026-12-05T09:48:26.245Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -2547,6 +2547,21 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/08.jpg"
    ]
+  },
+  {
+   "id": "SR57",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-14",
+   "time": "11:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკას ღია ვაჭრობაზე მოგება უჩანს და ახალ ტელეფონს ათვალიერებს. ბებოს ვაზზე ყურძენი ახსენდება.\nშენ ხშირად ითვლი მოგებას, სანამ ვაჭრობა ღიაა?\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nika is up 80 lari on an open trade and is already looking at a new phone. Grandma thinks of grapes on the vine. Do you often count profit while the trade is still open? Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #ბებო",
+   "feature": "alerts",
+   "topic_mn": "ბებო და ნიკა · დაუფიქსირებელი მოგება",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/be3fffabb467f6564583d36d0d4ea946d5bd6fc5/schedule/stories/reels/SR57.mp4",
+   "bytes": 16630386
   },
   {
    "id": "O14",
@@ -6097,6 +6112,21 @@
    "topic_mn": "MAE / MFE",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR29.mp4",
    "bytes": 6663167
+  },
+  {
+   "id": "SR58",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-29",
+   "time": "20:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ნინო ფიქრობს, რომ ვარდნის დროს ვაჭრობა არ შეიძლება. მამა ორ მიმართულებას უხსნის.\nშენ ორივე მიმართულებას ერთნაირად ამოწმებ?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Nino thinks you cannot trade while the price is falling. Dad explains the two directions. Do you check both directions equally? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
+   "feature": "replay",
+   "topic_mn": "მამა და ნინო · ფასის ვარდნა",
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/be3fffabb467f6564583d36d0d4ea946d5bd6fc5/schedule/stories/reels/SR58.mp4",
+   "bytes": 13847388
   },
   {
    "id": "ST50",
