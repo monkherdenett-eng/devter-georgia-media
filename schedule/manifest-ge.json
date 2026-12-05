@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:00:41.438Z",
+ "generated": "2026-12-05T09:35:56.252Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -2547,21 +2547,6 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/talk/car/T14/08.jpg"
    ]
-  },
-  {
-   "id": "SR41",
-   "account": "stories",
-   "type": "reel",
-   "extra": true,
-   "date": "2026-12-14",
-   "time": "11:00",
-   "ig": true,
-   "fb": true,
-   "caption": "ნინო მამას უხსნის, როგორ უკავშირდება ცენტრალური ბანკის პროცენტი იპოთეკას და ვალუტას.\nშენთვის სესხის პროცენტი ბაზარზეც ჩანს?\nდაწერე კომენტარში DEVTER.\n\n🇬🇧 Nino explains to Dad how the central bank rate connects to the mortgage and the currency. Do you see the loan rate on the market too? Comment DEVTER.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#DevterStories #ტრეიდინგი #მამა",
-   "feature": "news",
-   "topic_mn": "მამა და ნინო · საპროცენტო განაკვეთი",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6172af2eb48b753dbe2a78f7514c30e3d0b959bf/schedule/stories/reels/SR41.mp4",
-   "bytes": 10384497
   },
   {
    "id": "O14",
@@ -6112,20 +6097,6 @@
    "topic_mn": "MAE / MFE",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR29.mp4",
    "bytes": 6663167
-  },
-  {
-   "id": "SR29",
-   "account": "stories",
-   "type": "reel",
-   "date": "2026-12-29",
-   "time": "20:30",
-   "ig": true,
-   "fb": true,
-   "caption": "ნიკა და ლუკა ბებოს დაბადების დღეზე გაჩუმდნენ.\nმათ შორის 300 ₾ და ტელეგრამის ჯგუფია. ბებო კი მხოლოდ ნამცხვარზე ფიქრობს.\nგამოგვყევი, რომ არ გამოგრჩეს.\n\n🇬🇧 Nika and Luka fall silent at Grandma's birthday. Between them lies 300 ₾ and a Telegram group. Grandma only thinks about the cake. Follow so you don't miss it.\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\nვაჭრობა რისკიანია · Trading involves risk\n#Devter #ბიძაშვილი #cousins",
-   "feature": "psychology",
-   "topic_mn": "Хоёр үеэл",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/reels/SR29.mp4",
-   "bytes": 9652146
   },
   {
    "id": "ST50",
