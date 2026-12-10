@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T16:47:50.416Z",
+ "generated": "2026-12-10T16:49:01.287Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7061,6 +7061,22 @@
    "bytes": 9181038
   },
   {
+   "id": "GTA06",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ეს ადრე რომ მცოდნოდა, პირველ ანგარიშს გადავარჩენდი. სტოპ-ლოსს ყოველთვის დებ?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#სტოპლოსი #რისკისმართვა #ტრეიდინგი #Devter",
+   "feature": "Chart long/short box with SL; no-stop warning on dashboard",
+   "topic_mn": "Хэрэв эрт мэдсэн бол: stop loss",
+   "srcMtime": 1796920118960.25,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2df5fad7f7e54b86f798d8e5d4dc4a72b354ff7/schedule/talk/reels/GTA06.mp4",
+   "bytes": 10482863
+  },
+  {
    "id": "ST52",
    "account": "start",
    "type": "reel",
@@ -7091,6 +7107,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1TxOJeRaWAKaWUpOw4ZCHGRDHMXNtI4ki&export=download&confirm=t",
    "bytes": 43223449,
    "file": "20260505_191025_11_support_resistance_bombog_KA_v2_final.mp4"
+  },
+  {
+   "id": "GTR15",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ლევერიჯი ფული კი არა, სიჩქარეა. ჯერ რისკი, მერე ლოტი.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ლევერიჯი #რისკისმართვა #ტრეიდინგი #Devter",
+   "feature": "Position size calculator; margin calculator",
+   "topic_mn": "Leverage = машины хурд",
+   "srcMtime": 1796920910228.452,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2df5fad7f7e54b86f798d8e5d4dc4a72b354ff7/schedule/tools/reels/GTR15.mp4",
+   "bytes": 24295296
   },
   {
    "id": "GL-191025_12",
@@ -7164,6 +7196,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/43e67d9ba5d0e909243ac1bd67be81bd789ad4d6/schedule/start/car/STC27/06.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/8bf053bcf0df9e07a87f2c3b9d8a43bf59a4f3e0/schedule/start/car/STC27/07.jpg"
    ]
+  },
+  {
+   "id": "GTA21",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-31",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ტრეიდინგი ენასავით ისწავლება: ჯერ ანბანი, მერე სიტყვები. შენ რომელ ეტაპზე ხარ?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#სწავლა #დამწყები #ტრეიდინგი #Devter",
+   "feature": "Lessons (stages)",
+   "topic_mn": "Арилжаа бол хэл сурах шиг ур чадвар",
+   "srcMtime": 1796920268081.2498,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2df5fad7f7e54b86f798d8e5d4dc4a72b354ff7/schedule/talk/reels/GTA21.mp4",
+   "bytes": 12436615
   },
   {
    "id": "ST54",
@@ -7271,6 +7319,22 @@
    ]
   },
   {
+   "id": "GTA24",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-01",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ერთ ტრეიდზე რისკი ერთი ხაჭაპურის ფასია. შენ რამდენს აყენებ რისკის ქვეშ?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#რისკისმართვა #ლოტი #ტრეიდინგი #Devter",
+   "feature": "Position size calculator",
+   "topic_mn": "Нэг арилжаанд хэдийг алдаж болох вэ (хачапури жишээ)",
+   "srcMtime": 1796920635115.1135,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2df5fad7f7e54b86f798d8e5d4dc4a72b354ff7/schedule/talk/reels/GTA24.mp4",
+   "bytes": 11329211
+  },
+  {
    "id": "ST56",
    "account": "start",
    "type": "reel",
@@ -7376,6 +7440,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/4924ea7a06304085bc8261de0653ff79a4fa1ff3/schedule/start/car/STC29/06.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/8bf053bcf0df9e07a87f2c3b9d8a43bf59a4f3e0/schedule/start/car/STC29/07.jpg"
    ]
+  },
+  {
+   "id": "GTA15",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-02",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლევერიჯი ფული კი არა, სიჩქარეა. ჯერ რისკი, მერე ლოტი.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#ლევერიჯი #რისკისმართვა #ტრეიდინგი #Devter",
+   "feature": "Position size calculator; margin calculator",
+   "topic_mn": "Leverage = машины хурд",
+   "srcMtime": 1796920685641.0508,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2df5fad7f7e54b86f798d8e5d4dc4a72b354ff7/schedule/talk/reels/GTA15.mp4",
+   "bytes": 12624529
   },
   {
    "id": "ST58",
