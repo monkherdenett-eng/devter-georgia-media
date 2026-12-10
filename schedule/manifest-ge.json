@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:15:56.415Z",
+ "generated": "2026-12-10T18:30:06.104Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -4710,6 +4710,22 @@
    ]
   },
   {
+   "id": "GSR01",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-21",
+   "time": "17:30",
+   "ig": true,
+   "fb": true,
+   "caption": "მსოფლიოს ყველაზე დიდ ბაზარს შენობა არ აქვს, მაგრამ დღეში 9 ტრილიონ დოლარზე მეტი ბრუნავს. ვინ შეიძლება გახდეს საცალო ტრეიდერი და რა არის ამისთვის საჭირო?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\n\n#ფორექსი #ტრეიდინგი #Devter #საცალოტრეიდერი",
+   "feature": "Lessons; news calendar",
+   "topic_mn": "Форекс зах зээлийн хэмжээ, retail trader гэж хэн бэ",
+   "srcMtime": 1796926677906.915,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/079daeeb1b1edae7282726c66f64275576900f89/schedule/stories/reels/GSR01.mp4",
+   "bytes": 9239115
+  },
+  {
    "id": "TA21",
    "account": "talk",
    "type": "reel",
@@ -4984,6 +5000,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e638ebeb4a1c2255062de74ba518dbb62c8463ce/schedule/start/car/STC18/06.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/8bf053bcf0df9e07a87f2c3b9d8a43bf59a4f3e0/schedule/start/car/STC18/07.jpg"
    ]
+  },
+  {
+   "id": "GSR23",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "17:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ფასი ეცემა? ფორექსში ვარდნაზეც შეგიძლია ივაჭრო, მაგრამ რისკი ორივე მხარეს არის.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\n\n#ლონგი #შორტი #ფორექსი #Devter",
+   "feature": "Long/short position box on chart",
+   "topic_mn": "Үнэ унахад ч арилжаа хийж болно (Long / Short)",
+   "srcMtime": 1796926728275.7373,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/079daeeb1b1edae7282726c66f64275576900f89/schedule/stories/reels/GSR23.mp4",
+   "bytes": 7479952
   },
   {
    "id": "TA22",
