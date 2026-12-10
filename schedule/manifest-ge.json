@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:38:41.150Z",
+ "generated": "2026-12-10T17:44:41.026Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -6403,9 +6403,9 @@
    "caption": "მსოფლიოს ყველაზე დიდ ბაზარს შენობა არ აქვს, მაგრამ დღეში 9 ტრილიონ დოლარზე მეტი ბრუნავს. ვინ შეიძლება გახდეს საცალო ტრეიდერი და რა არის ამისთვის საჭირო?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#ფორექსი #ტრეიდინგი #Devter #საცალოტრეიდერი",
    "feature": "Lessons; news calendar",
    "topic_mn": "Форекс зах зээлийн хэмжээ, retail trader гэж хэн бэ",
-   "srcMtime": 1796919974180.2964,
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/3efaab72c55ce5595b0179cdc221917ca8b5c17a/schedule/talk/reels/GTA01.mp4",
-   "bytes": 13907838
+   "srcMtime": 1796924450137.105,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/90a0d87a10a04853a006647b60446e5edbde4ff3/schedule/talk/reels/GTA01.mp4",
+   "bytes": 13852450
   },
   {
    "id": "ST46",
@@ -7929,6 +7929,22 @@
    "file": "20260504_203216_04_pip_value_10_dollar_KA_v5_final.mp4"
   },
   {
+   "id": "GTR17",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-04",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ბაზრის მთელი წელი ერთ საღამოში. სანამ რეალურ ფულს გარისკავ, შეამოწმე შენი იდეა.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ბექტესტი #რიპლეი #ტრეიდინგი #Devter",
+   "feature": "Backtest / Replay (speed 1-8x, R-stats)",
+   "topic_mn": "Backtest / Replay: нэг жилийг нэг оройд",
+   "srcMtime": 1796924538968.5603,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/90a0d87a10a04853a006647b60446e5edbde4ff3/schedule/tools/reels/GTR17.mp4",
+   "bytes": 18961158
+  },
+  {
    "id": "GA005",
    "account": "georgia",
    "type": "reel",
@@ -8244,6 +8260,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/65ef29a9ded61037b7b23b8db16b1a3083de5825/schedule/georgia/archive/GA097.mp4",
    "bytes": 6508311
+  },
+  {
+   "id": "GST11",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-08",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "შეიძლება ყოველ მეორე ტრეიდზე ცდებოდე და მაინც პლუსში იყო. აი, რატომ არის რისკისა და მოგების თანაფარდობა მნიშვნელოვანი (მაგალითი, არა გარანტია).\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#რისკისმართვა #ტრეიდინგი #ფორექსი #Devter",
+   "feature": "Statistics (win rate, expectancy); long/short box",
+   "topic_mn": "Тал нь буруу байсан ч ашигтай байх математик (risk/reward)",
+   "srcMtime": 1796924588152.5361,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/90a0d87a10a04853a006647b60446e5edbde4ff3/schedule/start/reels/GST11.mp4",
+   "bytes": 10738183
   },
   {
    "id": "GTA20",
