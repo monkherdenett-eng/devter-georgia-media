@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:49:31.020Z",
+ "generated": "2026-12-10T17:50:14.513Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8084,6 +8084,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/65ef29a9ded61037b7b23b8db16b1a3083de5825/schedule/georgia/archive/GA090.mp4",
    "bytes": 10884159
+  },
+  {
+   "id": "GST13",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-06",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "თვის პირველ პარასკევს ოქროს ფასი წამებში შეიძლება მკვეთრად შეიცვალოს. იცი, რა არის NFP?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#NFP #ოქრო #სიახლეები #Devter",
+   "feature": "News calendar with countdown; news backtest",
+   "topic_mn": "NFP: сар бүрийн анхны Баасан гараг",
+   "srcMtime": 1796924988075.539,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/91ce320faffb216b39d531f4cda195b7452f1fbd/schedule/start/reels/GST13.mp4",
+   "bytes": 10864075
   },
   {
    "id": "GTA14",
