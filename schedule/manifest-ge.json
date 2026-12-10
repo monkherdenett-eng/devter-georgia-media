@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:11:34.140Z",
+ "generated": "2026-12-10T18:12:04.142Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8655,6 +8655,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1ganOIIa5u13KR9E7SCgxw083iHqiksYC&export=download&confirm=t",
    "bytes": 47259393,
    "file": "20260506_194506_04_shalguur_hai_KA_v3_final.mp4"
+  },
+  {
+   "id": "GTR05",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-11",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ოქროს ფასს ყოველ წამს შეგიძლია თვალი ადევნო. იცი, დღეს 1 გრამი რამდენი ლარია?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ოქრო #XAUUSD #ტრეიდინგი #Devter",
+   "feature": "Gold calculator (gram price in lari)",
+   "topic_mn": "Алт: гэр бүлийн алт ба XAUUSD",
+   "srcMtime": 1796925084234.8528,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/fa86541ad11ae6046b13088fd33636129217734e/schedule/tools/reels/GTR05.mp4",
+   "bytes": 20211391
   },
   {
    "id": "GA014",
