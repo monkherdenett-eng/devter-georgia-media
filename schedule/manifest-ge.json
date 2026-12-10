@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:53:17.353Z",
+ "generated": "2026-12-10T15:55:50.850Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -3047,6 +3047,22 @@
    "file": "20260408_201649_05_double_top_bottom_batalgaa_KA_v4_final.mp4"
   },
   {
+   "id": "GTR03",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-15",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "კრიპტოთი თუ ვაჭრობ, ფორექსის ნახევარი უკვე იცი. რა იყო შენთვის ყველაზე დიდი განსხვავება?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#კრიპტო #ფორექსი #ტრეიდინგი #Devter",
+   "feature": "Chart (same indicators as crypto charts); lessons",
+   "topic_mn": "Крипто арилжаачин форексын талыг нь аль хэдийн мэднэ",
+   "srcMtime": 1796917975582.9534,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/4017fcb25b4d054ee51de834a8572dafc9c785db/schedule/tools/reels/GTR03.mp4",
+   "bytes": 25601685
+  },
+  {
    "id": "GL-201649_06",
    "account": "georgia",
    "type": "reel",
@@ -3305,6 +3321,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1zeyoUUvyYDFrZIrdD1HXVf7Cp6gPPKbZ&export=download&confirm=t",
    "bytes": 44804402,
    "file": "20260408_201649_07_flag_pattern_continuation_KA_v3_final.mp4"
+  },
+  {
+   "id": "GTR26",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ტრეიდინგში ყველაზე რთული უნარი მოთმინებაა. შენ რამდენ ტრეიდს ხსნი კვირაში?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#მოთმინება #ფსიქოლოგია #ტრეიდინგი #Devter",
+   "feature": "Strategy checklist; statistics (trades per week)",
+   "topic_mn": "Тэвчээр хүлээх чадвар (Хвичагийн жишээ)",
+   "srcMtime": 1796917980388.6484,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/4017fcb25b4d054ee51de834a8572dafc9c785db/schedule/tools/reels/GTR26.mp4",
+   "bytes": 21117501
   },
   {
    "id": "GA043",
