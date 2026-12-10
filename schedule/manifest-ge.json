@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:30:15.325Z",
+ "generated": "2026-12-10T17:31:39.630Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7826,6 +7826,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1H7HVV1l_TpBg6TnRPL7UxLmT7TrS_OAQ&export=download&confirm=t",
    "bytes": 41621990,
    "file": "20260506_190706_03_market_structure_ehelj_sur_KA_v2_final.mp4"
+  },
+  {
+   "id": "GTR14",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-03",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "რომელ საათზე ვაჭრობ? თბილისის დროით ყველაზე აქტიური ბაზარი საღამოსაა.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სესიები #ტრეიდინგი #თბილისი #Devter",
+   "feature": "Sessions tool in Tbilisi time",
+   "topic_mn": "Тбилисийн цагаар аль цаг чухал вэ",
+   "srcMtime": 1796923861878.719,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/3894655c063a816a1abcb5f8bc31231aedbd7a25/schedule/tools/reels/GTR14.mp4",
+   "bytes": 22249595
   },
   {
    "id": "GL-190706_04",
