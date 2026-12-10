@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:44:41.026Z",
+ "generated": "2026-12-10T17:45:27.217Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8487,6 +8487,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1xvSah0sjBdprh0rcJSHuZXoMVECxn4eL&export=download&confirm=t",
    "bytes": 22262425,
    "file": "20260506_203959_08_stop_loss_tanii_buruu_bish_KA_v2_final.mp4"
+  },
+  {
+   "id": "GTR18",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-10",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "საუკეთესო ტრეიდებს ჩეკლისტი აერთიანებს. რომელ კითხვას დაუმატებდი შენს ჩეკლისტს?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სტრატეგია #ჩეკლისტი #ტრეიდინგი #Devter",
+   "feature": "Strategy checklist before each trade",
+   "topic_mn": "Стратегийн шалгах жагсаалт (checklist)",
+   "srcMtime": 1796924684318.829,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/82c75f85b0222c2e8bd609fd7bf8cda5c8d5bc1a/schedule/tools/reels/GTR18.mp4",
+   "bytes": 18790087
   },
   {
    "id": "GA012",
