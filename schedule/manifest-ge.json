@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:37:15.792Z",
+ "generated": "2026-12-10T17:38:41.150Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8279,6 +8279,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1C8sIAwrBdKv4SHT4fT2hv1SyJ81KRv3m&export=download&confirm=t",
    "bytes": 70065931,
    "file": "20260504_203216_08_lot_tomyoo_dans_shatahgui_KA_v2_final.mp4"
+  },
+  {
+   "id": "GTR22",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-08",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "მოგების გარანტიას ვერავინ მოგცემს. ჩვენ არასდროს გირეკავთ და შენს ფულს არ ვეხებით: ვსწავლობთ და ვასწავლით.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სიფრთხილე #ტრეიდინგი #ფორექსი #Devter",
+   "feature": "Lessons; 'we never call you' message",
+   "topic_mn": "Луйвангийг таних: “таны оронд арилжаа хийнэ” гэвэл",
+   "srcMtime": 1796924297360.1323,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/9c96c0d5e7d08840b0d5c410a2f9f2b841b381c1/schedule/tools/reels/GTR22.mp4",
+   "bytes": 22271734
   },
   {
    "id": "GA001",
