@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:53:59.265Z",
+ "generated": "2026-12-10T17:56:53.924Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8695,6 +8695,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1uoVHZpNalRoHVESDvCVXdcho1Ec63C87&export=download&confirm=t",
    "bytes": 40168366,
    "file": "20260507_204923_01_order_block_fvg_yagaad_ajilladag_KA_v2_final.mp4"
+  },
+  {
+   "id": "GTR28",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-12",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ნიკამ პირველად დადო სტოპ-ლოსი. ტრეიდი ზარალით დაიხურა, მაგრამ საღამო არ გაფუჭდა. შენი პირველი სტოპ-ლოსი როგორ იყო?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ისტორია #ოქრო #დემო #Devter",
+   "feature": "Journal entry; replay",
+   "topic_mn": "Истори: Ника криптоос алт руу (демо)",
+   "srcMtime": 1796925373751.042,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/00d1315c526c592ca27b5c28a17282a805d6adac/schedule/tools/reels/GTR28.mp4",
+   "bytes": 18699206
   },
   {
    "id": "GA026",
