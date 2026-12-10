@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:09:40.990Z",
+ "generated": "2026-12-10T18:11:34.140Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8692,6 +8692,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA041.mp4",
    "bytes": 25988916
+  },
+  {
+   "id": "GST09",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-12",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რატომ კარგავს უმეტესობა ფულს? სამი ყველაზე ხშირი მიზეზი. რომელი გამოგიცდია?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#რისკი #ტრეიდინგი #ფორექსი #Devter",
+   "feature": "Risk Guard limits; discipline score",
+   "topic_mn": "76% яагаад алддаг вэ: 3 түгээмэл алдаа",
+   "srcMtime": 1796926253701.954,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1aedbc56cd5d20ad6c573a79a5e45402a7d8b887/schedule/start/reels/GST09.mp4",
+   "bytes": 9848081
   },
   {
    "id": "GTA27",
