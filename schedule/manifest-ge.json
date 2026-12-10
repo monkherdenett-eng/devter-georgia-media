@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:27:41.764Z",
+ "generated": "2026-12-10T17:30:15.325Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -5299,9 +5299,9 @@
    "caption": "მეხსიერება გვატყუებს, სტატისტიკა არა. იცი, რეალურად რამდენჯერ იგებ?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#სტატისტიკა #სავაჭროდღიური #ტრეიდინგი #Devter",
    "feature": "Statistics: breakdowns, time heatmap",
    "topic_mn": "Статистик худал хэлдэггүй",
-   "srcMtime": 1796918997173.533,
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/f654c44ff30b8806d928f3390891b225d3c32527/schedule/talk/reels/GTA29.mp4",
-   "bytes": 11311411
+   "srcMtime": 1796923618386.1553,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/effe1240bf5251877864ec4a9ee7c68b1a283cb0/schedule/talk/reels/GTA29.mp4",
+   "bytes": 11365064
   },
   {
    "id": "ST38",
@@ -8038,6 +8038,22 @@
    "bytes": 10884159
   },
   {
+   "id": "GTA14",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-06",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რომელ საათზე ვაჭრობ? თბილისის დროით ყველაზე აქტიური ბაზარი საღამოსაა.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#სესიები #ტრეიდინგი #თბილისი #Devter",
+   "feature": "Sessions tool in Tbilisi time",
+   "topic_mn": "Тбилисийн цагаар аль цаг чухал вэ",
+   "srcMtime": 1796923749309.1875,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/effe1240bf5251877864ec4a9ee7c68b1a283cb0/schedule/talk/reels/GTA14.mp4",
+   "bytes": 10849216
+  },
+  {
    "id": "GA002",
    "account": "georgia",
    "type": "reel",
@@ -8127,6 +8143,22 @@
    "video": "https://drive.usercontent.google.com/download?id=137WgVb3YLBQIqyukp7vr66n08vOiOxCV&export=download&confirm=t",
    "bytes": 50967242,
    "file": "20260504_203216_06_leverage_hushuurge_KA_v6_final.mp4"
+  },
+  {
+   "id": "GTR19",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-07",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "წასულ მარშრუტკას არ დაედევნო, შემდეგი მოვა. ხშირად გემართება FOMO?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#FOMO #ფსიქოლოგია #ტრეიდინგი #Devter",
+   "feature": "Price alerts (wait for your level instead of chasing)",
+   "topic_mn": "FOMO: маршрутканы жишээ",
+   "srcMtime": 1796923705761.279,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/effe1240bf5251877864ec4a9ee7c68b1a283cb0/schedule/tools/reels/GTR19.mp4",
+   "bytes": 16681469
   },
   {
    "id": "GA007",
