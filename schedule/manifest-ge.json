@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T15:39:16.037Z",
+ "generated": "2026-12-10T15:46:32.988Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -4025,6 +4025,22 @@
    "bytes": 10004450
   },
   {
+   "id": "GTA26",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-19",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ტრეიდინგში ყველაზე რთული უნარი მოთმინებაა. შენ რამდენ ტრეიდს ხსნი კვირაში?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#მოთმინება #ფსიქოლოგია #ტრეიდინგი #Devter",
+   "feature": "Strategy checklist; statistics (trades per week)",
+   "topic_mn": "Тэвчээр хүлээх чадвар (Хвичагийн жишээ)",
+   "srcMtime": 1796917265356.033,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/d07ddb0f1724a6080429fcb0e0105fb472925854/schedule/talk/reels/GTA26.mp4",
+   "bytes": 11390974
+  },
+  {
    "id": "ST30",
    "account": "start",
    "type": "reel",
@@ -4055,6 +4071,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1BOOdMC-ics6E1ZXvcTQsUQnXp8qfoLn4&export=download&confirm=t",
    "bytes": 70497274,
    "file": "20260408_201649_12_arilljaa_bur_shaltgaantai_KA_v4_final.mp4"
+  },
+  {
+   "id": "GTR07",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-19",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ათასობით დოლარი არ გჭირდება, რომ ტრეიდინგი ისწავლო. ეს მითი შენც გსმენია?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#მითი #დემო #ტრეიდინგი #Devter",
+   "feature": "Position size calculator with 0.01 lot",
+   "topic_mn": "Миф: маш их мөнгө хэрэгтэй",
+   "srcMtime": 1796917454838.4707,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/d07ddb0f1724a6080429fcb0e0105fb472925854/schedule/tools/reels/GTR07.mp4",
+   "bytes": 19619792
   },
   {
    "id": "GL-185942_01",
