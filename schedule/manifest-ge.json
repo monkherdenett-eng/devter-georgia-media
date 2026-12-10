@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:32:27.330Z",
+ "generated": "2026-12-10T17:34:12.552Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8335,6 +8335,22 @@
    "video": "https://drive.usercontent.google.com/download?id=1BeZGjNmfzVGZskQpCP93aP_sSVM0Ik_7&export=download&confirm=t",
    "bytes": 43712007,
    "file": "20260506_203959_06_alt_ath_fomo_KA_v4_final.mp4"
+  },
+  {
+   "id": "GTR27",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-09",
+   "time": "21:30",
+   "ig": true,
+   "fb": true,
+   "caption": "15 წუთი დღეში და სამსახურს არ ტოვებ. დღის რომელ დროს გამოყოფდი სწავლისთვის?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ჩვევა #სწავლა #ტრეიდინგი #Devter",
+   "feature": "Dashboard: news countdown, chart, journal streak",
+   "topic_mn": "Өдөрт 15 минут: ажлаа хаях шаардлагагүй",
+   "srcMtime": 1796923999472.8884,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/8baad5699978517caf56ed924d5ad5d8fc3754e2/schedule/tools/reels/GTR27.mp4",
+   "bytes": 17338525
   },
   {
    "id": "GA023",
