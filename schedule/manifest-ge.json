@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:01:15.555Z",
+ "generated": "2026-12-10T18:02:00.555Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8500,6 +8500,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/1038bcc60abffce33be3daef1d5367a6be14e4fb/schedule/georgia/archive/GA044.mp4",
    "bytes": 10613632
+  },
+  {
+   "id": "GST17",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-10",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ბაზრის მთელი წელი ერთ საღამოში. სანამ რეალურ ფულს გარისკავ, შეამოწმე შენი იდეა.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ბექტესტი #რიპლეი #ტრეიდინგი #Devter",
+   "feature": "Backtest / Replay (speed 1-8x, R-stats)",
+   "topic_mn": "Backtest / Replay: нэг жилийг нэг оройд",
+   "srcMtime": 1796925688727.9355,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/9a2339e5b14ebb47bc94eb49bdcb0f289ae85b1e/schedule/start/reels/GST17.mp4",
+   "bytes": 9358809
   },
   {
    "id": "GTA19",
