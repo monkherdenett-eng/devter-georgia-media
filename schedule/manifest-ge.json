@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:27:01.729Z",
+ "generated": "2026-12-10T17:27:41.764Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7511,6 +7511,22 @@
    ]
   },
   {
+   "id": "GST16",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-01",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "პილოტები სიმულატორზე სწავლობენ. ტრეიდერის სიმულატორი დემო ანგარიშია. რამდენ ხანს ივაჭრე დემოზე?\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#დემო #დამწყები #ტრეიდინგი #Devter",
+   "feature": "Journal streak on dashboard",
+   "topic_mn": "Демо = нисгэгчийн симулятор",
+   "srcMtime": 1796923568199.1624,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2440eb6e8dcd59f571bee954a4e5ad1bf93c545/schedule/start/reels/GST16.mp4",
+   "bytes": 12582587
+  },
+  {
    "id": "GTA24",
    "account": "talk",
    "type": "reel",
@@ -8364,6 +8380,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/65ef29a9ded61037b7b23b8db16b1a3083de5825/schedule/georgia/archive/GA098.mp4",
    "bytes": 8516323
+  },
+  {
+   "id": "GTA22",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-11",
+   "time": "21:00",
+   "ig": true,
+   "fb": true,
+   "caption": "მოგების გარანტიას ვერავინ მოგცემს. ჩვენ არასდროს გირეკავთ და შენს ფულს არ ვეხებით: ვსწავლობთ და ვასწავლით.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#სიფრთხილე #ტრეიდინგი #ფორექსი #Devter",
+   "feature": "Lessons; 'we never call you' message",
+   "topic_mn": "Луйвангийг таних: “таны оронд арилжаа хийнэ” гэвэл",
+   "srcMtime": 1796923512883.214,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e2440eb6e8dcd59f571bee954a4e5ad1bf93c545/schedule/talk/reels/GTA22.mp4",
+   "bytes": 11562011
   },
   {
    "id": "GA013",
