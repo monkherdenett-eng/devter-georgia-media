@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:45:27.217Z",
+ "generated": "2026-12-10T17:47:46.022Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8172,6 +8172,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/65ef29a9ded61037b7b23b8db16b1a3083de5825/schedule/georgia/archive/GA096.mp4",
    "bytes": 8387793
+  },
+  {
+   "id": "GST12",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-07",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "სპორტსმენებს მატჩის ჩანაწერი აქვთ, ტრეიდერებს კი სავაჭრო დღიური. შენს ტრეიდებს იწერ?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სავაჭროდღიური #ტრეიდინგი #დისციპლინა #Devter",
+   "feature": "Journal (emotions, plan followed fields)",
+   "topic_mn": "Арилжааны тэмдэглэл",
+   "srcMtime": 1796924834895.1316,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/2b7f7889d7a269494e1ea0905aec854c6ead81f8/schedule/start/reels/GST12.mp4",
+   "bytes": 9503582
   },
   {
    "id": "GTA17",
