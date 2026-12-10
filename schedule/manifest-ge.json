@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T17:47:46.022Z",
+ "generated": "2026-12-10T17:49:31.020Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8380,6 +8380,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/c4cc25a38c51f1d77ea410d4e3947d6abd5e2bf7/schedule/georgia/archive/GA063.mp4",
    "bytes": 17203369
+  },
+  {
+   "id": "GST14",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-09",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რომელ საათზე ვაჭრობ? თბილისის დროით ყველაზე აქტიური ბაზარი საღამოსაა.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სესიები #ტრეიდინგი #თბილისი #Devter",
+   "feature": "Sessions tool in Tbilisi time",
+   "topic_mn": "Тбилисийн цагаар аль цаг чухал вэ",
+   "srcMtime": 1796924937885.8772,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/68265b7f3ab40bd02f29daed1c56ab5a83bf275c/schedule/start/reels/GST14.mp4",
+   "bytes": 10898066
   },
   {
    "id": "GTA09",
