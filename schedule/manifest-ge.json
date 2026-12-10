@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-10T18:08:22.659Z",
+ "generated": "2026-12-10T18:08:51.664Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8604,6 +8604,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/65ef29a9ded61037b7b23b8db16b1a3083de5825/schedule/georgia/archive/GA098.mp4",
    "bytes": 8516323
+  },
+  {
+   "id": "GST20",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-11",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ზარალის შემდეგ ლოტს აორმაგებ? ამას შურისძიების ტრეიდინგი ჰქვია. შენი დღის ლიმიტი რამდენია?\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფსიქოლოგია #რისკისმართვა #ტრეიდინგი #Devter",
+   "feature": "Risk Guard daily limits",
+   "topic_mn": "Revenge trading: алдагдлын дараах арилжаа",
+   "srcMtime": 1796926104391.188,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ff4b4b77a0ff4d93c4c378380953cc360c560d1e/schedule/start/reels/GST20.mp4",
+   "bytes": 8454034
   },
   {
    "id": "GTA22",
