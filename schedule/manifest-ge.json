@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T07:05:01.153Z",
+ "generated": "2026-12-11T08:02:38.627Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -9227,9 +9227,8 @@
    "topic_mn": "Олон баталгаа, цөөн боломж",
    "srcMtime": 1796396257127.5493,
    "firstComment": "შენ რამდენ დადასტურებას ელოდები ტრეიდის გახსნამდე? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1qelIbRmbFGSjsjtvOVd-_j8kvkd86XxQ&export=download&confirm=t",
-   "bytes": 28098565,
-   "file": "20260507_204923_03_olon_batalgaa_tsuuhen_bolomj_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA027.mp4",
+   "bytes": 24877434
   },
   {
    "id": "GA015",
@@ -9283,9 +9282,8 @@
    "topic_mn": "Дүрмээ зөрчсөн 3 дахь өдөр",
    "srcMtime": 1796397437049.3022,
    "firstComment": "შენ რომელ დღეს გაგიწყდა მოთმინება? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=16VoHOjj1_qeg1WlOexosHLVGwZGjisSs&export=download&confirm=t",
-   "bytes": 30668308,
-   "file": "20260507_204923_05_durmee_zorchson_gurav_dahi_odor_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA029.mp4",
+   "bytes": 26552793
   },
   {
    "id": "GA069",
@@ -9357,9 +9355,8 @@
    "topic_mn": "TP хүртлээ барьж чаддаггүй",
    "srcMtime": 1796398531467.26,
    "firstComment": "შენ TP-ს წინასწარ დებ თუ ხელით ხურავ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1dn7PGdUYZwQABNHhP9OQNrZ3FELgDfAC&export=download&confirm=t",
-   "bytes": 35920880,
-   "file": "20260507_204923_06_tp_hurtel_barij_chaddaggui_KA_v3_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA030.mp4",
+   "bytes": 31945077
   },
   {
    "id": "GA092",
@@ -9394,9 +9391,8 @@
    "topic_mn": "Стратеги эхэндээ нүхтэй",
    "srcMtime": 1796400110027.0466,
    "firstComment": "შენ რამდენ ხანზე აკეთებ backtest-ს? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=117z2UPdRE0towb13ikQYau_u1tQlRUIu&export=download&confirm=t",
-   "bytes": 38254585,
-   "file": "20260507_204923_07_strategi_nuhtei_backtest_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA031.mp4",
+   "bytes": 33706798
   },
   {
    "id": "GA032",
@@ -9413,9 +9409,8 @@
    "topic_mn": "Өөрийгөө хуурах алдаа",
    "srcMtime": 1796400429774.023,
    "firstComment": "შენ backtest-ს ზუსტად წესებით აკეთებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1nM7DNDCB79QQqPdl_4ezyFUIev_mt5u3&export=download&confirm=t",
-   "bytes": 32415165,
-   "file": "20260507_204923_08_backtest_aldaa_1_oorijgoo_huurah_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA032.mp4",
+   "bytes": 28591424
   },
   {
    "id": "GA093",
@@ -9450,9 +9445,8 @@
    "topic_mn": "24 цагаар backtest хийх алдаа",
    "srcMtime": 1796400976542.4778,
    "firstComment": "შენ რომელ სესიაზე ვაჭრობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1GE0lHXO4OlK3YhZmFM93BDQMq0PqjIXR&export=download&confirm=t",
-   "bytes": 42800061,
-   "file": "20260507_204923_09_backtest_aldaa_2_24_tsag_KA_v3_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA033.mp4",
+   "bytes": 38250142
   },
   {
    "id": "GA034",
@@ -9469,9 +9463,8 @@
    "topic_mn": "Арилжааны тэмдэглэл хөтөл",
    "srcMtime": 1796401509121.854,
    "firstComment": "შენ დღიურს აწარმოებ? რას იწერ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1l22wNPbS-XTemiyDke9N0TIZfypC1k1p&export=download&confirm=t",
-   "bytes": 29295083,
-   "file": "20260507_204923_10_arilljaanii_temdeglel_journal_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA034.mp4",
+   "bytes": 25376063
   },
   {
    "id": "GA042",
@@ -9506,9 +9499,8 @@
    "topic_mn": "Buy орсон чинь унадаг уу?",
    "srcMtime": 1796406400362.333,
    "firstComment": "ტრეიდამდე რამდენ ჩარტს უყურებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=1sSTovjtCxJucu2e-uQszSkMBXTbcZ2UN&export=download&confirm=t",
-   "bytes": 37666874,
-   "file": "20260506_203959_02_buy_orson_chin_unadag_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA018.mp4",
+   "bytes": 30963114
   },
   {
    "id": "GA035",
@@ -9693,9 +9685,8 @@
    "topic_mn": "Forex мөрийтэй тоглоом уу?",
    "srcMtime": 1796407882487.9978,
    "firstComment": "ვაჭრობამდე გეგმას ადგენ თუ „მგონი“-თი ყიდულობ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://drive.usercontent.google.com/download?id=12NXH7II7eWbo0CfRgfsk0vxVkaFWZey1&export=download&confirm=t",
-   "bytes": 35817450,
-   "file": "20260506_203959_01_forex_muriitei_togloom_uu_KA_v2_final.mp4"
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/ea0c6a5d71cbe56a019821400a1ebb63e3e5afd4/schedule/georgia/fixed/GA017.mp4",
+   "bytes": 25519368
   }
  ]
 }
