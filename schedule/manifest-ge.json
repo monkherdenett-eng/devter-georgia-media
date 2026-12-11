@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T08:42:22.693Z",
+ "generated": "2026-12-11T08:42:27.482Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7002,24 +7002,6 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/car/S29/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/stories/car/S29/08.jpg"
    ]
-  },
-  {
-   "id": "GA076",
-   "account": "georgia",
-   "type": "reel",
-   "extra": true,
-   "feed": false,
-   "cat": "promo_trim",
-   "date": "2026-12-29",
-   "time": "15:30",
-   "ig": true,
-   "fb": true,
-   "caption": "AI ასისტენტი ვაჭრობის პლატფორმაზე\n\nხელოვნური ინტელექტი ვაჭრობაში დამხმარე შეიძლება იყოს, მაგრამ ყოველი გადაწყვეტილება შენგან უნდა გავიდეს.\n\nგინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n⚠️ ეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n#ტრეიდინგი #ფორექსი #forex #trading #cfd",
-   "topic_mn": "Тайваний семинар: брокерийн платформ дээрх AI туслах",
-   "srcMtime": 1796387278777.0676,
-   "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
-   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/77dd843c3e99ee63ee229ed4103516c609f70c2f/schedule/georgia/archive/GA076.mp4",
-   "bytes": 22330030
   },
   {
    "id": "STC25",
