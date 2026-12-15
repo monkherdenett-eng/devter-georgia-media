@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-15T13:10:38.119Z",
+ "generated": "2026-12-15T13:25:43.149Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -3560,6 +3560,38 @@
    ]
   },
   {
+   "id": "GTA73",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "14:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფუნტი კვირებია ეცემა, ჩვენ კი ზონას ვუყურებთ. ეს პროგნოზია და არა გარანტია: შედეგს შემდეგ ვიდეოში ვნახავთ.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #3 GBPUSD 1W order block (прогноз)",
+   "srcMtime": 1797340833700.4922,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/771f765b9ef9a891d9f203035ff6a1e0e8eca024/schedule/talk/reels/GTA73.mp4",
+   "bytes": 10164565
+  },
+  {
+   "id": "GST73",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "15:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფუნტი კვირებია ეცემა, ჩვენ კი ზონას ვუყურებთ. ეს პროგნოზია და არა გარანტია: შედეგს შემდეგ ვიდეოში ვნახავთ.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #3 GBPUSD 1W order block (прогноз)",
+   "srcMtime": 1797341102320.4993,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/771f765b9ef9a891d9f203035ff6a1e0e8eca024/schedule/start/reels/GST73.mp4",
+   "bytes": 9156737
+  },
+  {
    "id": "GL-201649_08",
    "account": "georgia",
    "type": "reel",
@@ -3573,6 +3605,38 @@
    "topic_mn": "Жинхэнэ breakout уу, fake out уу? 3 шинж",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/bfee049fa638c85bebfb86397c00489e2d2bb0f5/schedule/georgia/fixed/GL-201649_08.mp4",
    "bytes": 33964606
+  },
+  {
+   "id": "GTR73",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ფუნტი კვირებია ეცემა, ჩვენ კი ზონას ვუყურებთ. ეს პროგნოზია და არა გარანტია: შედეგს შემდეგ ვიდეოში ვნახავთ.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #3 GBPUSD 1W order block (прогноз)",
+   "srcMtime": 1797340576396.4473,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/771f765b9ef9a891d9f203035ff6a1e0e8eca024/schedule/tools/reels/GTR73.mp4",
+   "bytes": 19800800
+  },
+  {
+   "id": "GSR73",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფუნტი კვირებია ეცემა, ჩვენ კი ზონას ვუყურებთ. ეს პროგნოზია და არა გარანტია: შედეგს შემდეგ ვიდეოში ვნახავთ.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით შექმნილი ისტორია · Story made with AI\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #3 GBPUSD 1W order block (прогноз)",
+   "srcMtime": 1797340458709.42,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/771f765b9ef9a891d9f203035ff6a1e0e8eca024/schedule/stories/reels/GSR73.mp4",
+   "bytes": 18350075
   },
   {
    "id": "STC13",
