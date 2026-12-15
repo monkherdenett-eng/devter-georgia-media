@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-11T10:58:44.041Z",
+ "generated": "2026-12-15T13:00:14.769Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -3202,6 +3202,38 @@
    ]
   },
   {
+   "id": "GTA76",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "14:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ვარდნა საფრთხეა თუ შესაძლებლობა? EURCAD-ის ოთხსაათიან გრაფიკზე სამ ნაბიჯში. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🤖 AI წამყვანი · AI presenter\n\n#ფორექსი #ტრეიდინგი #ანალიზი #EURCAD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #6 EURCAD 4H breaker block (прогноз)",
+   "srcMtime": 1797339482785.4233,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/2be440b2ca7e986c3f9944ef7724ebfe328e0806/schedule/talk/reels/GTA76.mp4",
+   "bytes": 10743817
+  },
+  {
+   "id": "GST76",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "15:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ვარდნა საფრთხეა თუ შესაძლებლობა? EURCAD-ის ოთხსაათიან გრაფიკზე სამ ნაბიჯში. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #EURCAD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #6 EURCAD 4H breaker block (прогноз)",
+   "srcMtime": 1797339543498.343,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/2be440b2ca7e986c3f9944ef7724ebfe328e0806/schedule/start/reels/GST76.mp4",
+   "bytes": 9521463
+  },
+  {
    "id": "GA061",
    "account": "georgia",
    "type": "reel",
@@ -3218,6 +3250,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e1a2434a323ce329bacf421d968180677094c242/schedule/georgia/fixed/GA061.mp4",
    "bytes": 45728084
+  },
+  {
+   "id": "GTR76",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-16",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ვარდნა საფრთხეა თუ შესაძლებლობა? EURCAD-ის ოთხსაათიან გრაფიკზე სამ ნაბიჯში. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #EURCAD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #6 EURCAD 4H breaker block (прогноз)",
+   "srcMtime": 1797339425238.302,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/2be440b2ca7e986c3f9944ef7724ebfe328e0806/schedule/tools/reels/GTR76.mp4",
+   "bytes": 20308712
   },
   {
    "id": "STC12",
