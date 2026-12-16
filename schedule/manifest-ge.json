@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:06:20.987Z",
+ "generated": "2026-12-16T20:16:36.240Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7577,6 +7577,22 @@
    "bytes": 7080429
   },
   {
+   "id": "GSK36",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-03",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფლეტი: ფასი ორ საზღვარს შორის ტრიალებს 🏀\nზემოთ ჭერია, ქვემოთ იატაკი.\nმაგრამ ადრე თუ გვიან, ფასი ერთ-ერთ საზღვარს გაარღვევს. როდის და საით, წინასწარ არავინ იცის.\n💬 ჩატში მოგვწერე ერთი სიტყვა: „მინდა“. დანარჩენს აგიხსნით.\n\n🇬🇧 A flat market: price moves between two boundaries, a ceiling and a floor. Sooner or later it breaks one of them, and nobody knows when or which way.\n💬 Message us one word in chat, „მინდა“ (I want), and we'll explain the rest.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფლეტი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Range (flat)",
+   "srcMtime": 1797451605636.2551,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/7ca249e341b3afc681f549e949d21d6b5e48db90/schedule/start/reels/GSK36.mp4",
+   "bytes": 7697629
+  },
+  {
    "id": "GTA13",
    "account": "talk",
    "type": "reel",
@@ -7641,6 +7657,22 @@
    "file": "20260506_190706_04_fractal_zalhuu_arga_KA_v2_final.mp4"
   },
   {
+   "id": "GSK37",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-04",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "მხარდაჭერა გრაფიკის იატაკია 🧱\nეს ქვედა ზონაა, საიდანაც ფასი არაერთხელ ავიდა.\nხშირად მუშაობს, მაგრამ ყოველთვის არა: იატაკი შეიძლება ჩაინგრეს.\n💬 მეტი დეტალი გინდა? მოგვწერე ჩატში.\n\n🇬🇧 Support is the floor of the chart: a lower zone where price has turned up several times. It often holds, but not always; the floor can give way.\n💬 Want more detail? Message us in chat.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#მხარდაჭერა #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Support",
+   "srcMtime": 1797451767326.7493,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/7ca249e341b3afc681f549e949d21d6b5e48db90/schedule/start/reels/GSK37.mp4",
+   "bytes": 7010222
+  },
+  {
    "id": "GA040",
    "account": "georgia",
    "type": "reel",
@@ -7673,6 +7705,22 @@
    "srcMtime": 1796931379238.7297,
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e11851073caac4943849d6f041bd82fdf6c6f391/schedule/stories/reels/GSR19.mp4",
    "bytes": 7141678
+  },
+  {
+   "id": "GSK38",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-04",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "წინააღმდეგობა გრაფიკის ჭერია ⛔\nეს ზედა ზონაა, საიდანაც ფასი არაერთხელ ჩამოვიდა.\nმაგრამ ჭერი სამუდამო არ არის: ფასმა შეიძლება ის ზემოთ გაარღვიოს.\n💬 რამე ვერ გაიგე? მოგვწერე ჩატში და აგიხსნით.\n\n🇬🇧 Resistance is the ceiling of the chart: an upper zone where price has turned down several times. It is not permanent; price can break through it.\n💬 Something unclear? Message us and we'll explain.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#წინააღმდეგობა #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Resistance",
+   "srcMtime": 1797451917659.2554,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/7ca249e341b3afc681f549e949d21d6b5e48db90/schedule/start/reels/GSK38.mp4",
+   "bytes": 6996244
   },
   {
    "id": "GTA12",
@@ -7741,6 +7789,22 @@
    "firstComment": "შენ lot-ს ანგარიშის ზომის მიხედვით არჩევ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/c08038a27247b38804611e2f7af71573e225c995/schedule/georgia/fixed/GA005.mp4",
    "bytes": 39295434
+  },
+  {
+   "id": "GSK39",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-05",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დონე ხაზი კი არა, ზოლია 📏\nფასი ზუსტად ერთ წერტილში არ ბრუნდება, ის ერთ ზონაში ბრუნდება.\nზონა გეუბნება, სად უნდა იყო ფრთხილად, მაგრამ დაპირებას არ გაძლევს.\n💬 კითხვა გაქვს? ჩატში მოგვწერე.\n\n🇬🇧 A level is a band, not a line: price turns inside a zone, not at one exact point. A zone shows where to be careful; it is not a promise.\n💬 Got a question? Message us in chat.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ზონა #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Шугам биш, бүс",
+   "srcMtime": 1797452074645.1775,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/7ca249e341b3afc681f549e949d21d6b5e48db90/schedule/start/reels/GSK39.mp4",
+   "bytes": 7311525
   },
   {
    "id": "GSR22",
