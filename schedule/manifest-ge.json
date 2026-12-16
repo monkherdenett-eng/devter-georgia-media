@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:25:20.737Z",
+ "generated": "2026-12-16T19:35:36.903Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -6212,6 +6212,22 @@
    ]
   },
   {
+   "id": "GSK21",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-27",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ბერკეტი რა არის? ⚖️\nპატარა თანხით დიდი პოზიციის გახსნის საშუალებას გაძლევს, მაგრამ ფასის ყოველი დოლარი ერთ უნციაზე მაინც ერთი დოლარია.\nდიდი ბერკეტით ზედმეტად დიდი ტრეიდის გახსნა ადვილია და მაშინ პატარა მოძრაობაც დიდ ზარალს ნიშნავს.\n💬 შეკითხვა ჩატში დაგვიტოვე, გიპასუხებთ.\n\n🇬🇧 What is leverage? It lets you open a big position with little money, but each dollar of price is still one dollar per ounce. With high leverage it is easy to open a trade that is too big, and then even a small move brings a big loss.\n💬 Leave your question in chat and we'll answer.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ბერკეტი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Leverage",
+   "srcMtime": 1797449120386.6729,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/671a1f7ab95b8e1a0b0025a956e09e595617171a/schedule/start/reels/GSK21.mp4",
+   "bytes": 6607091
+  },
+  {
    "id": "S27",
    "account": "stories",
    "type": "carousel",
@@ -6294,6 +6310,22 @@
    "topic_mn": "Бектест дээрх хүлээлтийн захиалга",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR27.mp4",
    "bytes": 5998591
+  },
+  {
+   "id": "GSK22",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-27",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "მარჟა რა არის? 🔒\nროცა ტრეიდს ხსნი, ბროკერი ანგარიშზე თანხის ნაწილს დროებით აკავებს. ეს მარჟაა.\nის ხარჯი არ არის: ტრეიდის დახურვისას თავისუფლდება. რაც მეტ ტრეიდს ხსნი, მით მეტ თანხას აკავებს ბროკერი.\n💬 გინდა მეტი ასეთი მარტივი ახსნა? მოგვწერე ჩატში.\n\n🇬🇧 What is margin? When you open a trade, the broker temporarily holds part of your money. It is not a cost: it is released when the trade closes, but the more trades you open, the more money is held.\n💬 Want more simple explanations like this? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #მარჟა #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Маржин",
+   "srcMtime": 1797449252892.1475,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/671a1f7ab95b8e1a0b0025a956e09e595617171a/schedule/start/reels/GSK22.mp4",
+   "bytes": 6008481
   },
   {
    "id": "SR27",
@@ -6431,6 +6463,22 @@
    ]
   },
   {
+   "id": "GSK23",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-28",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "მარჟა-ქოლი და სტოპ-აუტი ⛽\nმარჟა-ქოლი ბროკერის გაფრთხილებაა, რომ ზარალმა თავისუფალი ფული თითქმის შეჭამა. სტოპ-აუტისას ბროკერი ტრეიდს თვითონ ხურავს.\nორივე დონე ბროკერზეა დამოკიდებული. აქამდე რომ არ მიხვიდე, სტოპ-ლოსი და პატარა ლოტი გამოიყენე.\n💬 გინდა დემოზე ივარჯიშო? მოგვწერე ჩატში.\n\n🇬🇧 A margin call is the broker's warning that losses have almost eaten your free money; at stop out the broker closes the trade itself. The levels depend on the broker; a stop-loss and a small lot keep you far from both.\n💬 Want to practise on a demo account? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #მარჟა #რისკი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Margin call, stop out",
+   "srcMtime": 1797449394480.1487,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/671a1f7ab95b8e1a0b0025a956e09e595617171a/schedule/start/reels/GSK23.mp4",
+   "bytes": 7200575
+  },
+  {
    "id": "S28",
    "account": "stories",
    "type": "carousel",
@@ -6513,6 +6561,22 @@
    "topic_mn": "Мэдээний бектест: орох сүүлийн боломж",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR28.mp4",
    "bytes": 5864599
+  },
+  {
+   "id": "GSK24",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-28",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "სვოპი რა არის? 🌙\nთუ ტრეიდი დღის ცვლისას ღიაა, სვოპი ირიცხება. თბილისის დროით ზამთარში ეს დაახლოებით 02:00-ია, ზაფხულში 01:00.\nხშირად ხარჯია, ზოგჯერ კი პატარა თანხა გერიცხება. ზომა ბროკერზეა დამოკიდებული.\n💬 ჩატში მოგვწერე ერთი სიტყვა: „მინდა“. დანარჩენს აგიხსნით.\n\n🇬🇧 What is a swap? If your trade is open at the daily rollover (about 02:00 Tbilisi time in winter, 01:00 in summer), a swap is charged, or sometimes a small amount is paid to you. The amount depends on the broker.\n💬 Message us one word in chat, „მინდა“ (I want), and we'll explain the rest.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სვოპი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Своп",
+   "srcMtime": 1797449532624.0781,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/671a1f7ab95b8e1a0b0025a956e09e595617171a/schedule/start/reels/GSK24.mp4",
+   "bytes": 6217963
   },
   {
    "id": "SR28",
@@ -6648,6 +6712,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O17/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O17/08.jpg"
    ]
+  },
+  {
+   "id": "GSK25",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-29",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "სავაჭრო სესიები ⏰\nთბილისის დროით, ზამთარში: ტოკიო ≈ 04:00–13:00, ლონდონი ≈ 12:00-დან 20:00–21:00-მდე, ნიუ-იორკი ≈ 17:00-დან 01:00–02:00-მდე.\nზაფხულში ლონდონსა და ნიუ-იორკში ვაჭრობა ერთი საათით ადრე იწყება.\n💬 მეტი დეტალი გინდა? მოგვწერე ჩატში.\n\n🇬🇧 Trading sessions in Tbilisi time (winter): Tokyo about 04:00–13:00, London from about 12:00 to 20:00–21:00, New York from about 17:00 to 01:00–02:00. In summer London and New York start one hour earlier.\n💬 Want more detail? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სესიები #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Арилжааны сешн",
+   "srcMtime": 1797449683591.334,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/671a1f7ab95b8e1a0b0025a956e09e595617171a/schedule/start/reels/GSK25.mp4",
+   "bytes": 7767544
   },
   {
    "id": "S29",
