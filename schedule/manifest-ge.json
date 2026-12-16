@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:35:36.903Z",
+ "generated": "2026-12-16T19:45:51.462Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -6796,6 +6796,22 @@
    "bytes": 6663167
   },
   {
+   "id": "GSK26",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-29",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ბაზრის პიკის საათი 🚦\nზამთარში, თბილისის დროით, დაახლოებით 17:00-დან 20:00–21:00-მდე ლონდონიც ღიაა და ნიუ-იორკიც. ამ დროს ოქრო ხშირად უფრო მეტად მოძრაობს.\nმეტი მოძრაობა მეტ რისკსაც ნიშნავს.\n💬 რამე ვერ გაიგე? მოგვწერე ჩატში და აგიხსნით.\n\n🇬🇧 The market's rush hour: in winter, from about 17:00 to 20:00–21:00 Tbilisi time, London and New York are both open, and gold often moves more. More movement also means more risk.\n💬 Something unclear? Message us and we'll explain.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სესიები #ლონდონი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Лондон–Нью-Йорк давхцал",
+   "srcMtime": 1797449872319.9883,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6e69fd48e41c38413c76139c0c987ec1edcaf9c1/schedule/start/reels/GSK26.mp4",
+   "bytes": 7573224
+  },
+  {
    "id": "SR58",
    "account": "stories",
    "type": "reel",
@@ -6932,6 +6948,22 @@
    ]
   },
   {
+   "id": "GSK27",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "შაბათ-კვირის გეპი 🍊\nპარასკევს ბაზარი იკეტება, ორშაბათს კი შეიძლება სულ სხვა ფასზე გაიხსნას. ამ ნახტომს გეპი ჰქვია.\nგეპისას სტოპ-ლოსი შეიძლება უარეს ფასზე შესრულდეს და ზარალი დაგეგმილზე მეტი იყოს.\n💬 კითხვა გაქვს? ჩატში მოგვწერე.\n\n🇬🇧 Weekend gap: the market closes on Friday and can open at a very different price on Monday. A gap can jump over your stop-loss, so the trade closes at a worse price and the loss is bigger than planned.\n💬 Got a question? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #გეპი #რისკი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Амралтын өдрийн gap",
+   "srcMtime": 1797450039527.8025,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6e69fd48e41c38413c76139c0c987ec1edcaf9c1/schedule/start/reels/GSK27.mp4",
+   "bytes": 6908618
+  },
+  {
    "id": "S16",
    "account": "stories",
    "type": "carousel",
@@ -7014,6 +7046,22 @@
    "topic_mn": "SQN ба CSV экспорт",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR30.mp4",
    "bytes": 6853751
+  },
+  {
+   "id": "GSK28",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ინფლაციის მონაცემი (CPI) 📊\nამერიკის ინფლაციის მონაცემი თბილისის დროით ზამთარში დაახლოებით 17:30-ზე გამოდის, ზაფხულში 16:30-ზე. ამ დროს ოქრო ზოგჯერ წუთებში ათობით დოლარით მოძრაობს.\nრომელი მიმართულებით, წინასწარ არავინ იცის.\n💬 გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n🇬🇧 US inflation data (CPI) comes out at about 17:30 Tbilisi time in winter and 16:30 in summer. Gold can move tens of dollars within minutes, and nobody knows the direction in advance.\n💬 Want to learn trading for free? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ინფლაცია #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "CPI",
+   "srcMtime": 1797450239713.7815,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/6e69fd48e41c38413c76139c0c987ec1edcaf9c1/schedule/start/reels/GSK28.mp4",
+   "bytes": 7128468
   },
   {
    "id": "SR30",
