@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T20:26:52.705Z",
+ "generated": "2026-12-16T20:37:05.719Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -8092,6 +8092,22 @@
    "bytes": 5943576
   },
   {
+   "id": "GSK44",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-07",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "RSI რა არის? 🚗\nინდიკატორი, რომელიც ბოლო 14 სანთლის მიხედვით ფასის მოძრაობის სიჩქარეს 0-დან 100-მდე ზომავს.\n70-ზე მეტი არ ნიშნავს, რომ ფასი აუცილებლად ჩამოვა.\n💬 გინდა ეს ნაბიჯ-ნაბიჯ აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 What is RSI? An indicator that rates how fast price has moved over the last 14 candles, on a scale from 0 to 100. Above 70 does not mean the price must fall.\n💬 Want us to walk you through it step by step? Message us in chat.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #RSI #ინდიკატორი #Devter",
+   "feature": "lesson",
+   "topic_mn": "RSI",
+   "srcMtime": 1797452882489.5654,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/f96e35e46c597b4b6966bfb415eb76f61a61c982/schedule/start/reels/GSK44.mp4",
+   "bytes": 6350757
+  },
+  {
    "id": "GTA17",
    "account": "talk",
    "type": "reel",
@@ -8160,6 +8176,22 @@
    "bytes": 43068638
   },
   {
+   "id": "GSK45",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-08",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ვოლატილობა და ATR 🌊\nATR გიჩვენებს, საშუალოდ რამდენად დიდია ბოლო სანთლები.\nინფლაციის მონაცემზე ერთი სანთელი ჩვეულებრივზე დაახლოებით 11-ჯერ დიდი იყო, მაგრამ ATR მიმართულებას არ გიჩვენებს.\n💬 შეკითხვა ჩატში დაგვიტოვე, გიპასუხებთ.\n\n🇬🇧 Volatility and ATR: ATR shows how big recent candles are on average. On the inflation release one candle was about eleven times the usual size, but ATR does not show the direction.\n💬 Leave your question in chat and we'll answer.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ATR #ვოლატილობა #Devter",
+   "feature": "lesson",
+   "topic_mn": "ATR / хэлбэлзэл",
+   "srcMtime": 1797453096757.8015,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/f96e35e46c597b4b6966bfb415eb76f61a61c982/schedule/start/reels/GSK45.mp4",
+   "bytes": 6893875
+  },
+  {
    "id": "GA097",
    "account": "georgia",
    "type": "reel",
@@ -8192,6 +8224,22 @@
    "srcMtime": 1796931526887.1167,
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e11851073caac4943849d6f041bd82fdf6c6f391/schedule/stories/reels/GSR05.mp4",
    "bytes": 6108842
+  },
+  {
+   "id": "GSK46",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-08",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დოჯი რა არის? 🤝\nსანთელი, რომლის დასაწყისი და დასასრული თითქმის ერთ ფასზეა: არცერთმა მხარემ არ აჯობა.\nერთხელ დოჯის შემდეგ ფასი ჩამოვიდა, მეორედ კი ავიდა. მარტო დოჯი მიმართულებას არ გეუბნება.\n💬 გინდა მეტი ასეთი მარტივი ახსნა? მოგვწერე ჩატში.\n\n🇬🇧 What is a doji? A candle that opens and closes at almost the same price: neither side won. After one doji the price fell, after another it rose, so a doji alone does not tell you the direction.\n💬 Want more simple explanations like this? Message us in chat.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #დოჯი #სანთელი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Дожи",
+   "srcMtime": 1797453215076.2534,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/f96e35e46c597b4b6966bfb415eb76f61a61c982/schedule/start/reels/GSK46.mp4",
+   "bytes": 6558797
   },
   {
    "id": "GTA20",
