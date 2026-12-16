@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:44:26.067Z",
+ "generated": "2026-12-16T18:54:38.493Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -4569,6 +4569,22 @@
    "bytes": 6784845
   },
   {
+   "id": "GSK08",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-20",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რას ნიშნავს XAU/USD? 🪙\nXAU ოქროა, USD აშშ დოლარი. ფასი გეუბნება, რამდენი დოლარი ღირს ერთი უნცია ოქრო. ერთი უნცია დაახლოებით 31.1 გრამია.\nდოლარიც იცვლება, ამიტომ ოქროს ფასზე ისიც მოქმედებს.\n💬 გინდა ეს ნაბიჯ-ნაბიჯ აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 What does XAU/USD mean? It is the price of one ounce of gold (about 31.1 grams) in US dollars, so the dollar's own moves affect it too.\n💬 Want us to walk you through it step by step? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ოქრო #XAUUSD #ტრეიდინგი #Devter",
+   "feature": "lesson",
+   "topic_mn": "XAU/USD",
+   "srcMtime": 1797446932830.313,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/18ecccbc8915ae7f77c01c3a92298431b921d7f3/schedule/start/reels/GSK08.mp4",
+   "bytes": 6601592
+  },
+  {
    "id": "SR22",
    "account": "stories",
    "type": "reel",
@@ -4704,6 +4720,22 @@
    ]
   },
   {
+   "id": "GSK09",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-21",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "პუნქტი და პიპი 🔍\nოქროს ფასში ერთი ცენტი ბევრ ბროკერთან ერთი პუნქტია, ათი ცენტი კი ხშირად ერთი პიპი.\nბროკერები სხვადასხვანაირად ითვლიან, ამიტომ ოქროზე დოლარებით დათვლა უფრო მარტივია.\n💬 შეკითხვა ჩატში დაგვიტოვე, გიპასუხებთ.\n\n🇬🇧 Points and pips: on gold, one cent is one point at many brokers, and ten cents is often one pip. Brokers count differently, so measuring the move in dollars is simpler.\n💬 Leave your question in chat and we'll answer.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #პიპი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Пункт, пип",
+   "srcMtime": 1797447191796.2222,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/18ecccbc8915ae7f77c01c3a92298431b921d7f3/schedule/start/reels/GSK09.mp4",
+   "bytes": 6223750
+  },
+  {
    "id": "S11",
    "account": "stories",
    "type": "carousel",
@@ -4786,6 +4818,22 @@
    "topic_mn": "Арилжаа бүрийн дараа нэг мөр",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR21.mp4",
    "bytes": 5689043
+  },
+  {
+   "id": "GSK10",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-21",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ლოტი რა არის? ⚖️\nლოტი შენი ტრეიდის ზომაა: ერთი კილო მანდარინი თუ ათი.\nფასის ერთი და იგივე მოძრაობა დიდ ლოტზე დიდ თანხას ნიშნავს. დიდი ლოტი მოგებასაც ზრდის და ზარალსაც.\n💬 გინდა მეტი ასეთი მარტივი ახსნა? მოგვწერე ჩატში.\n\n🇬🇧 What is a lot? It is the size of your trade, like one kilo of tangerines or ten. The same price move means more money on a bigger lot, both gains and losses.\n💬 Want more simple explanations like this? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ლოტი #რისკი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Лот",
+   "srcMtime": 1797447137190.021,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/18ecccbc8915ae7f77c01c3a92298431b921d7f3/schedule/start/reels/GSK10.mp4",
+   "bytes": 6279676
   },
   {
    "id": "SR23",
