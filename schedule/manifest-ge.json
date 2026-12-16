@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:15:06.460Z",
+ "generated": "2026-12-16T19:25:20.737Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -5810,6 +5810,22 @@
    "bytes": 5993565
   },
   {
+   "id": "GSK18",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-25",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რისკი და მიზანი 1:2 📐\nმიზანი სტოპზე ორჯერ უფრო შორსაა: ხარჯების გარეშე ერთი ასეთი მიზანი ორ სტოპ-ლოსს ფარავს.\nმაგრამ რაც უფრო შორსაა მიზანი, მით უფრო იშვიათად აღწევს მას ფასი.\n💬 არ იცი, საიდან დაიწყო? მოგვწერე ჩატში.\n\n🇬🇧 Risk and target 1:2. The target is twice as far as the stop: before costs, one such target covers two stop-losses. But the farther the target, the less often price reaches it.\n💬 Not sure where to start? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#რისკი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Эрсдэл/өгөөжийн харьцаа 1:2",
+   "srcMtime": 1797448603959.2563,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/93aa31a209f726feddb6a37a0bf31ff60b01a17a/schedule/start/reels/GSK18.mp4",
+   "bytes": 7574504
+  },
+  {
    "id": "SR25",
    "account": "stories",
    "type": "reel",
@@ -5945,6 +5961,22 @@
    ]
   },
   {
+   "id": "GSK19",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-26",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ერთი პროცენტის წესი\nბევრი ტრეიდერი ერთ ტრეიდზე ანგარიშის 1–2%-ზე მეტს არ რისკავს. ათი ზარალი ზედიზედ 1%-იანი რისკით ანგარიშის დაახლოებით 90%-ს ტოვებს, 10%-იანით კი — დაახლოებით მესამედს.\nზარალისგან ეს წესი არ გიცავს, ანგარიშს კი იცავს.\n💬 სრული ახსნა გინდა? მოგვწერე ჩატში და გამოგიგზავნით.\n\n🇬🇧 The 1% rule. Many traders risk no more than 1–2% of the account on one trade. Ten losses in a row at 1% leave about 90% of the account; at 10%, about a third. The rule does not stop losses, but it protects the account.\n💬 Want the full explanation? Message us in chat and we'll send it.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#რისკი #ერთიპროცენტი #ტრეიდინგი #Devter",
+   "feature": "lesson",
+   "topic_mn": "1%-ийн дүрэм",
+   "srcMtime": 1797448780696.5713,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/93aa31a209f726feddb6a37a0bf31ff60b01a17a/schedule/start/reels/GSK19.mp4",
+   "bytes": 6836838
+  },
+  {
    "id": "S26",
    "account": "stories",
    "type": "carousel",
@@ -6027,6 +6059,22 @@
    "topic_mn": "Бэлэн сургалтын стратегиуд",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR26.mp4",
    "bytes": 7193797
+  },
+  {
+   "id": "GSK20",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-26",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "პოზიციის ზომა 📏\nლოტს გულისკარნახით კი არ ირჩევ, ითვლი: ჯერ წყვეტ, რამდენს რისკავ, მერე ზომავ სტოპამდე მანძილს. რაც უფრო შორსაა სტოპი, მით უფრო პატარაა ლოტი.\nრიცხვი მრგვალი თუ არ გამოვიდა, დაბლა დაამრგვალე. ერთი ლოტის ზომა ბროკერზეა დამოკიდებული.\n💬 გინდა ეს ნაბიჯ-ნაბიჯ აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 Position size: you calculate the lot instead of guessing it. First decide how much you risk, then measure the distance to the stop. The farther the stop, the smaller the lot. If the number is not round, round down. Lot size depends on the broker.\n💬 Want us to walk you through it step by step? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ლოტი #რისკი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Позицийн хэмжээ",
+   "srcMtime": 1797448945515.6077,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/93aa31a209f726feddb6a37a0bf31ff60b01a17a/schedule/start/reels/GSK20.mp4",
+   "bytes": 6828407
   },
   {
    "id": "SR26",
