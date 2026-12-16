@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T18:33:36.981Z",
+ "generated": "2026-12-16T18:44:26.067Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -3970,6 +3970,22 @@
    "bytes": 5782358
   },
   {
+   "id": "GSK04",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-18",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დიდი და პატარა სანთელი 🚐\nდიდი ტანი: ფასი სწრაფად მოძრაობდა, როგორც მარშრუტკა ცარიელ გზაზე. პატარა ტანი: საცობი.\nდიდი სანთელი იმას არ ნიშნავს, რომ შემდეგი სანთელიც იმავე მიმართულებით წავა.\n💬 გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n🇬🇧 Big and small candles: a big body means the price moved fast, like a marshrutka on an empty road; a small body is the traffic jam. A big candle does not mean the next one goes the same way.\n💬 Want to learn trading for free? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სანთელი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Том, жижиг лаа",
+   "srcMtime": 1797446099209.418,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a1eadcecd4cdffbc976ad499d844204d728703ab/schedule/start/reels/GSK04.mp4",
+   "bytes": 7071442
+  },
+  {
    "id": "SR19",
    "account": "stories",
    "type": "reel",
@@ -4106,6 +4122,22 @@
    ]
   },
   {
+   "id": "GSK05",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-19",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ტაიმფრეიმი რა არის? ⏱️\nტაიმფრეიმი გეუბნება, რამდენ დროს აჩვენებს ერთი სანთელი: თხუთმეტ წუთს, ერთ საათს თუ ერთ დღეს.\nოთხი თხუთმეტწუთიანი სანთელი ერთად ერთ საათს აჩვენებს.\n💬 გინდა შენი მაგალითით აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 What is a timeframe? It tells you how much time one candle shows: 15 minutes, one hour or one day. Four 15-minute candles together show one hour.\n💬 Want us to explain it with your own example? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ტაიმფრეიმი #სანთელი #Devter",
+   "feature": "lesson",
+   "topic_mn": "Timeframe",
+   "srcMtime": 1797446261529.4731,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a1eadcecd4cdffbc976ad499d844204d728703ab/schedule/start/reels/GSK05.mp4",
+   "bytes": 7169535
+  },
+  {
    "id": "S10",
    "account": "stories",
    "type": "carousel",
@@ -4236,6 +4268,22 @@
    "topic_mn": "7 хоногийн тойм",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR19.mp4",
    "bytes": 6437667
+  },
+  {
+   "id": "GSK06",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-19",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "რატომ აქვს ოქროს ორი ფასი? 💱\nყიდვის ფასი ცოტა უფრო მაღალია, გაყიდვის კი დაბალი. ამ სხვაობას სპრედი ჰქვია, როგორც გაცვლით პუნქტში.\nდიდი სიახლეების დროს სპრედი ხშირად ფართოვდება.\n💬 არ იცი, საიდან დაიწყო? მოგვწერე ჩატში.\n\n🇬🇧 Why does gold have two prices? The buy price is a bit higher than the sell price, and the gap is the spread, just like at an exchange booth. It often widens around big news.\n💬 Not sure where to start? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სპრედი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Спрэд",
+   "srcMtime": 1797446562478.7217,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a1eadcecd4cdffbc976ad499d844204d728703ab/schedule/start/reels/GSK06.mp4",
+   "bytes": 6894683
   },
   {
    "id": "SR20",
@@ -4371,6 +4419,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O26/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O26/08.jpg"
    ]
+  },
+  {
+   "id": "GSK07",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-20",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ყიდვა და გაყიდვა ↕️\nყიდვა: ფიქრობ, რომ ფასი გაიზრდება. გაყიდვა: ფიქრობ, რომ დაეცემა.\nორივე მხარეს შეიძლება შეცდე: ფასის მიმართულება წინასწარ არავინ იცის.\n💬 სრული ახსნა გინდა? მოგვწერე ჩატში და გამოგიგზავნით.\n\n🇬🇧 Buy and sell: you buy if you think the price will rise and sell if you think it will fall. You can be wrong either way, because nobody knows the next move in advance.\n💬 Want the full explanation? Message us in chat and we'll send it.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ყიდვა #გაყიდვა #Devter",
+   "feature": "lesson",
+   "topic_mn": "Buy ба Sell",
+   "srcMtime": 1797446506776.5706,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/a1eadcecd4cdffbc976ad499d844204d728703ab/schedule/start/reels/GSK07.mp4",
+   "bytes": 6934015
   },
   {
    "id": "S23",
