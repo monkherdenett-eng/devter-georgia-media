@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T17:17:22.077Z",
+ "generated": "2026-12-16T18:33:36.981Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -3522,6 +3522,22 @@
    ]
   },
   {
+   "id": "GSK01",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ტრეიდინგი რა არის? 🍊\nზამთარში მანდარინი იაფია, ზაფხულში ძვირი: ფასი სულ იცვლება.\nტრეიდერიც ფასის ცვლილებაზე ყიდულობს და ყიდის. ფასი შეიძლება შენს საწინააღმდეგოდაც წავიდეს, ამიტომ ჯერ ისწავლე.\n💬 მეტი დეტალი გინდა? მოგვწერე ჩატში.\n\n🇬🇧 What is trading? Buying and selling on price changes, like tangerines that are cheap in winter and pricey in summer. The price can also move against you, so learn first.\n💬 Want more detail? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #დამწყებთათვის #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Арилжаа гэж юу вэ",
+   "srcMtime": 1797445883595.095,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/03ac19f5dbbeadab95a22cb97ea5aa169b01d912/schedule/start/reels/GSK01.mp4",
+   "bytes": 6218806
+  },
+  {
    "id": "S22",
    "account": "stories",
    "type": "carousel",
@@ -3649,6 +3665,22 @@
    "topic_mn": "Нээлттэй нийт эрсдэл",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR17.mp4",
    "bytes": 6005126
+  },
+  {
+   "id": "GSK02",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-17",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "გრაფიკი რას აჩვენებს? 🌡️\nმარცხნიდან მარჯვნივ დრო მიდის, ზემოთ ფასი მაღალია, ქვემოთ დაბალი. ყველაზე მარჯვნივ ახლანდელი ფასია.\nგრაფიკი მხოლოდ წარსულს აჩვენებს: მომავალი არავინ იცის.\n💬 რამე ვერ გაიგე? მოგვწერე ჩატში და აგიხსნით.\n\n🇬🇧 What does a chart show? Time runs from left to right and the price goes up and down; the right edge is the price now. A chart only shows the past: nobody knows the future.\n💬 Something unclear? Message us and we'll explain.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #გრაფიკი #დამწყებთათვის #Devter",
+   "feature": "lesson",
+   "topic_mn": "График юу харуулдаг",
+   "srcMtime": 1797445831500.2136,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/03ac19f5dbbeadab95a22cb97ea5aa169b01d912/schedule/start/reels/GSK02.mp4",
+   "bytes": 6568515
   },
   {
    "id": "SR17",
@@ -3788,6 +3820,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O22/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O22/08.jpg"
    ]
+  },
+  {
+   "id": "GSK03",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-18",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "სანთელი რა არის? 🕯️\nერთი სანთელი დროის ერთ მონაკვეთს აჩვენებს: საიდან დაიწყო ფასი, სად დამთავრდა, რამდენად მაღლა ავიდა და რამდენად დაბლა ჩამოვიდა.\nმწვანე: ფასი გაიზარდა. წითელი: ფასი შემცირდა.\n💬 კითხვა გაქვს? ჩატში მოგვწერე.\n\n🇬🇧 What is a candle? One candle shows one period of time: where the price opened, where it closed, and how high and low it went. Green: the price rose. Red: it fell.\n💬 Got a question? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სანთელი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Лаа гэж юу вэ",
+   "srcMtime": 1797445940113.958,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/03ac19f5dbbeadab95a22cb97ea5aa169b01d912/schedule/start/reels/GSK03.mp4",
+   "bytes": 6850888
   },
   {
    "id": "S18",
