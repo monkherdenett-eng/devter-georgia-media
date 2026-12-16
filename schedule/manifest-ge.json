@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:04:52.997Z",
+ "generated": "2026-12-16T19:15:06.460Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -5473,6 +5473,22 @@
    ]
   },
   {
+   "id": "GSK15",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-24",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "მცურავი შედეგი რა არის? ⚽\nსანამ ტრეიდი ღიაა, შედეგი ფასთან ერთად იცვლება: პლიუსი შეიძლება გაქრეს, მინუსი კი გაიზარდოს.\nის მხოლოდ დახურვის შემდეგ ითვლება.\n💬 კითხვა გაქვს? ჩატში მოგვწერე.\n\n🇬🇧 What is a floating result? While a trade is open, its result moves with the price: a plus can vanish and a minus can grow. It only counts once the trade is closed.\n💬 Got a question? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#მცურავიშედეგი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Хөвөгч үр дүн",
+   "srcMtime": 1797447981106.865,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/621e8d2344d875586ab4b6422e2ededd62fefe2a/schedule/start/reels/GSK15.mp4",
+   "bytes": 7465993
+  },
+  {
    "id": "S3",
    "account": "stories",
    "type": "carousel",
@@ -5555,6 +5571,22 @@
    "topic_mn": "Ашиг, алдагдлын цуваа",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/reels/TR24.mp4",
    "bytes": 5782963
+  },
+  {
+   "id": "GSK16",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-24",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "სტოპ-ლოსი რა არის? 🛑\nეს ის ფასია, სადაც ტრეიდი თავისით დაიხურება, თუ ფასი შენს წინააღმდეგ წავა. მას ტრეიდის გახსნამდე წყვეტ.\nდიდი სიახლის დროს ზარალი შეიძლება დაგეგმილზე მეტი იყოს.\n💬 გინდა ტრეიდინგი უფასოდ ისწავლო? მოგვწერე ჩატში.\n\n🇬🇧 What is a stop-loss? It is the price where a trade closes by itself if the market goes against you. You decide it before opening the trade. Around big news the loss can be bigger than planned.\n💬 Want to learn trading for free? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#სტოპლოსი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Стоп-лосс",
+   "srcMtime": 1797448189943.9575,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/621e8d2344d875586ab4b6422e2ededd62fefe2a/schedule/start/reels/GSK16.mp4",
+   "bytes": 7265503
   },
   {
    "id": "SR18",
@@ -5676,6 +5708,22 @@
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O29/07.jpg",
     "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/827070b8be51a7ddf6834fe9514faf0c7677c129/schedule/tools/car/O29/08.jpg"
    ]
+  },
+  {
+   "id": "GSK17",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-25",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "თეიქ-პროფიტი რა არის? 🎯\nეს ის ფასია, სადაც ტრეიდი მოგებით თავისით დაიხურება. მას გახსნამდე წყვეტ, როგორც ბილეთზე დანიშნულების ადგილს.\nმაგრამ ფასი შეიძლება იქამდე ვერ მივიდეს და უკან დაბრუნდეს.\n💬 გინდა შენი მაგალითით აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 What is a take-profit? It is the price where a trade closes by itself in profit. You choose it before opening, like the destination on a ticket. But the price may never get there and turn back.\n💬 Want us to explain it with your own example? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#თეიქპროფიტი #ტრეიდინგი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "Тейк-профит",
+   "srcMtime": 1797448403389.9004,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/621e8d2344d875586ab4b6422e2ededd62fefe2a/schedule/start/reels/GSK17.mp4",
+   "bytes": 7309692
   },
   {
    "id": "S25",
