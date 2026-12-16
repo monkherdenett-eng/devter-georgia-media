@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T19:45:51.462Z",
+ "generated": "2026-12-16T19:56:05.134Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7140,6 +7140,22 @@
    "bytes": 34362030
   },
   {
+   "id": "GSK29",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-31",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ამერიკის სამუშაო ადგილების მონაცემი (NFP) 🗓️\nჩვეულებრივ, თვის პირველ პარასკევს გამოდის: თბილისის დროით ზამთარში დაახლოებით 17:30-ზე, ზაფხულში 16:30-ზე.\nპირველ წუთებში ფასი ხშირად აქეთ-იქით ხტება და სპრედიც იზრდება.\n💬 გინდა შენი მაგალითით აგიხსნათ? მოგვწერე ჩატში.\n\n🇬🇧 US jobs data (NFP) usually comes out on the first Friday of the month, at about 17:30 Tbilisi time in winter and 16:30 in summer. In the first minutes price often jumps back and forth and spreads widen.\n💬 Want us to explain it with your own example? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #სიახლეები #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "NFP",
+   "srcMtime": 1797450412765.526,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/46485d2d71397fa3d0633d4c73896509e1db37c2/schedule/start/reels/GSK29.mp4",
+   "bytes": 7415622
+  },
+  {
    "id": "GA056",
    "account": "georgia",
    "type": "reel",
@@ -7172,6 +7188,22 @@
    "srcMtime": 1796932126173.761,
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e11851073caac4943849d6f041bd82fdf6c6f391/schedule/stories/reels/GSR14.mp4",
    "bytes": 7425701
+  },
+  {
+   "id": "GSK30",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-31",
+   "time": "19:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ფედის გადაწყვეტილება 🏦\nფედი წელიწადში რვაჯერ აცხადებს განაკვეთს: თბილისის დროით ზამთარში დაახლოებით 23:00-ზე, ზაფხულში 22:00-ზე. ნახევარ საათში თავმჯდომარე კითხვებს პასუხობს.\nპირველი მოძრაობა ყოველთვის საბოლოო არ არის.\n💬 არ იცი, საიდან დაიწყო? მოგვწერე ჩატში.\n\n🇬🇧 The Fed announces its rate decision eight times a year, at about 23:00 Tbilisi time in winter and 22:00 in summer, and the chair answers questions half an hour later. The first move is not always the final one.\n💬 Not sure where to start? Message us in chat.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #ფედი #ოქრო #Devter",
+   "feature": "lesson",
+   "topic_mn": "FOMC / Фед",
+   "srcMtime": 1797450561851.46,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/46485d2d71397fa3d0633d4c73896509e1db37c2/schedule/start/reels/GSK30.mp4",
+   "bytes": 6997389
   },
   {
    "id": "GTA21",
@@ -7237,6 +7269,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/39274a4e102c3d71fad4bb59c9d7bc0c180ed382/schedule/georgia/fixed/GA068.mp4",
    "bytes": 14001737
+  },
+  {
+   "id": "GSK31",
+   "account": "start",
+   "type": "reel",
+   "extra": true,
+   "date": "2027-01-01",
+   "time": "13:00",
+   "ig": true,
+   "fb": true,
+   "caption": "ეკონომიკური კალენდარი 📅\nბევრი დიდი სიახლის დრო წინასწარაა ცნობილი: ინფლაციის მონაცემი, სამუშაო ადგილების მონაცემი, ფედის გადაწყვეტილება.\nკალენდარი ტრეიდამდე ნახე. მოულოდნელი ამბავი კი იქ არ წერია.\n💬 სრული ახსნა გინდა? მოგვწერე ჩატში და გამოგიგზავნით.\n\n🇬🇧 The economic calendar shows when big news comes out, such as US inflation data, jobs data or a Fed decision. Check it before you trade, but surprise news is never in the calendar.\n💬 Want the full explanation? Message us in chat and we'll send it.\n\n🎁 XM-ზე ახლად დარეგისტრირებულებს 4 იანვრამდე შევსებაზე 100%-იანი ბონუსი ელით, $600-მდე, შევსების გარეშე კი $30. ბონუსს ვერ გამოიტან, მხოლოდ მოგებას. პირობები იხილე XM-ის ოფიციალურ საიტზე.\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nXM Global Limited, FSC Belize, 8557558.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ტრეიდინგი #კალენდარი #სიახლეები #Devter",
+   "feature": "lesson",
+   "topic_mn": "Эдийн засгийн календарь",
+   "srcMtime": 1797450757585.1858,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/46485d2d71397fa3d0633d4c73896509e1db37c2/schedule/start/reels/GSK31.mp4",
+   "bytes": 6996094
   },
   {
    "id": "GL-191025_14",
