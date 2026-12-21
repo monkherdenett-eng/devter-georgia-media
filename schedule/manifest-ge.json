@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-16T22:35:48.580Z",
+ "generated": "2026-12-21T08:55:31.436Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -5009,6 +5009,22 @@
    ]
   },
   {
+   "id": "GTA80",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "14:00",
+   "ig": true,
+   "fb": true,
+   "caption": "დოლარი იენთან მიმართებით სწრაფად ძვირდება, ჩვენ კი ყიდვას არ ვჩქარობთ. რატომ? USDJPY-ის ოთხსაათიანი გრაფიკი სამ ნაბიჯში. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #USDJPY #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #10 USDJPY 4H: зарахаас өмнө хүлээх (прогноз)",
+   "srcMtime": 1797843292298.7756,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/talk/reels/GTA80.mp4",
+   "bytes": 6151991
+  },
+  {
    "id": "GA050",
    "account": "georgia",
    "type": "reel",
@@ -5025,6 +5041,38 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e1a2434a323ce329bacf421d968180677094c242/schedule/georgia/fixed/GA050.mp4",
    "bytes": 15266010
+  },
+  {
+   "id": "GTR83",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ყველაზე დაბალი ფასი გამოგრჩა? შეიძლება მეორე შანსიც გაჩნდეს. AUDJPY-ის ოთხსაათიანი გრაფიკი სამ ნაბიჯში. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #AUDJPY #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #13 AUDJPY 4H: хоёр дахь боломж (прогноз)",
+   "srcMtime": 1797843292298.7756,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/tools/reels/GTR83.mp4",
+   "bytes": 5921095
+  },
+  {
+   "id": "GSR81",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-22",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "გაყიდვამდე ორი რამ უნდა მოხდეს. AUDCHF-ის ოთხსაათიანი გრაფიკი და მოთმინების გაკვეთილი. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #AUDCHF #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #11 AUDCHF 4H: хоёр нөхцөл (прогноз)",
+   "srcMtime": 1797843292304.8374,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/stories/reels/GSR81.mp4",
+   "bytes": 6432138
   },
   {
    "id": "GSR23",
@@ -5260,6 +5308,22 @@
    ]
   },
   {
+   "id": "GTA78",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-23",
+   "time": "14:00",
+   "ig": true,
+   "fb": true,
+   "caption": "375 დოლარი ახლა თუ 1250 დოლარი მოგვიანებით? ერთი ტრეიდი, ორი სხვადასხვა გადაწყვეტილება. შენ რომელს აირჩევდი? თანხები მაგალითია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ოქრო #XAUUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #8 XAUUSD 1H: 375$ үү, 1250$ уу",
+   "srcMtime": 1797843292308.2544,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/talk/reels/GTA78.mp4",
+   "bytes": 8595248
+  },
+  {
    "id": "GA052",
    "account": "georgia",
    "type": "reel",
@@ -5276,6 +5340,38 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e1a2434a323ce329bacf421d968180677094c242/schedule/georgia/fixed/GA052.mp4",
    "bytes": 19312762
+  },
+  {
+   "id": "GTR84",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-23",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ამ ზონიდან ფასი ერთხელ უკვე ავიდა დაახლოებით 290 პიპით. რა მოხდება, თუ ისევ დაბრუნდება? CADJPY-ის დღიური გრაფიკი. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #CADJPY #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #14 CADJPY 1D: 290 пипийн бүс (прогноз)",
+   "srcMtime": 1797843292310.8545,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/tools/reels/GTR84.mp4",
+   "bytes": 7092107
+  },
+  {
+   "id": "GSR82",
+   "account": "stories",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-23",
+   "time": "16:00",
+   "ig": true,
+   "fb": true,
+   "caption": "850 პიპი, მაგრამ რამდენიმე კვირის ლოდინით. ვნახოთ GBPJPY-ის ერთკვირიანი გრაფიკი. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPJPY #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #12 GBPJPY 1W: 850 пип ба тэвчээр (прогноз)",
+   "srcMtime": 1797843292313.8586,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/stories/reels/GSR82.mp4",
+   "bytes": 6912595
   },
   {
    "id": "GSR16",
@@ -5527,6 +5623,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/299ef9afdba1caadcb966ea2929baadfe9bfef19/schedule/georgia/archive/GA057.mp4",
    "bytes": 10114611
+  },
+  {
+   "id": "GTR79",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-24",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ორი პირობა წინასწარ ჩავინიშნეთ და ფასს დაველოდეთ. გამოცნობა არ დაგვჭირვებია. თანხები მაგალითია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ოქრო #XAUUSD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #9 XAUUSD 1H: хоёр нөхцөлт төлөвлөгөө",
+   "srcMtime": 1797843292317.8867,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/5cc3eabb156a6e9d7f0665a472db1575fc651d35/schedule/tools/reels/GTR79.mp4",
+   "bytes": 8403697
   },
   {
    "id": "GSR06",
