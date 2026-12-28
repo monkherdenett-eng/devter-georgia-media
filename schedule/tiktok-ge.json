@@ -1,6 +1,26 @@
 {
  "note": "TikTok versions with the link-in-bio ending. Read only by the TikTok mirror.",
  "videos": {
+  "GSR88": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GSR88.mp4",
+   "size": 10069435,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/25402982ddb2962ef0c82417cbd69c6d4b3774f2/schedule/stories/reels/GSR88.mp4"
+  },
+  "GTR87": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GTR87.mp4",
+   "size": 10941687,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/25402982ddb2962ef0c82417cbd69c6d4b3774f2/schedule/tools/reels/GTR87.mp4"
+  },
+  "GTA86": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GTA86.mp4",
+   "size": 9934536,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/25402982ddb2962ef0c82417cbd69c6d4b3774f2/schedule/talk/reels/GTA86.mp4"
+  },
+  "GSR85": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GSR85.mp4",
+   "size": 11068258,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/25402982ddb2962ef0c82417cbd69c6d4b3774f2/schedule/stories/reels/GSR85.mp4"
+  },
   "GL-185942_07": {
    "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GL-185942_07.mp4",
    "size": 57938696,
