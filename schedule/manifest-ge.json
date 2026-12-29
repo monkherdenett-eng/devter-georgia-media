@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28T15:20:59.868Z",
+ "generated": "2026-12-29T09:21:35.277Z",
  "timezone": "Asia/Tbilisi",
  "mediaSha": "827070b8be51a7ddf6834fe9514faf0c7677c129",
  "posts": [
@@ -7146,6 +7146,22 @@
    ]
   },
   {
+   "id": "GTA89",
+   "account": "talk",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "14:00",
+   "ig": true,
+   "fb": true,
+   "caption": "500-ზე მეტი პიპი ჩანს, მაგრამ ყიდვა ჯერ ადრეა. რატომ? EURNZD-ის დღიური გრაფიკი სამ ნაბიჯად. თუ ფასი ზონის ქვემოთ დაეცემა, გეგმა უქმდება. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #EURNZD #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #19 EURNZD 1D: 500+ pips, гэхдээ эрт байна (прогноз)",
+   "srcMtime": 1798536070531.242,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/81194ce0917b3c60bf73c8260a79c8ddbd3c701a/schedule/talk/reels/GTA89.mp4",
+   "bytes": 7444203
+  },
+  {
    "id": "GA058",
    "account": "georgia",
    "type": "reel",
@@ -7162,6 +7178,22 @@
    "firstComment": "ტრეიდინგს ახლა იწყებ? მოგვწერე ჩატში და საფუძვლებს უფასოდ გასწავლით. Forex და CFD ვაჭრობის შესახებ მეტს Devter პლატფორმაზე გაიგებ.",
    "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/e1a2434a323ce329bacf421d968180677094c242/schedule/georgia/fixed/GA058.mp4",
    "bytes": 18064776
+  },
+  {
+   "id": "GTR90",
+   "account": "tools",
+   "type": "reel",
+   "extra": true,
+   "date": "2026-12-30",
+   "time": "15:30",
+   "ig": true,
+   "fb": true,
+   "caption": "ტრეიდი სტოპ-ლოსზე დაიხურა, მერე კი ფასი შენი მიმართულებით წავიდა? GBPCHF-ის ოთხსაათიან გრაფიკზე ვნახოთ, რატომ ხდება ეს. თუ ფასი ზონის ქვემოთ დაეცემა, გეგმა უქმდება. ეს პროგნოზია და არა გარანტია.\n\nℹ️ ბმულით რეგისტრაციისას შეიძლება საკომისიო მივიღოთ. ეს შენთვის არაფერს ცვლის.\nეს არ არის სავაჭრო რჩევა. CFD-ებით ვაჭრობამ შეიძლება შენი კაპიტალი რისკის ქვეშ დააყენოს. საცალო ინვესტორების ანგარიშების 76% CFD-ებით ვაჭრობისას ფულს კარგავს (XM, EU).\n\n🎬 AI-ით გახმოვანებული · AI voice\n\n#ფორექსი #ტრეიდინგი #ანალიზი #GBPCHF #Devter",
+   "feature": "Chart analysis on Devter (TP result Sheet)",
+   "topic_mn": "TP #20 GBPCHF 4H: stop loss хаана байна (прогноз)",
+   "srcMtime": 1798536070534.2732,
+   "video": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/81194ce0917b3c60bf73c8260a79c8ddbd3c701a/schedule/tools/reels/GTR90.mp4",
+   "bytes": 7427078
   },
   {
    "id": "GSR88",
