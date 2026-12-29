@@ -1,6 +1,16 @@
 {
  "note": "TikTok versions with the link-in-bio ending. Read only by the TikTok mirror.",
  "videos": {
+  "GTR90": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GTR90.mp4",
+   "size": 10872544,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/81194ce0917b3c60bf73c8260a79c8ddbd3c701a/schedule/tools/reels/GTR90.mp4"
+  },
+  "GTA89": {
+   "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GTA89.mp4",
+   "size": 11298223,
+   "src": "https://raw.githubusercontent.com/monkherdenett-eng/devter-georgia-media/81194ce0917b3c60bf73c8260a79c8ddbd3c701a/schedule/talk/reels/GTA89.mp4"
+  },
   "GSR88": {
    "url": "https://github.com/monkherdenett-eng/devter-georgia-media/releases/download/tiktok-1/GSR88.mp4",
    "size": 10069435,
